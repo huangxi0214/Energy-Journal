@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+<defs>
+  <g id="hills">
+    <path fill="currentColor" opacity=".09" d="M0 60L20 51 38 48 55 38 78 48 101 38 133 40 159 25 185 32 204 26V90H0Z"/>
+    <path fill="currentColor" opacity=".12" d="M0 73Q27 44 57 59Q90 70 120 53T204 39V90H0Z"/>
+    <path fill="currentColor" opacity=".17" d="M0 79Q34 64 83 70T170 58L205 48V90H0Z"/>
+    <path d="M0 79Q34 64 83 70T170 58L205 48 M-2 60L20 51 38 48 55 38 78 48 101 38 133 40 159 25 185 32 204 26" stroke="currentColor" stroke-width=".8" fill="none" opacity=".4"/>
+  </g>
+  <g id="tower" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" fill="none">
+    <path d="M-15 0L-5-41 -3-53 0-68 3-53 5-41 15 0 M-4-53H-14L0-61 14-53H4M-6-42H-19L-4-49H4L19-42H6M-9-31H-21L-5-38H5L21-31H9"/>
+    <path d="M-13-2L11-17 -7-31 5-42 -3-53 M13-2L-11-17 7-31 -5-42 3-53 M-14-53v4m28-4v4m-33 7v4m38-4v4m-40 7v4m42-4v4" stroke-width="1.15"/>
+  </g>
+  <symbol id="art0" viewBox="0 0 200 87">
+    <use href="#hills"/><use href="#tower" transform="translate(145 80) scale(1.08)"/><use href="#tower" transform="translate(61 73) scale(.6)" opacity=".8"/>
+    <g fill="none" stroke="currentColor" stroke-width=".85" opacity=".85"><path d="M-3 26Q28 47 52 44Q101 46 130 27M-3 35Q28 53 50 50Q96 54 125 39M-3 43Q23 60 48 57Q96 60 122 51 M160 27Q183 41 206 40M166 39Q188 52 206 49M168 51Q188 62 206 60"/></g>
+  </symbol>
+  <g id="windmill" fill="currentColor"><path d="M-1 0h2L2 56h-4Z"/><circle r="3"/><path id="blade" d="M0-1L-1.7-12 3-35 2-13Z"/><use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/></g>
+  <symbol id="art1" viewBox="0 0 200 87">
+    <circle cx="91" cy="37" r="15" fill="#f9cb67"/><use href="#hills"/>
+    <use href="#windmill" transform="translate(149 26) scale(.94) rotate(0)"/><use href="#windmill" transform="translate(113 40) scale(.59)" opacity=".75"/>
+    <g stroke="currentColor" stroke-width="1.6" fill="none"><path fill="currentColor" fill-opacity=".2" d="M18 60L88 56 102 76 27 83Z"/><path d="M35 59L46 81M53 58L65 79M70 57L84 78M23 71L95 66M43 82v5M91 78v9"/></g>
+  </symbol>
+  <symbol id="art2" viewBox="0 0 200 87">
+    <circle cx="137" cy="29" r="21" fill="#ef9455" opacity=".85"/>
+    <use href="#hills"/><g stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round">
+    <path d="M76 41q-15 0-11-11q2-8 12-7q7-18 25-9q7 3 8 11q13-3 14 8q0 8-10 8Z" fill="#fff5df"/>
+    <path d="M151 53q-11-1-7-9q2-5 8-4q6-12 15-8q6 2 7 8q8-1 9 6q1 7-8 7Z" fill="#ffeed7"/>
+    <path d="M72 47l-5 9m15-9-7 13m38-13-5 10m16-10-7 14m39-2-6 11m16-11-3 7M41 31H19M35 38H6M52 37h6M166 17h28"/>
+    <path fill="#e99445" d="M99 34L82 56h10l-6 18 21-25H96l9-15Z"/></g>
+  </symbol>
+  <g id="rack" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round">
+    <path fill="currentColor" fill-opacity=".15" d="M0 60V5L14 0 42 4V60Z"/>
+    <path d="M0 5l28 4 14-5M28 9v51" fill="none"/>
+    <path d="M4 12l19 3v8L4 20Zm0 14 19 3v8L4 34Zm0 14 19 3v8L4 48Z" fill="currentColor" fill-opacity=".45"/>
+    <path d="M8 16l4 .5M8 30l4 .6M8 44l4 .5" stroke="white" stroke-width="2.5"/>
+    <path d="M33 13v41m4-43v41" opacity=".55" fill="none"/>
+  </g>
+  <symbol id="art3" viewBox="0 0 200 87">
+    <path d="M-2 77L72 51 139 59 205 35V90H0Z" fill="currentColor" opacity=".09"/>
+    <g fill="none" stroke="currentColor" stroke-width="1.1" opacity=".7"><path d="M0 70H24L44 55H94M43 87L67 69H90M11 43H57L70 55M61 32H83L94 44M180 58L197 46H206M144 83H170L190 68H208"/><circle cx="11" cy="43" r="3"/><circle cx="58" cy="32" r="3"/><circle cx="29" cy="81" r="3"/><path d="M32 81H45L68 63H90"/></g>
+    <use href="#rack" transform="translate(126 4) scale(1.18)"/><use href="#rack" transform="translate(81 22) scale(.95)"/>
+  </symbol>
+  <symbol id="art4" viewBox="0 0 200 87">
+    <use href="#hills"/><use href="#windmill" transform="translate(63 42) scale(.65)"/>
+    <g fill="#e2f6e9" stroke="currentColor" stroke-width="1.6"><path d="M105 76V38a15 15 0 0 1 30 0v38Z"/><path d="M140 76V27a18 18 0 0 1 36 0v49Z"/>
+    <path fill="none" d="M120 23v-7h22m-37 46H81v15M105 40h30m5-11h36M105 69h30m5 0h36M115 23h10m28-14h10M158 10V3h30v49h14"/></g>
+    <text x="145" y="56" font-family="Arial,sans-serif" font-weight="bold" font-size="19" fill="currentColor">H₂</text>
+  </symbol>
+  <symbol id="art5" viewBox="0 0 200 87">
+    <g fill="currentColor" opacity=".12"><path d="M0 57Q27 47 58 57T120 57T202 55V88H0Z"/><path d="M0 69Q26 57 58 69T120 69T202 67V88H0Z"/></g>
+    <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 72q22-7 45 0t30 0m97-4q12 3 30-4M12 60h26M86 31v41q0 5 5 5h75q5 0 5-5V31" stroke-width="2"/>
+    <path fill="currentColor" fill-opacity=".15" d="M86 47q9-5 21 0t21 0t21 0t22 0v25q0 5-5 5H91q-5 0-5-5Z"/>
+    <path d="M105 30V17h17m10 0h19v13M122 10v14m8-11v8M137 8h7m-3.5-3.5v7M108 8h7M128 37v37" stroke-width="2"/>
+    <path d="M102 30h6v34h-6Zm46 0h6v34h-6Z" fill="currentColor"/>
+    <circle cx="95" cy="62" r="2.5"/><circle cx="115" cy="52" r="2.4"/><circle cx="162" cy="57" r="3"/>
+    <circle cx="138" cy="40" r="2.5"/><circle cx="162" cy="33" r="1.8"/><circle cx="95" cy="37" r="2.4"/>
+    <path d="M64 39q-18 22-1 23q17-1 1-23Z" fill="currentColor" fill-opacity=".25"/></g>
+  </symbol>
+</defs></svg>

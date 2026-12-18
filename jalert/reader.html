@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#175749">
+<title>__PROJECT__ · Energy Journal</title>
+<style>/*__reader.css__*/</style>
+</head>
+<body>
+/*__topics.svg__*/
+<header>
+  <div class="top bound">
+    <a class="brand" href="./" id="brand">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#165c49"/><g fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11q7-1 13 4 6-5 13-4v17q-7-1-13 3-6-4-13-3ZM20 15v16"/><path d="M11 16q3 0 5 2m-5 3q3 0 5 2" opacity=".7"/></g><path d="M28 13l-5.5 8h4l-1.8 6 6.6-9h-4.5z" fill="#c2efb1"/></svg>
+      <span>__PROJECT__<small>ENERGY JOURNAL</small></span>
+    </a>
+    <label class="search"><i data-i="search"></i><input id="q" type="search" aria-label="搜索文献" placeholder="搜索题名、摘要、作者、期刊、DOI 或笔记" autocomplete="off"><kbd>/</kbd></label>
+    <div class="toptools">
+      <button class="btn" id="tools"><i data-i="download"></i>导出与备份</button>
+      <button class="btn primary" id="daily"><i data-i="calendar"></i>最新日报</button>
+    </div>
+  </div>
+</header>
+<div class="layout bound">
+  <aside id="rail">
+    <h2>我的阅读</h2>
+    <nav id="readseg" aria-label="阅读状态">
+      <button data-state="all" class="on"><i data-i="books"></i>全部文献<b></b></button>
+      <button data-state="unread"><i data-i="clock"></i>待读<b></b></button>
+      <button data-state="read"><i data-i="check"></i>已读<b></b></button>
+      <button data-state="saved"><i data-i="save"></i>我的收藏<b></b></button>
+      <button data-state="notes"><i data-i="note"></i>阅读笔记<b></b></button>
+      <button data-state="hidden"><i data-i="hide"></i>已隐藏<b></b></button>
+    </nav>
+    <section class="sidegroup">
+      <h2>常用主题</h2>
+      <nav class="sidenav" id="pins" aria-label="常用主题"></nav>
+      <details id="more-topics"><summary>更多主题<i data-i="down"></i></summary>
+        <nav class="sidenav" id="others" aria-label="更多主题"></nav></details>
+    </section>
+    <section class="sidegroup">
+      <h2>资料来源</h2>
+      <nav id="origins"><button data-origin="daily"><i data-i="calendar"></i>本库日报<b></b></button>
+        <button data-origin="archive"><i data-i="archive"></i>原库归档<b></b></button></nav>
+      <a class="about" href="https://github.com/huangxi0214/Energy-Journal" target="_blank" rel="noopener noreferrer"><i data-i="github"></i> 项目与使用说明 <i data-i="external"></i></a>
+    </section>
+  </aside>
+  <main>
+    <section id="focus">
+      <div class="section-title">
+        <h1>重点关注</h1>
+        <div class="stamp" id="stamp"></div>
+      </div>
+      <nav id="tabs" aria-label="重点关注"></nav>
+    </section>
+    <div class="toolbar">
+      <div class="heading">
+        <h2 id="scope">全部文献</h2><span id="num"></span>
+        <button id="clear" hidden>清除筛选</button>
+      </div>
+      <div class="seg" id="sortseg">
+        <label class="picker"><i data-i="sort"></i><select id="sort" aria-label="排序方式">
+          <option value="fresh">最新收录</option><option value="score">得分优先</option>
+          <option value="date">文献日期</option><option value="journal">期刊顺序</option>
+        </select></label>
+        <span class="switch">
+          <button class="on" id="grid" aria-label="卡片视图" title="卡片视图"><i data-i="grid"></i></button>
+          <button id="list" aria-label="列表视图" title="列表视图"><i data-i="list"></i></button>
+        </span>
+      </div>
+    </div>
+    <dialog id="exports">
+      <div class="dhead"><h2>导出与备份</h2><button class="square closer" aria-label="关闭"><i data-i="x"></i></button></div>
+      <div class="options">
+        <button class="btn" id="export-notes"><i data-i="note"></i>导出笔记 <span id="note-count">(0)</span><small>Markdown</small></button>
+        <button class="btn" id="export-ris"><i data-i="books"></i>导出筛选结果 <span id="ris-count"></span><small>RIS</small></button>
+        <button class="btn" id="backup"><i data-i="download"></i>备份全部阅读记录<small>JSON</small></button>
+        <button class="btn" id="restore"><i data-i="upload"></i>导入阅读记录<small>JSON</small></button>
+        <input type="file" accept=".json,application/json" id="restore-file" hidden>
+        <p>收藏、已读状态、隐藏记录和笔记仅保存在当前浏览器。更换设备或清理网站数据前，请先备份。导入时保留每篇文献最后修改的版本。</p>
+      </div>
+    </dialog>
+    <div class="count" id="count" aria-live="polite"></div>
+    <section class="filters">
+      <nav id="seg" aria-label="相关等级">
+        <button data-t="all" class="on">全部等级</button><button data-t="must_read">必读</button>
+        <button data-t="worth_reading">值得一读</button><button data-t="other">其他相关</button>
+      </nav>
+      <div class="filters-right">
+        <select id="mobile-state" aria-label="阅读状态"></select>
+        <select id="topic-jump" aria-label="跳转到主题"></select>
+        <select id="journal" aria-label="按期刊筛选"></select>
+        <select id="date" aria-label="按日报日期筛选"></select>
+      </div>
+    </section>
+    <section id="wall-wrap" class="wall" aria-label="文献列表"></section>
+    <nav id="pager" aria-label="分页"></nav>
+    <footer>按关键词相关性分级 · 同一篇文献可命中多个主题，合计按 DOI 去重。<a href="https://github.com/huangxi0214/Energy-Journal" target="_blank" rel="noopener">GitHub ↗</a></footer>
+  </main>
+</div>
+<dialog id="detail" aria-labelledby="article-title"></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>请启用 JavaScript 查看文献卡片，或在 GitHub 仓库的 reports 目录阅读日报。</noscript>
+<script type="application/json" id="DATA">/*__DATA__*/</script>
+<script>
+(function(){
+'use strict';
+const $ = id => document.getElementById(id);
+const D = JSON.parse($('DATA').textContent), A = D.articles;
+const STORAGE_KEY = 'energy-journal:v1:' + location.pathname.replace(/index\.html$/, '');
+let records = Object.create(null), storageError = false;
+try {
+  const old = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+  if(old && !Array.isArray(old)) Object.assign(records, old);
+} catch(e) { storageError = true; }
+function articleKey(a){ return a.doi || a.url || a.title; }
+function recordOf(a){ return records[articleKey(a)] || {}; }
+function storageAlert(){ storageError = true; }
+/*__reading.js__*/
+/*__reader.js__*/
+})();
+</script>
+</body></html>
