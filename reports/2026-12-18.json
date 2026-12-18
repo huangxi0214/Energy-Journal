@@ -1,10 +1,10 @@
 {
   "date": "2026-12-18",
   "days": 14,
-  "updated": "2026-12-18T17:13:27",
-  "fetched": 458,
-  "matched": 81,
-  "new_total": 370,
+  "updated": "2026-12-18T17:37:54",
+  "fetched": 462,
+  "matched": 82,
+  "new_total": 371,
   "entries": [
     {
       "item": {
@@ -14658,6 +14658,37 @@
           }
         ]
       }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3764731",
+        "title": "Toward Chance Constrained Deep Learning for Nonparametric Prediction Intervals in Renewable Power Systems",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3764731",
+        "doi": "10.1109/tpwrs.2026.3764731",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Zhiqiang He",
+          "Can Wan"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
     }
   ],
   "statuses": [
@@ -14666,7 +14697,7 @@
       "source": "rss",
       "ok": true,
       "items": 75,
-      "seconds": 0.09,
+      "seconds": 1.24,
       "note": ""
     },
     {
@@ -14674,7 +14705,7 @@
       "source": "openalex",
       "ok": true,
       "items": 51,
-      "seconds": 0.7,
+      "seconds": 0.68,
       "note": ""
     },
     {
@@ -14682,7 +14713,7 @@
       "source": "crossref",
       "ok": true,
       "items": 66,
-      "seconds": 29.15,
+      "seconds": 13.55,
       "note": ""
     },
     {
@@ -14690,7 +14721,7 @@
       "source": "rss",
       "ok": true,
       "items": 42,
-      "seconds": 0.18,
+      "seconds": 0.17,
       "note": ""
     },
     {
@@ -14698,7 +14729,7 @@
       "source": "openalex",
       "ok": true,
       "items": 36,
-      "seconds": 0.31,
+      "seconds": 0.7,
       "note": ""
     },
     {
@@ -14706,7 +14737,7 @@
       "source": "crossref",
       "ok": true,
       "items": 47,
-      "seconds": 11.43,
+      "seconds": 11.55,
       "note": ""
     },
     {
@@ -14714,7 +14745,7 @@
       "source": "rss",
       "ok": true,
       "items": 90,
-      "seconds": 0.11,
+      "seconds": 0.23,
       "note": ""
     },
     {
@@ -14722,7 +14753,7 @@
       "source": "openalex",
       "ok": true,
       "items": 30,
-      "seconds": 0.63,
+      "seconds": 0.51,
       "note": ""
     },
     {
@@ -14730,7 +14761,7 @@
       "source": "crossref",
       "ok": true,
       "items": 30,
-      "seconds": 25.9,
+      "seconds": 8.73,
       "note": ""
     },
     {
@@ -14746,7 +14777,7 @@
       "source": "openalex",
       "ok": true,
       "items": 2,
-      "seconds": 0.37,
+      "seconds": 0.4,
       "note": ""
     },
     {
@@ -14754,7 +14785,7 @@
       "source": "crossref",
       "ok": true,
       "items": 2,
-      "seconds": 4.6,
+      "seconds": 5.76,
       "note": ""
     },
     {
@@ -14770,7 +14801,7 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.29,
+      "seconds": 0.34,
       "note": ""
     },
     {
@@ -14778,7 +14809,7 @@
       "source": "crossref",
       "ok": true,
       "items": 0,
-      "seconds": 2.29,
+      "seconds": 1.44,
       "note": ""
     },
     {
@@ -14786,7 +14817,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.07,
+      "seconds": 0.06,
       "note": ""
     },
     {
@@ -14794,7 +14825,7 @@
       "source": "openalex",
       "ok": true,
       "items": 1,
-      "seconds": 0.57,
+      "seconds": 0.35,
       "note": ""
     },
     {
@@ -14802,7 +14833,7 @@
       "source": "crossref",
       "ok": true,
       "items": 1,
-      "seconds": 15.64,
+      "seconds": 2.91,
       "note": ""
     },
     {
@@ -14810,7 +14841,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.03,
+      "seconds": 0.04,
       "note": ""
     },
     {
@@ -14818,7 +14849,7 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.15,
+      "seconds": 0.19,
       "note": ""
     },
     {
@@ -14826,7 +14857,7 @@
       "source": "crossref",
       "ok": true,
       "items": 1,
-      "seconds": 32.62,
+      "seconds": 15.34,
       "note": ""
     },
     {
@@ -14834,7 +14865,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 1.09,
+      "seconds": 1.15,
       "note": ""
     },
     {
@@ -14842,7 +14873,7 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.31,
+      "seconds": 0.16,
       "note": ""
     },
     {
@@ -14850,7 +14881,7 @@
       "source": "crossref",
       "ok": true,
       "items": 0,
-      "seconds": 31.8,
+      "seconds": 14.38,
       "note": ""
     },
     {
@@ -14858,7 +14889,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.03,
+      "seconds": 0.04,
       "note": ""
     },
     {
@@ -14866,7 +14897,7 @@
       "source": "openalex",
       "ok": true,
       "items": 100,
-      "seconds": 1.09,
+      "seconds": 1.11,
       "note": "匿名查询仅首批 100 条，源端匹配 121 条"
     },
     {
@@ -14874,7 +14905,7 @@
       "source": "crossref",
       "ok": true,
       "items": 143,
-      "seconds": 29.7,
+      "seconds": 14.76,
       "note": ""
     },
     {
@@ -14882,203 +14913,11 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.03,
+      "seconds": 0.05,
       "note": ""
     },
     {
       "journal": "Nature Reviews Earth & Environment",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.16,
-      "note": ""
-    },
-    {
-      "journal": "Nature Reviews Earth & Environment",
-      "source": "crossref",
-      "ok": true,
-      "items": 0,
-      "seconds": 29.61,
-      "note": ""
-    },
-    {
-      "journal": "Science Advances",
-      "source": "rss",
-      "ok": true,
-      "items": 48,
-      "seconds": 0.08,
-      "note": ""
-    },
-    {
-      "journal": "Science Advances",
-      "source": "openalex",
-      "ok": true,
-      "items": 43,
-      "seconds": 0.81,
-      "note": ""
-    },
-    {
-      "journal": "Science Advances",
-      "source": "crossref",
-      "ok": true,
-      "items": 48,
-      "seconds": 23.66,
-      "note": ""
-    },
-    {
-      "journal": "One Earth",
-      "source": "rss",
-      "ok": true,
-      "items": 11,
-      "seconds": 0.07,
-      "note": ""
-    },
-    {
-      "journal": "One Earth",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.16,
-      "note": ""
-    },
-    {
-      "journal": "One Earth",
-      "source": "crossref",
-      "ok": true,
-      "items": 0,
-      "seconds": 23.2,
-      "note": ""
-    },
-    {
-      "journal": "Energy & Environmental Science",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.2,
-      "note": ""
-    },
-    {
-      "journal": "Energy & Environmental Science",
-      "source": "crossref",
-      "ok": true,
-      "items": 2,
-      "seconds": 22.46,
-      "note": ""
-    },
-    {
-      "journal": "Environmental Science & Technology",
-      "source": "openalex",
-      "ok": true,
-      "items": 23,
-      "seconds": 0.39,
-      "note": ""
-    },
-    {
-      "journal": "Environmental Science & Technology",
-      "source": "crossref",
-      "ok": true,
-      "items": 28,
-      "seconds": 23.09,
-      "note": ""
-    },
-    {
-      "journal": "Renewable and Sustainable Energy Reviews",
-      "source": "rss",
-      "ok": true,
-      "items": 56,
-      "seconds": 0.04,
-      "note": ""
-    },
-    {
-      "journal": "Renewable and Sustainable Energy Reviews",
-      "source": "openalex",
-      "ok": true,
-      "items": 4,
-      "seconds": 0.26,
-      "note": ""
-    },
-    {
-      "journal": "Renewable and Sustainable Energy Reviews",
-      "source": "crossref",
-      "ok": true,
-      "items": 6,
-      "seconds": 21.98,
-      "note": ""
-    },
-    {
-      "journal": "Renewable Energy",
-      "source": "rss",
-      "ok": true,
-      "items": 66,
-      "seconds": 0.04,
-      "note": ""
-    },
-    {
-      "journal": "Renewable Energy",
-      "source": "openalex",
-      "ok": true,
-      "items": 4,
-      "seconds": 0.27,
-      "note": ""
-    },
-    {
-      "journal": "Renewable Energy",
-      "source": "crossref",
-      "ok": true,
-      "items": 13,
-      "seconds": 22.57,
-      "note": ""
-    },
-    {
-      "journal": "Annual Review of Environment and Resources",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.23,
-      "note": ""
-    },
-    {
-      "journal": "Annual Review of Environment and Resources",
-      "source": "crossref",
-      "ok": true,
-      "items": 0,
-      "seconds": 20.63,
-      "note": ""
-    },
-    {
-      "journal": "Applied Energy",
-      "source": "rss",
-      "ok": true,
-      "items": 72,
-      "seconds": 0.04,
-      "note": ""
-    },
-    {
-      "journal": "Applied Energy",
-      "source": "openalex",
-      "ok": true,
-      "items": 12,
-      "seconds": 0.26,
-      "note": ""
-    },
-    {
-      "journal": "Applied Energy",
-      "source": "crossref",
-      "ok": true,
-      "items": 14,
-      "seconds": 24.04,
-      "note": ""
-    },
-    {
-      "journal": "Earth's Future",
-      "source": "rss",
-      "ok": true,
-      "items": 24,
-      "seconds": 0.06,
-      "note": ""
-    },
-    {
-      "journal": "Earth's Future",
       "source": "openalex",
       "ok": true,
       "items": 0,
@@ -15086,11 +14925,203 @@
       "note": ""
     },
     {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 14.4,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 48,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 43,
+      "seconds": 0.68,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 48,
+      "seconds": 14.26,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 11,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 13.96,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 14.71,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 23,
+      "seconds": 0.5,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 28,
+      "seconds": 16.12,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 56,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 4,
+      "seconds": 0.32,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 6,
+      "seconds": 17.49,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 66,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 4,
+      "seconds": 0.25,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 13,
+      "seconds": 20.81,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 19.9,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 72,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 12,
+      "seconds": 0.3,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 14,
+      "seconds": 20.39,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 24,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
       "journal": "Earth's Future",
       "source": "crossref",
       "ok": true,
       "items": 2,
-      "seconds": 21.42,
+      "seconds": 22.32,
       "note": ""
     },
     {
@@ -15098,7 +15129,7 @@
       "source": "rss",
       "ok": true,
       "items": 36,
-      "seconds": 0.04,
+      "seconds": 0.07,
       "note": ""
     },
     {
@@ -15106,7 +15137,7 @@
       "source": "openalex",
       "ok": true,
       "items": 1,
-      "seconds": 0.19,
+      "seconds": 0.22,
       "note": ""
     },
     {
@@ -15114,7 +15145,7 @@
       "source": "crossref",
       "ok": true,
       "items": 1,
-      "seconds": 19.59,
+      "seconds": 20.9,
       "note": ""
     },
     {
@@ -15122,7 +15153,7 @@
       "source": "rss",
       "ok": true,
       "items": 73,
-      "seconds": 0.04,
+      "seconds": 0.09,
       "note": ""
     },
     {
@@ -15130,7 +15161,7 @@
       "source": "openalex",
       "ok": true,
       "items": 16,
-      "seconds": 0.34,
+      "seconds": 0.41,
       "note": ""
     },
     {
@@ -15138,7 +15169,7 @@
       "source": "crossref",
       "ok": true,
       "items": 18,
-      "seconds": 23.62,
+      "seconds": 20.1,
       "note": ""
     },
     {
@@ -15146,7 +15177,7 @@
       "source": "rss",
       "ok": true,
       "items": 13,
-      "seconds": 0.21,
+      "seconds": 0.26,
       "note": ""
     },
     {
@@ -15154,7 +15185,7 @@
       "source": "openalex",
       "ok": true,
       "items": 10,
-      "seconds": 0.43,
+      "seconds": 0.44,
       "note": ""
     },
     {
@@ -15162,7 +15193,7 @@
       "source": "crossref",
       "ok": true,
       "items": 2,
-      "seconds": 23.81,
+      "seconds": 17.11,
       "note": ""
     },
     {
@@ -15170,7 +15201,7 @@
       "source": "rss",
       "ok": true,
       "items": 24,
-      "seconds": 0.04,
+      "seconds": 0.06,
       "note": ""
     },
     {
@@ -15178,7 +15209,7 @@
       "source": "openalex",
       "ok": true,
       "items": 12,
-      "seconds": 1.07,
+      "seconds": 0.43,
       "note": ""
     },
     {
@@ -15186,7 +15217,7 @@
       "source": "crossref",
       "ok": true,
       "items": 12,
-      "seconds": 27.23,
+      "seconds": 18.43,
       "note": ""
     },
     {
@@ -15194,7 +15225,7 @@
       "source": "rss",
       "ok": true,
       "items": 100,
-      "seconds": 0.04,
+      "seconds": 0.06,
       "note": ""
     },
     {
@@ -15202,7 +15233,7 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.19,
+      "seconds": 0.18,
       "note": ""
     },
     {
@@ -15210,7 +15241,7 @@
       "source": "crossref",
       "ok": true,
       "items": 5,
-      "seconds": 24.76,
+      "seconds": 18.48,
       "note": ""
     },
     {
@@ -15218,7 +15249,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 1.09,
+      "seconds": 1.13,
       "note": ""
     },
     {
@@ -15226,7 +15257,7 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.17,
+      "seconds": 0.23,
       "note": ""
     },
     {
@@ -15234,7 +15265,7 @@
       "source": "crossref",
       "ok": true,
       "items": 0,
-      "seconds": 23.98,
+      "seconds": 15.21,
       "note": ""
     },
     {
@@ -15242,7 +15273,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 1.04,
+      "seconds": 1.07,
       "note": ""
     },
     {
@@ -15250,7 +15281,7 @@
       "source": "openalex",
       "ok": true,
       "items": 3,
-      "seconds": 0.43,
+      "seconds": 0.3,
       "note": ""
     },
     {
@@ -15258,9 +15289,81 @@
       "source": "crossref",
       "ok": true,
       "items": 5,
-      "seconds": 25.37,
+      "seconds": 16.31,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.44,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 14.8,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.29,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 14.71,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 13.18,
       "note": ""
     }
   ],
-  "generated": "2026-12-18 17:13"
+  "generated": "2026-12-18 17:37"
 }
