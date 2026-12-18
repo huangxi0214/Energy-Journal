@@ -3,6 +3,12 @@ name: Energy Journal
 on:
   push:
     branches: [main]
+    paths:
+      - '.github/workflows/daily.yml'
+      - 'config.json'
+      - 'jalert/**'
+      - 'data/**'
+      - 'run.py'
   schedule:
     # 07:30 in Asia/Shanghai
     - cron: '30 23 * * *'
@@ -12,6 +18,11 @@ on:
         description: '回查天数（留空时自动选择）'
         required: false
         type: string
+      cards_only:
+        description: '仅重新生成网页，跳过检索'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -36,21 +47,16 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Verify and unpack initial project
-        if: hashFiles('energy-source.zip') != ''
-        run: |
-          echo '98606d0fdc72af806f1d377476ddf12271dcd170edf2e0d0afae1484ab0fe298  energy-source.zip' | sha256sum -c -
-          python -m zipfile -e energy-source.zip .
-          git rm -- energy-source.zip
       - name: Check topics, collection and exports
         run: python -m unittest discover -s tests
       - name: Build the journal
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           DEEPL_AUTH_KEY: ${{ secrets.DEEPL_AUTH_KEY }}
+          CARDS_ONLY: ${{ inputs.cards_only }}
           DAYS: ${{ inputs.days }}
         run: |
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
+          if [ "$CARDS_ONLY" = true ]; then
             python run.py --cards
           elif [ -n "$DAYS" ]; then
             python run.py --once --days "$DAYS" --no-push
@@ -62,7 +68,8 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- .gitattributes .gitignore LICENSE README.md config.json run.py run_daily.cmd data docs jalert notes reports state tests tools
+          git add -- docs/index.html reports state/seen.sqlite
+          if [ -f state/translations.json ]; then git add -- state/translations.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update energy journal $(date +%F)"
             git push origin HEAD:main
