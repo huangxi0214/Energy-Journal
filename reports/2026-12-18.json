@@ -1,10 +1,10 @@
 {
   "date": "2026-12-18",
   "days": 14,
-  "updated": "2026-12-18T17:06:47",
-  "fetched": 1820,
-  "matched": 364,
-  "new_total": 364,
+  "updated": "2026-12-18T17:13:27",
+  "fetched": 458,
+  "matched": 81,
+  "new_total": 370,
   "entries": [
     {
       "item": {
@@ -14385,6 +14385,279 @@
           }
         ]
       }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01683-3",
+        "title": "Molecular-feature-refined machine-learning classification of organosulfates and nitrooxy-organosulfates: revealing chemical fingerprints and sources in industrial atmospheres",
+        "url": "https://www.nature.com/articles/s41612-026-01683-3",
+        "doi": "10.1038/s41612-026-01683-3",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-18",
+        "abstract": "Abstract Organosulfates (OSs) and nitrooxy-organosulfates (NOSs) are important constituents of organic aerosol, yet their molecular characteristics and sources in industrial regions remain poorly resolved. Moreover, conventional formula-based classification struggles to categorize boundary formulas, complicating source attribution. Non-target screening of 36 summer and autumn PM 2.5 samples from a petrochemical-steel-port region in Hebei Province, North China, yielded 341 OS/NOS molecular formulas (220 OSs and 121 NOSs). To improve classification reliability, we developed a molecular-feature-refined machine learning framework that incorporates features reflecting molecular bonding and structure, and further adjusts Random Forest’s class probabilities for boundary formulas using nitrate-corrected descriptors, including double-bond equivalents (DBE-N) and aromaticity equivalent (X c,NOSs ). The framework quantified classification confidence and revised 34.9% of the initial assignments. Spatiotemporal analysis and source apportionment revealed pronounced regional heterogeneity. The petrochemical-steel-port industrial area was dominated by industrial-related emissions (27.2%), biomass and coal combustion (21.7%), and transport emissions (18.7%), and was selectively enriched in low-unsaturation aliphatic OSs (e.g., C 8 H 16 O 6 S, C 15 H 30 O 5 S) and highly oxygenated NOSs (e.g., C 6 H 12 N 2 O 10 S, C 6 H 11 NO 9 S), with C 9 H 18 O 4 S identified as a characteristic marker of petrochemical activities. Conversely, residential area showed strong summer enhancement driven by highly oxygenated photochemical isoprene- and monoterpene-derived products from biogenic emissions (30.5%). This study provides direct molecular evidence that industrial activity reshapes particulate OS/NOS composition, offering a transferable classification and source-tracking framework.",
+        "authors": [
+          "Weiqiang Deng",
+          "Han Meng",
+          "Chao Wang",
+          "Lu Wang",
+          "Weitao Wang",
+          "Yan Shen",
+          "Weiwei Xu",
+          "Ruochen Yang",
+          "Xinshui Lei",
+          "Jukun Xiong",
+          "Meicheng Wen",
+          "Xue Yong"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-81098-z",
+        "title": "Early-life losses under cleaner air scenarios: a multi-stage micro-simulation projection across 48 LMICs",
+        "url": "https://doi.org/10.1038/s41467-026-81098-z",
+        "doi": "10.1038/s41467-026-81098-z",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-17",
+        "abstract": "Fine particulate matter (PM 2.5 ) harms early-life health, but assessments restricted to live births overlook losses occurring before birth. Here we develop a pregnancy–delivery–survival three-stage framework and perform a static, discrete-event micro-simulation study to project how many pregnancies, live births and infants surviving to age one would be gained if PM 2.5 were reduced to the World Health Organization interim targets. Using data on 148,132 women with pregnancy potential in 48 low- and middle-income countries, we combine machine-learning-derived individual transition probabilities with PM 2.5 exposure–response functions. Reducing PM 2.5 to 10 µg/m 3 is associated with 24.6 (95% confidence interval: 20.6–28.6) additional surviving infants per 1,000 women, through more pregnancies and fewer stillbirths and infant deaths. Across the 48 countries, this corresponds to 2.97 (2.36–3.46) million additional infants in 2020, or 4.71% of all infants, with the largest projected gains in the poorest wealth quintile. Cleaner air could reduce early-life losses and narrow health inequalities.",
+        "authors": [
+          "Mingkun Tong",
+          "Xinguang Fan",
+          "Yongjun Zhang",
+          "Guillaume Marois",
+          "Josephine Borghi",
+          "Tao Xue",
+          "Tong Zhu"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "particulate matter",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80485-w",
+        "title": "Spatiotemporal multi-omic atlas of pig testis defines molecular basis of mammalian spermatogenesis and male fertility",
+        "url": "https://doi.org/10.1038/s41467-026-80485-w",
+        "doi": "10.1038/s41467-026-80485-w",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-17",
+        "abstract": "Male fertility relies on the precise orchestration of molecular, metabolic, and cellular programs within the testis, yet the spatiotemporal mechanisms regulating these processes across a lifetime remain poorly defined. Here, we present a high-resolution spatiotemporal multi-omic single cell atlas of the pig testis, integrating 172,844 single-cell transcriptomes with 6.64 million spatially resolved cells across 13 developmental stages from fetal day 60 to reproductive decline stage (50 months). This resource defines a hierarchical framework of testicular cell populations and introduces a quantitative, spatially informed classification of seminiferous epithelial cycle stages. We delineate dynamic cell transitions and intercellular signaling networks that coordinate spermatogenesis, and uncover testicular microenvironmental regulatory circuits linking spermatid gene expression with localized metabolic domains. Furthermore, we demonstrate the utility of this spatiotemporal cell atlas in dissecting the genetic, molecular, and developmental architecture underlying semen quality traits in pigs and human male infertility. Altogether, we provide an invaluable resource ( https://ptsa.farmgtex.org ) for understanding spermatogenic regulation and its relevance to mammalian reproductive traits.",
+        "authors": [
+          "Siwen Wu",
+          "Pinli Hu",
+          "Zhili Li",
+          "Di Zhu",
+          "QianXi Liang",
+          "Qing Lin",
+          "Xing Yang",
+          "Xiaoxian Xu",
+          "Chaobin Qin",
+          "Junchao Wang",
+          "Meiqin Cai",
+          "Renqiang Yuan",
+          "Xuehua Li",
+          "Zilu Zhang",
+          "Dongze Li",
+          "Panjie Xia",
+          "Mingqiong Li",
+          "Lin Zhu",
+          "Hong Lan",
+          "Xiaolong Lu",
+          "Jing Liu",
+          "Jiuju Luo",
+          "Zhanwei Zhuang",
+          "Fumei Chen",
+          "Zhe Zhang",
+          "Wansheng Liu",
+          "Longqi Liu",
+          "Shuhong Zhao",
+          "Haiyong Zhou",
+          "Qingyou Liu",
+          "Haojing Shao",
+          "Lingzhao Fang",
+          "Yunxiang Zhao"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "能源地理与全球空间布局"
+        ],
+        "matches": [
+          {
+            "label": "能源地理与全球空间布局",
+            "term": "spatially resolved",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150165",
+        "title": "A framework for developing a vessel-level sustainability index for marine decarbonisation — Lessons learned from a Norwegian coastal fishing vessel",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150165",
+        "doi": "10.1016/j.jclepro.2026.150165",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2026-12-17",
+        "abstract": "This paper presents a structured framework for creating a vessel-level sustainability index and demonstrates its application to a representative Norwegian coastal fishing vessel. The framework combines quantitative and qualitative sustainability criteria using a four-level scoring scale, aggregates single-criterion scores into category scores, and derives an overall sustainability index through scenario-based weighting. Three power systems are assessed: a conventional diesel system, a diesel–battery hybrid, and an electric system with a hydrogen fuel cell and batteries. Results show that the conventional system performs well economically and socially but poorly environmentally. The electric system achieves the strongest environmental performance but faces high costs and social limitations. The hybrid system provides the most balanced performance across the sustainability dimensions and performs most stable across weighting scenarios. The discussion highlights the influence of methodological choices, including weighting preferences, normalisation approaches, and benchmark selection, on assessment outcomes. These findings provide methodological lessons for future sustainability assessments beyond the presented case study.",
+        "authors": [
+          "Anna Sophia Hüllein",
+          "Børge Rokseth",
+          "Ingrid Bouwer Utne"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "abstract",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150210",
+        "title": "Integrated design and real-time control optimization of methanol-fueled hybrid electric marine propulsion systems considering regulated and unregulated emissions",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150210",
+        "doi": "10.1016/j.jclepro.2026.150210",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2026-12-17",
+        "abstract": "Methanol is a promising alternative marine fuel with the potential to reduce life-cycle greenhouse gas emissions. However, exhaust from methanol engines can contain unburned methanol (CH 3 OH) and formaldehyde (HCHO), both of which can harm human health. Optimizing engine operation solely to reduce fuel consumption or CO 2 emissions can inadvertently increase emissions of these hazardous pollutants. This study develops an emission-aware framework for joint system design and real-time energy management of a hybrid electric marine propulsion system powered by spark-ignition methanol engines. The framework combines five pollutants (CO, HC, NO x , CH 3 OH, and HCHO) into an impact-based Integrated Air Quality Emission Index (IAQEI) and uses a marginal trade-off criterion to quantify the trade-off between the index and CO 2 emissions. A nested design–control co-optimization sizes the methanol engine and battery energy storage system to minimize system life-cycle cost while establishing a baseline optimal energy management strategy. For real-time operation, a battery digital twin updates the battery's estimated state of health online, and direct multi-step quantile regression learns state-of-charge envelopes from dynamic programming solutions for use in an extended model predictive controller (e-MPC). In a case study of a midsize vehicle and passenger ferry, the proposed configuration reduced mean brake-specific CH 3 OH and HCHO emissions by 34.6% and 20.3%, respectively, and well-to-wake CO 2e emissions by 5.1%, compared with a conventional mechanically driven methanol propulsion system. Under off-cycle operation and battery aging, the learning-assisted controller reduced battery degradation by up to 7.1% and mean computation time per control update by 46.1% relative to conventional e-MPC, with comparable fuel consumption. The framework supports comprehensive pollution reduction in methanol-fueled hybrid electric propulsion by combining emission-aware engine operation, optimal sizing of propulsion system components, and real-time optimal control that accounts for battery degradation and changes in vessel operating profiles.",
+        "authors": [
+          "Bo Pang",
+          "Siyang Liu",
+          "Haijia Zhu",
+          "Zuomin Dong"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "CO2减排与碳排放",
+          "生命周期与技术经济评价",
+          "空气污染",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2 emissions",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "life cycle cost",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "空气污染",
+            "term": "air quality",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117803",
+        "title": "Reviewing sector-integrated models for European energy system decarbonization",
+        "url": "https://doi.org/10.1016/j.rser.2026.117803",
+        "doi": "10.1016/j.rser.2026.117803",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2026-12-16",
+        "abstract": "Political decision-making for European decarbonization can be supported by sector-integrated energy system models. As no comprehensive comparison of such models exists, this systematic review provides a comparative assessment of European sector-integrated energy system models based on their methodological, spatial, and temporal characteristics, with particular emphasis on their sectoral and technical resolution. We identify Balmorel, JRC-EU-TIMES, PRIMES, PyPSA-Eur-Sec (v0.6.0), Sector-Coupled Euro-Calliope, and TEMOA-Europe as the most recent model instances within our scope. The comparison reveals fundamental trade-offs between model characteristics: higher spatial resolution is frequently achieved at the expense of temporal resolution and foresight, as exemplified by Sector-Coupled Euro-Calliope, which resolves NUTS-1 regions but applies single-year optimization. Instead, the models optimizing transition pathways resolve nationally, except for the single-node TEMOA-Europe, and combine either fine temporal resolution with myopic foresight (PyPSA-Eur-Sec and Balmorel) or coarser temporal representations with perfect foresight (JRC-EU-TIMES and TEMOA-Europe). Similarly, PRIMES, TEMOA-Europe, and JRC-EU-TIMES represent a broad range of technologies but trade off spatial and temporal resolution. Furthermore, we identify limited representation of emerging energy demands and mitigation options, including data centers, direct air capture, agriculture, and greenhouse gases beyond C O 2 , which may become increasingly relevant in future energy systems. Our review supports model selection for European research applications by focusing on the capabilities of specific model implementations, which may differ from the theoretical capabilities of their underlying frameworks.",
+        "authors": [
+          "Maike Gnirß",
+          "Thomas Schöb",
+          "Jochen Linßen",
+          "Detlef Stolten",
+          "Jann Michael Weinand"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "数据中心用电",
+          "CDR碳移除与负排放",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "数据中心用电",
+            "term": "data centers",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "direct air capture",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gases",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
     }
   ],
   "statuses": [
@@ -14393,23 +14666,23 @@
       "source": "rss",
       "ok": true,
       "items": 75,
-      "seconds": 0.84,
+      "seconds": 0.09,
       "note": ""
     },
     {
       "journal": "Nature",
       "source": "openalex",
       "ok": true,
-      "items": 100,
-      "seconds": 1.51,
-      "note": "匿名查询仅首批 100 条，源端匹配 151 条"
+      "items": 51,
+      "seconds": 0.7,
+      "note": ""
     },
     {
       "journal": "Nature",
       "source": "crossref",
       "ok": true,
-      "items": 207,
-      "seconds": 20.34,
+      "items": 66,
+      "seconds": 29.15,
       "note": ""
     },
     {
@@ -14417,23 +14690,23 @@
       "source": "rss",
       "ok": true,
       "items": 42,
-      "seconds": 0.92,
+      "seconds": 0.18,
       "note": ""
     },
     {
       "journal": "Science",
       "source": "openalex",
       "ok": true,
-      "items": 32,
-      "seconds": 1.25,
+      "items": 36,
+      "seconds": 0.31,
       "note": ""
     },
     {
       "journal": "Science",
       "source": "crossref",
       "ok": true,
-      "items": 91,
-      "seconds": 15.05,
+      "items": 47,
+      "seconds": 11.43,
       "note": ""
     },
     {
@@ -14441,23 +14714,23 @@
       "source": "rss",
       "ok": true,
       "items": 90,
-      "seconds": 0.78,
+      "seconds": 0.11,
       "note": ""
     },
     {
       "journal": "Proceedings of the National Academy of Sciences",
       "source": "openalex",
       "ok": true,
-      "items": 100,
-      "seconds": 1.78,
-      "note": "匿名查询仅首批 100 条，源端匹配 143 条"
+      "items": 30,
+      "seconds": 0.63,
+      "note": ""
     },
     {
       "journal": "Proceedings of the National Academy of Sciences",
       "source": "crossref",
       "ok": true,
-      "items": 169,
-      "seconds": 28.2,
+      "items": 30,
+      "seconds": 25.9,
       "note": ""
     },
     {
@@ -14465,23 +14738,23 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.73,
+      "seconds": 0.07,
       "note": ""
     },
     {
       "journal": "Nature Climate Change",
       "source": "openalex",
       "ok": true,
-      "items": 9,
-      "seconds": 0.91,
+      "items": 2,
+      "seconds": 0.37,
       "note": ""
     },
     {
       "journal": "Nature Climate Change",
       "source": "crossref",
       "ok": true,
-      "items": 10,
-      "seconds": 6.99,
+      "items": 2,
+      "seconds": 4.6,
       "note": ""
     },
     {
@@ -14489,23 +14762,23 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.68,
+      "seconds": 0.07,
       "note": ""
     },
     {
       "journal": "Nature Energy",
       "source": "openalex",
       "ok": true,
-      "items": 3,
-      "seconds": 1.06,
+      "items": 0,
+      "seconds": 0.29,
       "note": ""
     },
     {
       "journal": "Nature Energy",
       "source": "crossref",
       "ok": true,
-      "items": 3,
-      "seconds": 10.56,
+      "items": 0,
+      "seconds": 2.29,
       "note": ""
     },
     {
@@ -14513,71 +14786,71 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.66,
+      "seconds": 0.07,
       "note": ""
     },
     {
       "journal": "Nature Geoscience",
-      "source": "openalex",
-      "ok": true,
-      "items": 3,
-      "seconds": 0.7,
-      "note": ""
-    },
-    {
-      "journal": "Nature Geoscience",
-      "source": "crossref",
-      "ok": true,
-      "items": 4,
-      "seconds": 3.15,
-      "note": ""
-    },
-    {
-      "journal": "Nature Sustainability",
-      "source": "rss",
-      "ok": true,
-      "items": 8,
-      "seconds": 0.44,
-      "note": ""
-    },
-    {
-      "journal": "Nature Sustainability",
       "source": "openalex",
       "ok": true,
       "items": 1,
-      "seconds": 0.9,
+      "seconds": 0.57,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 15.64,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
       "note": ""
     },
     {
       "journal": "Nature Sustainability",
       "source": "crossref",
       "ok": true,
-      "items": 2,
-      "seconds": 30.21,
+      "items": 1,
+      "seconds": 32.62,
       "note": ""
     },
     {
       "journal": "Nature Cities",
       "source": "rss",
-      "ok": false,
-      "items": 0,
-      "seconds": 0.66,
-      "note": "not well-formed (invalid token): line 14, column 4"
+      "ok": true,
+      "items": 8,
+      "seconds": 1.09,
+      "note": ""
     },
     {
       "journal": "Nature Cities",
       "source": "openalex",
       "ok": true,
-      "items": 2,
-      "seconds": 0.83,
+      "items": 0,
+      "seconds": 0.31,
       "note": ""
     },
     {
       "journal": "Nature Cities",
       "source": "crossref",
       "ok": true,
-      "items": 2,
-      "seconds": 29.22,
+      "items": 0,
+      "seconds": 31.8,
       "note": ""
     },
     {
@@ -14585,7 +14858,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.39,
+      "seconds": 0.03,
       "note": ""
     },
     {
@@ -14593,15 +14866,15 @@
       "source": "openalex",
       "ok": true,
       "items": 100,
-      "seconds": 1.44,
-      "note": "匿名查询仅首批 100 条，源端匹配 487 条"
+      "seconds": 1.09,
+      "note": "匿名查询仅首批 100 条，源端匹配 121 条"
     },
     {
       "journal": "Nature Communications",
       "source": "crossref",
       "ok": true,
-      "items": 582,
-      "seconds": 101.94,
+      "items": 143,
+      "seconds": 29.7,
       "note": ""
     },
     {
@@ -14609,7 +14882,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.72,
+      "seconds": 0.03,
       "note": ""
     },
     {
@@ -14617,15 +14890,15 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.62,
+      "seconds": 0.16,
       "note": ""
     },
     {
       "journal": "Nature Reviews Earth & Environment",
       "source": "crossref",
       "ok": true,
-      "items": 3,
-      "seconds": 31.18,
+      "items": 0,
+      "seconds": 29.61,
       "note": ""
     },
     {
@@ -14633,23 +14906,23 @@
       "source": "rss",
       "ok": true,
       "items": 48,
-      "seconds": 0.94,
+      "seconds": 0.08,
       "note": ""
     },
     {
       "journal": "Science Advances",
       "source": "openalex",
       "ok": true,
-      "items": 100,
-      "seconds": 1.82,
-      "note": "匿名查询仅首批 100 条，源端匹配 118 条"
+      "items": 43,
+      "seconds": 0.81,
+      "note": ""
     },
     {
       "journal": "Science Advances",
       "source": "crossref",
       "ok": true,
-      "items": 124,
-      "seconds": 30.35,
+      "items": 48,
+      "seconds": 23.66,
       "note": ""
     },
     {
@@ -14657,7 +14930,7 @@
       "source": "rss",
       "ok": true,
       "items": 11,
-      "seconds": 0.89,
+      "seconds": 0.07,
       "note": ""
     },
     {
@@ -14665,47 +14938,47 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 3.23,
+      "seconds": 0.16,
       "note": ""
     },
     {
       "journal": "One Earth",
       "source": "crossref",
       "ok": true,
-      "items": 1,
-      "seconds": 29.88,
+      "items": 0,
+      "seconds": 23.2,
       "note": ""
     },
     {
       "journal": "Energy & Environmental Science",
       "source": "openalex",
       "ok": true,
-      "items": 1,
-      "seconds": 0.62,
+      "items": 0,
+      "seconds": 0.2,
       "note": ""
     },
     {
       "journal": "Energy & Environmental Science",
       "source": "crossref",
       "ok": true,
-      "items": 34,
-      "seconds": 35.39,
+      "items": 2,
+      "seconds": 22.46,
       "note": ""
     },
     {
       "journal": "Environmental Science & Technology",
       "source": "openalex",
       "ok": true,
-      "items": 100,
-      "seconds": 1.69,
-      "note": "匿名查询仅首批 100 条，源端匹配 105 条"
+      "items": 23,
+      "seconds": 0.39,
+      "note": ""
     },
     {
       "journal": "Environmental Science & Technology",
       "source": "crossref",
       "ok": true,
-      "items": 123,
-      "seconds": 37.61,
+      "items": 28,
+      "seconds": 23.09,
       "note": ""
     },
     {
@@ -14713,23 +14986,23 @@
       "source": "rss",
       "ok": true,
       "items": 56,
-      "seconds": 0.6,
+      "seconds": 0.04,
       "note": ""
     },
     {
       "journal": "Renewable and Sustainable Energy Reviews",
       "source": "openalex",
       "ok": true,
-      "items": 32,
-      "seconds": 1.42,
+      "items": 4,
+      "seconds": 0.26,
       "note": ""
     },
     {
       "journal": "Renewable and Sustainable Energy Reviews",
       "source": "crossref",
       "ok": true,
-      "items": 37,
-      "seconds": 39.35,
+      "items": 6,
+      "seconds": 21.98,
       "note": ""
     },
     {
@@ -14737,23 +15010,23 @@
       "source": "rss",
       "ok": true,
       "items": 66,
-      "seconds": 0.6,
+      "seconds": 0.04,
       "note": ""
     },
     {
       "journal": "Renewable Energy",
       "source": "openalex",
       "ok": true,
-      "items": 42,
-      "seconds": 0.83,
+      "items": 4,
+      "seconds": 0.27,
       "note": ""
     },
     {
       "journal": "Renewable Energy",
       "source": "crossref",
       "ok": true,
-      "items": 68,
-      "seconds": 39.83,
+      "items": 13,
+      "seconds": 22.57,
       "note": ""
     },
     {
@@ -14761,7 +15034,7 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.84,
+      "seconds": 0.23,
       "note": ""
     },
     {
@@ -14769,7 +15042,7 @@
       "source": "crossref",
       "ok": true,
       "items": 0,
-      "seconds": 34.9,
+      "seconds": 20.63,
       "note": ""
     },
     {
@@ -14777,23 +15050,23 @@
       "source": "rss",
       "ok": true,
       "items": 72,
-      "seconds": 0.6,
+      "seconds": 0.04,
       "note": ""
     },
     {
       "journal": "Applied Energy",
       "source": "openalex",
       "ok": true,
-      "items": 94,
-      "seconds": 1.19,
+      "items": 12,
+      "seconds": 0.26,
       "note": ""
     },
     {
       "journal": "Applied Energy",
       "source": "crossref",
       "ok": true,
-      "items": 107,
-      "seconds": 31.48,
+      "items": 14,
+      "seconds": 24.04,
       "note": ""
     },
     {
@@ -14801,7 +15074,7 @@
       "source": "rss",
       "ok": true,
       "items": 24,
-      "seconds": 0.66,
+      "seconds": 0.06,
       "note": ""
     },
     {
@@ -14809,15 +15082,15 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.71,
+      "seconds": 0.18,
       "note": ""
     },
     {
       "journal": "Earth's Future",
       "source": "crossref",
       "ok": true,
-      "items": 9,
-      "seconds": 29.42,
+      "items": 2,
+      "seconds": 21.42,
       "note": ""
     },
     {
@@ -14825,7 +15098,7 @@
       "source": "rss",
       "ok": true,
       "items": 36,
-      "seconds": 0.57,
+      "seconds": 0.04,
       "note": ""
     },
     {
@@ -14833,15 +15106,15 @@
       "source": "openalex",
       "ok": true,
       "items": 1,
-      "seconds": 0.77,
+      "seconds": 0.19,
       "note": ""
     },
     {
       "journal": "Global Environmental Change",
       "source": "crossref",
       "ok": true,
-      "items": 3,
-      "seconds": 28.31,
+      "items": 1,
+      "seconds": 19.59,
       "note": ""
     },
     {
@@ -14849,23 +15122,23 @@
       "source": "rss",
       "ok": true,
       "items": 73,
-      "seconds": 0.59,
+      "seconds": 0.04,
       "note": ""
     },
     {
       "journal": "Journal of Cleaner Production",
       "source": "openalex",
       "ok": true,
-      "items": 23,
-      "seconds": 1.29,
+      "items": 16,
+      "seconds": 0.34,
       "note": ""
     },
     {
       "journal": "Journal of Cleaner Production",
       "source": "crossref",
       "ok": true,
-      "items": 93,
-      "seconds": 25.94,
+      "items": 18,
+      "seconds": 23.62,
       "note": ""
     },
     {
@@ -14873,23 +15146,23 @@
       "source": "rss",
       "ok": true,
       "items": 13,
-      "seconds": 0.83,
+      "seconds": 0.21,
       "note": ""
     },
     {
       "journal": "Environmental Research Letters",
       "source": "openalex",
       "ok": true,
-      "items": 51,
-      "seconds": 1.25,
+      "items": 10,
+      "seconds": 0.43,
       "note": ""
     },
     {
       "journal": "Environmental Research Letters",
       "source": "crossref",
       "ok": true,
-      "items": 32,
-      "seconds": 28.24,
+      "items": 2,
+      "seconds": 23.81,
       "note": ""
     },
     {
@@ -14897,23 +15170,23 @@
       "source": "rss",
       "ok": true,
       "items": 24,
-      "seconds": 0.37,
+      "seconds": 0.04,
       "note": ""
     },
     {
       "journal": "Geophysical Research Letters",
       "source": "openalex",
       "ok": true,
-      "items": 41,
-      "seconds": 1.44,
+      "items": 12,
+      "seconds": 1.07,
       "note": ""
     },
     {
       "journal": "Geophysical Research Letters",
       "source": "crossref",
       "ok": true,
-      "items": 47,
-      "seconds": 28.38,
+      "items": 12,
+      "seconds": 27.23,
       "note": ""
     },
     {
@@ -14921,23 +15194,47 @@
       "source": "rss",
       "ok": true,
       "items": 100,
-      "seconds": 1.05,
+      "seconds": 0.04,
       "note": ""
     },
     {
       "journal": "Energy Economics",
       "source": "openalex",
       "ok": true,
-      "items": 13,
-      "seconds": 1.1,
+      "items": 0,
+      "seconds": 0.19,
       "note": ""
     },
     {
       "journal": "Energy Economics",
       "source": "crossref",
       "ok": true,
-      "items": 21,
-      "seconds": 28.52,
+      "items": 5,
+      "seconds": 24.76,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.09,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 23.98,
       "note": ""
     },
     {
@@ -14945,49 +15242,25 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.36,
+      "seconds": 1.04,
       "note": ""
     },
     {
       "journal": "npj Climate and Atmospheric Science",
       "source": "openalex",
       "ok": true,
-      "items": 23,
-      "seconds": 1.81,
+      "items": 3,
+      "seconds": 0.43,
       "note": ""
     },
     {
       "journal": "npj Climate and Atmospheric Science",
       "source": "crossref",
       "ok": true,
-      "items": 26,
-      "seconds": 27.36,
-      "note": ""
-    },
-    {
-      "journal": "npj Clean Energy",
-      "source": "rss",
-      "ok": false,
-      "items": 0,
-      "seconds": 1.01,
-      "note": "站点返回网页，未返回 RSS"
-    },
-    {
-      "journal": "npj Clean Energy",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 1.99,
-      "note": ""
-    },
-    {
-      "journal": "npj Clean Energy",
-      "source": "crossref",
-      "ok": true,
-      "items": 0,
-      "seconds": 3.34,
+      "items": 5,
+      "seconds": 25.37,
       "note": ""
     }
   ],
-  "generated": "2026-12-18 17:06"
+  "generated": "2026-12-18 17:13"
 }
