@@ -1,10 +1,10 @@
 {
   "date": "2026-12-18",
   "days": 14,
-  "updated": "2026-12-18T17:37:54",
-  "fetched": 462,
-  "matched": 82,
-  "new_total": 371,
+  "updated": "2026-12-18T17:40:34",
+  "fetched": 1851,
+  "matched": 386,
+  "new_total": 388,
   "entries": [
     {
       "item": {
@@ -14689,6 +14689,587 @@
           }
         ]
       }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.eneco.2026.109762",
+        "title": "Energy Poverty and Life Satisfaction: Measurement and Affective Pathways",
+        "url": "https://doi.org/10.1016/j.eneco.2026.109762",
+        "doi": "10.1016/j.eneco.2026.109762",
+        "journal": "Energy Economics",
+        "issn": "0140-9883",
+        "date": "2026-12-14",
+        "abstract": "This paper examines the relationship between energy poverty and life satisfaction in Germany using German Socio-Economic Panel data for 2010–2024. We compare five energy-poverty measures using individual and year fixed effects. Energy poverty is consistently associated with lower life satisfaction, but the magnitude varies considerably across measures. The association is substantially larger for reported inability to keep the home adequately warm than for expenditure-based measures and remains evident above the conventional income-poverty threshold. Exploratory pathway analysis links energy poverty to greater health worries, sadness and less frequent happiness. Both the baseline and pathway associations attenuate substantially with temporal separation. The findings suggest that energy poverty has welfare dimensions not fully captured by income or energy expenditure alone and highlight the importance of energy-service deprivation for assessing the distributional consequences of energy and climate policy.",
+        "authors": [
+          "Emmanuel Asane-Otoo",
+          "Abigail Opokua Asare"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "减排政策与能源战略"
+        ],
+        "matches": [
+          {
+            "label": "减排政策与能源战略",
+            "term": "climate policy",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tste.2026.3760981",
+        "title": "Mechanism and Mitigation of Transient Voltage Fluctuations Caused by Repeated LVRT in PMSG-based Wind Turbine Generators",
+        "url": "https://doi.org/10.1109/tste.2026.3760981",
+        "doi": "10.1109/tste.2026.3760981",
+        "journal": "IEEE Transactions on Sustainable Energy",
+        "issn": "1949-3029",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Zenghui Yao",
+          "Wenkai Dong",
+          "Zhen Gong",
+          "Xiaorong Xie"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind turbine",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tste.2026.3761403",
+        "title": "Coordinated Converter-Side Damping Control for Torsional Suppression in Grid-Forming Type-IV Wind Turbines",
+        "url": "https://doi.org/10.1109/tste.2026.3761403",
+        "doi": "10.1109/tste.2026.3761403",
+        "journal": "IEEE Transactions on Sustainable Energy",
+        "issn": "1949-3029",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Zishuo Huang",
+          "Chenhui Lin",
+          "Qi Wang",
+          "Wenchuan Wu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind turbines",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tste.2026.3762669",
+        "title": "A MIMO-IO-MFAC Individual Pitch Control Method for Load Mitigation of Floating Offshore Wind Turbines",
+        "url": "https://doi.org/10.1109/tste.2026.3762669",
+        "doi": "10.1109/tste.2026.3762669",
+        "journal": "IEEE Transactions on Sustainable Energy",
+        "issn": "1949-3029",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Haoran Ma",
+          "Yajuan Liu",
+          "Jianping Zhou"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind turbines",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tste.2026.3762591",
+        "title": "Adaptive Generator Tripping Method Considering the Dynamic Kinetic Energy Margin of Wind Turbines for Wind Power-Integrated Power Systems",
+        "url": "https://doi.org/10.1109/tste.2026.3762591",
+        "doi": "10.1109/tste.2026.3762591",
+        "journal": "IEEE Transactions on Sustainable Energy",
+        "issn": "1949-3029",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Jinxin Ouyang",
+          "Baixiang Huangfu",
+          "Jianfeng Yu",
+          "Bofei Yang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 36,
+        "labels": [
+          "电力系统",
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "风电与光伏",
+            "term": "wind power",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tste.2026.3762626",
+        "title": "Real-Time Aggregation of Cross-Node Virtual Power Plants for Dispatch: Reachability Recursion and Economic Characterization",
+        "url": "https://doi.org/10.1109/tste.2026.3762626",
+        "doi": "10.1109/tste.2026.3762626",
+        "journal": "IEEE Transactions on Sustainable Energy",
+        "issn": "1949-3029",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Ming Li",
+          "Xinrui Liu",
+          "Yushuai Li",
+          "Yufei Sun",
+          "Qiuye Sun",
+          "Tingwen Huang",
+          "David Wenzhong Gao"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "virtual power plants",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tste.2026.3764121",
+        "title": "Frequency-Secure Capacity Planning of High-Renewable Isolated Polar Microgrids Using a Certified Multi-Timescale Second-Order Model",
+        "url": "https://doi.org/10.1109/tste.2026.3764121",
+        "doi": "10.1109/tste.2026.3764121",
+        "journal": "IEEE Transactions on Sustainable Energy",
+        "issn": "1949-3029",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Zikun Yang",
+          "Yu Su",
+          "Tao Wang",
+          "Yucan Zhao",
+          "Qinglai Guo",
+          "Hongbin Sun",
+          "Bin Wang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrids",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3761171",
+        "title": "Distributed Norm-Free Event-Triggered Control with Performance Recovery for Voltage Unbalance Compensation and Negative-Sequence Current Sharing in Islanded AC Microgrids",
+        "url": "https://doi.org/10.1109/tsg.2026.3761171",
+        "doi": "10.1109/tsg.2026.3761171",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Peiran Zhang",
+          "Zhenbin Zhang",
+          "Josep Pou"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrids",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3761348",
+        "title": "Resilient Cooperative Control of Cyber-physical AC Microgrids Against Cyber Attacks Based on Hybrid Automata and Tube Model Predictive Control",
+        "url": "https://doi.org/10.1109/tsg.2026.3761348",
+        "doi": "10.1109/tsg.2026.3761348",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Kaishun Xiahou",
+          "Qunjie Zhou",
+          "Jiehui Zheng",
+          "Chuanyue Li",
+          "Xueyan Zhao"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrids",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3762044",
+        "title": "FDI Attack Resilient Distributed Control for Grid-forming Inverters in Islanded AC Microgrids",
+        "url": "https://doi.org/10.1109/tsg.2026.3762044",
+        "doi": "10.1109/tsg.2026.3762044",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Ganesh Marasini",
+          "Zhihua Qu",
+          "Gabriel E. Mejia-Ruiz"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrids",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3762504",
+        "title": "Dynamic Microgrid Formation for Resilient Active Distribution Networks: A Bi-Level Reinforcement Learning Approach",
+        "url": "https://doi.org/10.1109/tsg.2026.3762504",
+        "doi": "10.1109/tsg.2026.3762504",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Ruoheng Wang",
+          "Siqi Bu",
+          "Shengwei Wang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrid",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3763847",
+        "title": "A Modular DSO-ISO Coordination Framework via Demand-Response Flexibility",
+        "url": "https://doi.org/10.1109/tsg.2026.3763847",
+        "doi": "10.1109/tsg.2026.3763847",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Zelong Lu",
+          "Jianxue Wang",
+          "Yan Meng",
+          "Lei Yan",
+          "Zuyi Li",
+          "Mohammad Shahidehpour"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "demand response",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3764387",
+        "title": "Power Converter DC Link Ripple and Network Unbalance as Active Constraints in Distribution System Optimal Power Flow",
+        "url": "https://doi.org/10.1109/tsg.2026.3764387",
+        "doi": "10.1109/tsg.2026.3764387",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Matthew Deakin",
+          "Rahmat Heidari",
+          "Xu Deng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "optimal power flow",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3761603",
+        "title": "Bound Tightening Method for Integer Variables of Legacy Control Devices for Multi-Period Optimal Power Flow in Radial Distribution Grids",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3761603",
+        "doi": "10.1109/tpwrs.2026.3761603",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "João R. Muniz",
+          "Ellen C. Souza",
+          "José M. Arroyo",
+          "Eduardo N. Asada"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "optimal power flow",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3761397",
+        "title": "Headroom as a Grid Service in Software-Defined Power Grids: A Peak-to-Peak Control Design Approach",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3761397",
+        "doi": "10.1109/tpwrs.2026.3761397",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Zhongda Chu",
+          "Fei Teng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power grids",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3761760",
+        "title": "Low-Carbon Economic Operation of Power System Considering Regulation of Industrial Loads",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3761760",
+        "doi": "10.1109/tpwrs.2026.3761760",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Gengrui Chen",
+          "Hongxun Hui",
+          "Yi Ding",
+          "Yonghua Song"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power system",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3762352",
+        "title": "Machine Learning for Physical Simulation Challenge Results and Retrospective Analysis: Power Grid Use Case",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3762352",
+        "doi": "10.1109/tpwrs.2026.3762352",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Milad Leyli-abadi",
+          "Jérôme Picault",
+          "Antoine Marot",
+          "Jean-Patrick Brunet",
+          "Agathe Gilain",
+          "Amarsagar Reddy Ramapuram Matavalam",
+          "Shaban Ghias Satti",
+          "Qingbin Jiang",
+          "Yang Liu",
+          "Dean Justin Ninalga"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "电力系统",
+          "电力系统与风光资源"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power grid",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "电力系统与风光资源",
+            "term": "power grid",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
     }
   ],
   "statuses": [
@@ -14697,23 +15278,23 @@
       "source": "rss",
       "ok": true,
       "items": 75,
-      "seconds": 1.24,
+      "seconds": 0.2,
       "note": ""
     },
     {
       "journal": "Nature",
       "source": "openalex",
       "ok": true,
-      "items": 51,
-      "seconds": 0.68,
-      "note": ""
+      "items": 100,
+      "seconds": 0.82,
+      "note": "匿名查询仅首批 100 条，源端匹配 154 条"
     },
     {
       "journal": "Nature",
       "source": "crossref",
       "ok": true,
-      "items": 66,
-      "seconds": 13.55,
+      "items": 207,
+      "seconds": 10.68,
       "note": ""
     },
     {
@@ -14721,23 +15302,23 @@
       "source": "rss",
       "ok": true,
       "items": 42,
-      "seconds": 0.17,
+      "seconds": 0.18,
       "note": ""
     },
     {
       "journal": "Science",
       "source": "openalex",
       "ok": true,
-      "items": 36,
-      "seconds": 0.7,
+      "items": 68,
+      "seconds": 0.63,
       "note": ""
     },
     {
       "journal": "Science",
       "source": "crossref",
       "ok": true,
-      "items": 47,
-      "seconds": 11.55,
+      "items": 91,
+      "seconds": 3.29,
       "note": ""
     },
     {
@@ -14745,23 +15326,23 @@
       "source": "rss",
       "ok": true,
       "items": 90,
-      "seconds": 0.23,
+      "seconds": 0.09,
       "note": ""
     },
     {
       "journal": "Proceedings of the National Academy of Sciences",
       "source": "openalex",
       "ok": true,
-      "items": 30,
-      "seconds": 0.51,
-      "note": ""
+      "items": 100,
+      "seconds": 0.77,
+      "note": "匿名查询仅首批 100 条，源端匹配 154 条"
     },
     {
       "journal": "Proceedings of the National Academy of Sciences",
       "source": "crossref",
       "ok": true,
-      "items": 30,
-      "seconds": 8.73,
+      "items": 169,
+      "seconds": 7.88,
       "note": ""
     },
     {
@@ -14769,119 +15350,119 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.07,
+      "seconds": 0.89,
       "note": ""
     },
     {
       "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 9,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 10,
+      "seconds": 17.31,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.95,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 19.85,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.93,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 4,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 14.63,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 20.25,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
       "source": "openalex",
       "ok": true,
       "items": 2,
-      "seconds": 0.4,
+      "seconds": 0.13,
       "note": ""
     },
     {
-      "journal": "Nature Climate Change",
+      "journal": "Nature Cities",
       "source": "crossref",
       "ok": true,
       "items": 2,
-      "seconds": 5.76,
-      "note": ""
-    },
-    {
-      "journal": "Nature Energy",
-      "source": "rss",
-      "ok": true,
-      "items": 8,
-      "seconds": 0.07,
-      "note": ""
-    },
-    {
-      "journal": "Nature Energy",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.34,
-      "note": ""
-    },
-    {
-      "journal": "Nature Energy",
-      "source": "crossref",
-      "ok": true,
-      "items": 0,
-      "seconds": 1.44,
-      "note": ""
-    },
-    {
-      "journal": "Nature Geoscience",
-      "source": "rss",
-      "ok": true,
-      "items": 8,
-      "seconds": 0.06,
-      "note": ""
-    },
-    {
-      "journal": "Nature Geoscience",
-      "source": "openalex",
-      "ok": true,
-      "items": 1,
-      "seconds": 0.35,
-      "note": ""
-    },
-    {
-      "journal": "Nature Geoscience",
-      "source": "crossref",
-      "ok": true,
-      "items": 1,
-      "seconds": 2.91,
-      "note": ""
-    },
-    {
-      "journal": "Nature Sustainability",
-      "source": "rss",
-      "ok": true,
-      "items": 8,
-      "seconds": 0.04,
-      "note": ""
-    },
-    {
-      "journal": "Nature Sustainability",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.19,
-      "note": ""
-    },
-    {
-      "journal": "Nature Sustainability",
-      "source": "crossref",
-      "ok": true,
-      "items": 1,
-      "seconds": 15.34,
-      "note": ""
-    },
-    {
-      "journal": "Nature Cities",
-      "source": "rss",
-      "ok": true,
-      "items": 8,
-      "seconds": 1.15,
-      "note": ""
-    },
-    {
-      "journal": "Nature Cities",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.16,
-      "note": ""
-    },
-    {
-      "journal": "Nature Cities",
-      "source": "crossref",
-      "ok": true,
-      "items": 0,
-      "seconds": 14.38,
+      "seconds": 17.96,
       "note": ""
     },
     {
@@ -14889,7 +15470,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.04,
+      "seconds": 0.02,
       "note": ""
     },
     {
@@ -14897,15 +15478,15 @@
       "source": "openalex",
       "ok": true,
       "items": 100,
-      "seconds": 1.11,
-      "note": "匿名查询仅首批 100 条，源端匹配 121 条"
+      "seconds": 0.84,
+      "note": "匿名查询仅首批 100 条，源端匹配 540 条"
     },
     {
       "journal": "Nature Communications",
       "source": "crossref",
       "ok": true,
-      "items": 143,
-      "seconds": 14.76,
+      "items": 583,
+      "seconds": 61.59,
       "note": ""
     },
     {
@@ -14913,7 +15494,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 0.05,
+      "seconds": 0.02,
       "note": ""
     },
     {
@@ -14921,15 +15502,15 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.18,
+      "seconds": 0.08,
       "note": ""
     },
     {
       "journal": "Nature Reviews Earth & Environment",
       "source": "crossref",
       "ok": true,
-      "items": 0,
-      "seconds": 14.4,
+      "items": 3,
+      "seconds": 21.87,
       "note": ""
     },
     {
@@ -14937,23 +15518,23 @@
       "source": "rss",
       "ok": true,
       "items": 48,
-      "seconds": 0.17,
+      "seconds": 0.14,
       "note": ""
     },
     {
       "journal": "Science Advances",
       "source": "openalex",
       "ok": true,
-      "items": 43,
-      "seconds": 0.68,
-      "note": ""
+      "items": 100,
+      "seconds": 0.8,
+      "note": "匿名查询仅首批 100 条，源端匹配 114 条"
     },
     {
       "journal": "Science Advances",
       "source": "crossref",
       "ok": true,
-      "items": 48,
-      "seconds": 14.26,
+      "items": 124,
+      "seconds": 22.06,
       "note": ""
     },
     {
@@ -14961,7 +15542,7 @@
       "source": "rss",
       "ok": true,
       "items": 11,
-      "seconds": 0.18,
+      "seconds": 0.33,
       "note": ""
     },
     {
@@ -14969,47 +15550,47 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 22.6,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
       "seconds": 0.16,
       "note": ""
     },
     {
-      "journal": "One Earth",
-      "source": "crossref",
-      "ok": true,
-      "items": 0,
-      "seconds": 13.96,
-      "note": ""
-    },
-    {
-      "journal": "Energy & Environmental Science",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.14,
-      "note": ""
-    },
-    {
       "journal": "Energy & Environmental Science",
       "source": "crossref",
       "ok": true,
-      "items": 2,
-      "seconds": 14.71,
+      "items": 34,
+      "seconds": 23.21,
       "note": ""
     },
     {
       "journal": "Environmental Science & Technology",
       "source": "openalex",
       "ok": true,
-      "items": 23,
-      "seconds": 0.5,
-      "note": ""
+      "items": 100,
+      "seconds": 0.76,
+      "note": "匿名查询仅首批 100 条，源端匹配 113 条"
     },
     {
       "journal": "Environmental Science & Technology",
       "source": "crossref",
       "ok": true,
-      "items": 28,
-      "seconds": 16.12,
+      "items": 124,
+      "seconds": 22.39,
       "note": ""
     },
     {
@@ -15017,23 +15598,23 @@
       "source": "rss",
       "ok": true,
       "items": 56,
-      "seconds": 0.09,
+      "seconds": 0.03,
       "note": ""
     },
     {
       "journal": "Renewable and Sustainable Energy Reviews",
       "source": "openalex",
       "ok": true,
-      "items": 4,
-      "seconds": 0.32,
+      "items": 33,
+      "seconds": 0.24,
       "note": ""
     },
     {
       "journal": "Renewable and Sustainable Energy Reviews",
       "source": "crossref",
       "ok": true,
-      "items": 6,
-      "seconds": 17.49,
+      "items": 37,
+      "seconds": 20.07,
       "note": ""
     },
     {
@@ -15048,16 +15629,16 @@
       "journal": "Renewable Energy",
       "source": "openalex",
       "ok": true,
-      "items": 4,
-      "seconds": 0.25,
+      "items": 51,
+      "seconds": 0.37,
       "note": ""
     },
     {
       "journal": "Renewable Energy",
       "source": "crossref",
       "ok": true,
-      "items": 13,
-      "seconds": 20.81,
+      "items": 68,
+      "seconds": 19.92,
       "note": ""
     },
     {
@@ -15065,7 +15646,7 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.16,
+      "seconds": 0.09,
       "note": ""
     },
     {
@@ -15073,7 +15654,7 @@
       "source": "crossref",
       "ok": true,
       "items": 0,
-      "seconds": 19.9,
+      "seconds": 20.64,
       "note": ""
     },
     {
@@ -15081,23 +15662,23 @@
       "source": "rss",
       "ok": true,
       "items": 72,
-      "seconds": 0.08,
+      "seconds": 0.04,
       "note": ""
     },
     {
       "journal": "Applied Energy",
       "source": "openalex",
       "ok": true,
-      "items": 12,
-      "seconds": 0.3,
+      "items": 99,
+      "seconds": 0.69,
       "note": ""
     },
     {
       "journal": "Applied Energy",
       "source": "crossref",
       "ok": true,
-      "items": 14,
-      "seconds": 20.39,
+      "items": 107,
+      "seconds": 20.15,
       "note": ""
     },
     {
@@ -15105,7 +15686,7 @@
       "source": "rss",
       "ok": true,
       "items": 24,
-      "seconds": 0.14,
+      "seconds": 0.1,
       "note": ""
     },
     {
@@ -15113,15 +15694,15 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.21,
+      "seconds": 0.09,
       "note": ""
     },
     {
       "journal": "Earth's Future",
       "source": "crossref",
       "ok": true,
-      "items": 2,
-      "seconds": 22.32,
+      "items": 9,
+      "seconds": 20.52,
       "note": ""
     },
     {
@@ -15129,23 +15710,23 @@
       "source": "rss",
       "ok": true,
       "items": 36,
-      "seconds": 0.07,
+      "seconds": 0.03,
       "note": ""
     },
     {
       "journal": "Global Environmental Change",
       "source": "openalex",
       "ok": true,
-      "items": 1,
-      "seconds": 0.22,
+      "items": 2,
+      "seconds": 0.13,
       "note": ""
     },
     {
       "journal": "Global Environmental Change",
       "source": "crossref",
       "ok": true,
-      "items": 1,
-      "seconds": 20.9,
+      "items": 3,
+      "seconds": 18.4,
       "note": ""
     },
     {
@@ -15153,23 +15734,23 @@
       "source": "rss",
       "ok": true,
       "items": 73,
-      "seconds": 0.09,
+      "seconds": 0.04,
       "note": ""
     },
     {
       "journal": "Journal of Cleaner Production",
       "source": "openalex",
       "ok": true,
-      "items": 16,
-      "seconds": 0.41,
+      "items": 32,
+      "seconds": 0.28,
       "note": ""
     },
     {
       "journal": "Journal of Cleaner Production",
       "source": "crossref",
       "ok": true,
-      "items": 18,
-      "seconds": 20.1,
+      "items": 93,
+      "seconds": 18.96,
       "note": ""
     },
     {
@@ -15177,23 +15758,23 @@
       "source": "rss",
       "ok": true,
       "items": 13,
-      "seconds": 0.26,
+      "seconds": 0.5,
       "note": ""
     },
     {
       "journal": "Environmental Research Letters",
       "source": "openalex",
       "ok": true,
-      "items": 10,
-      "seconds": 0.44,
+      "items": 52,
+      "seconds": 0.32,
       "note": ""
     },
     {
       "journal": "Environmental Research Letters",
       "source": "crossref",
       "ok": true,
-      "items": 2,
-      "seconds": 17.11,
+      "items": 32,
+      "seconds": 19.11,
       "note": ""
     },
     {
@@ -15201,23 +15782,23 @@
       "source": "rss",
       "ok": true,
       "items": 24,
-      "seconds": 0.06,
+      "seconds": 0.09,
       "note": ""
     },
     {
       "journal": "Geophysical Research Letters",
       "source": "openalex",
       "ok": true,
-      "items": 12,
-      "seconds": 0.43,
+      "items": 46,
+      "seconds": 0.31,
       "note": ""
     },
     {
       "journal": "Geophysical Research Letters",
       "source": "crossref",
       "ok": true,
-      "items": 12,
-      "seconds": 18.43,
+      "items": 47,
+      "seconds": 20.01,
       "note": ""
     },
     {
@@ -15225,23 +15806,23 @@
       "source": "rss",
       "ok": true,
       "items": 100,
-      "seconds": 0.06,
+      "seconds": 0.05,
       "note": ""
     },
     {
       "journal": "Energy Economics",
       "source": "openalex",
       "ok": true,
-      "items": 0,
-      "seconds": 0.18,
+      "items": 14,
+      "seconds": 0.17,
       "note": ""
     },
     {
       "journal": "Energy Economics",
       "source": "crossref",
       "ok": true,
-      "items": 5,
-      "seconds": 18.48,
+      "items": 21,
+      "seconds": 20.9,
       "note": ""
     },
     {
@@ -15249,7 +15830,7 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 1.13,
+      "seconds": 0.73,
       "note": ""
     },
     {
@@ -15257,7 +15838,7 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.23,
+      "seconds": 0.1,
       "note": ""
     },
     {
@@ -15265,7 +15846,7 @@
       "source": "crossref",
       "ok": true,
       "items": 0,
-      "seconds": 15.21,
+      "seconds": 19.31,
       "note": ""
     },
     {
@@ -15273,71 +15854,71 @@
       "source": "rss",
       "ok": true,
       "items": 8,
-      "seconds": 1.07,
+      "seconds": 0.01,
       "note": ""
     },
     {
       "journal": "npj Climate and Atmospheric Science",
       "source": "openalex",
       "ok": true,
-      "items": 3,
-      "seconds": 0.3,
-      "note": ""
-    },
-    {
-      "journal": "npj Climate and Atmospheric Science",
-      "source": "crossref",
-      "ok": true,
-      "items": 5,
-      "seconds": 16.31,
-      "note": ""
-    },
-    {
-      "journal": "IEEE Transactions on Power Systems",
-      "source": "rss",
-      "ok": true,
-      "items": 50,
-      "seconds": 0.44,
-      "note": ""
-    },
-    {
-      "journal": "IEEE Transactions on Power Systems",
-      "source": "openalex",
-      "ok": true,
-      "items": 0,
-      "seconds": 0.15,
-      "note": ""
-    },
-    {
-      "journal": "IEEE Transactions on Power Systems",
-      "source": "crossref",
-      "ok": true,
-      "items": 2,
-      "seconds": 14.8,
-      "note": ""
-    },
-    {
-      "journal": "IEEE Transactions on Smart Grid",
-      "source": "rss",
-      "ok": true,
-      "items": 50,
+      "items": 25,
       "seconds": 0.29,
       "note": ""
     },
     {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 27,
+      "seconds": 23.54,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.62,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 23.11,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
       "journal": "IEEE Transactions on Smart Grid",
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.15,
+      "seconds": 0.1,
       "note": ""
     },
     {
       "journal": "IEEE Transactions on Smart Grid",
       "source": "crossref",
       "ok": true,
-      "items": 1,
-      "seconds": 14.71,
+      "items": 11,
+      "seconds": 25.2,
       "note": ""
     },
     {
@@ -15345,7 +15926,7 @@
       "source": "rss",
       "ok": true,
       "items": 50,
-      "seconds": 0.2,
+      "seconds": 0.13,
       "note": ""
     },
     {
@@ -15353,17 +15934,17 @@
       "source": "openalex",
       "ok": true,
       "items": 0,
-      "seconds": 0.21,
+      "seconds": 0.12,
       "note": ""
     },
     {
       "journal": "IEEE Transactions on Sustainable Energy",
       "source": "crossref",
       "ok": true,
-      "items": 1,
-      "seconds": 13.18,
+      "items": 9,
+      "seconds": 25.68,
       "note": ""
     }
   ],
-  "generated": "2026-12-18 17:37"
+  "generated": "2026-12-18 17:40"
 }
