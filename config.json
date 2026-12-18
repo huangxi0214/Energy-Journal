@@ -1145,6 +1145,27 @@
       "rss": "https://www.nature.com/npjclimatsci.rss",
       "enabled": true,
       "priority": 26
+    },
+    {
+      "name": "IEEE Transactions on Power Systems",
+      "issn": "0885-8950",
+      "rss": "https://ieeexplore.ieee.org/rss/TOC59.XML",
+      "enabled": true,
+      "priority": 27
+    },
+    {
+      "name": "IEEE Transactions on Smart Grid",
+      "issn": "1949-3053",
+      "rss": "https://ieeexplore.ieee.org/rss/TOC5165411.XML",
+      "enabled": true,
+      "priority": 28
+    },
+    {
+      "name": "IEEE Transactions on Sustainable Energy",
+      "issn": "1949-3029",
+      "rss": "https://ieeexplore.ieee.org/rss/TOC5165391.XML",
+      "enabled": true,
+      "priority": 29
     }
   ],
   "push": {

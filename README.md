@@ -2,7 +2,7 @@
 
 **[进入在线文献中心 →](https://huangxi0214.github.io/Energy-Journal/)**　·　[查看日报](reports/)　·　[查看更新记录](https://github.com/huangxi0214/Energy-Journal/actions/workflows/daily.yml)
 
-订阅 26 本期刊，按 25 个研究主题整理文章。打开网页就能查阅，无需在电脑上安装或运行程序。
+订阅 29 本期刊，按 25 个研究主题整理文章。打开网页就能查阅，无需在电脑上安装或运行程序。
 
 | 重点方向 | 检索内容举例 |
 | --- | --- |
