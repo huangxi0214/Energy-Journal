@@ -1,0 +1,85 @@
+name: Energy Journal
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 07:30 in Asia/Shanghai
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+    inputs:
+      days:
+        description: '回查天数（留空时自动选择）'
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: energy-journal
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      TZ: Asia/Shanghai
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify and unpack initial project
+        if: hashFiles('energy-source.zip') != ''
+        run: |
+          echo '98606d0fdc72af806f1d377476ddf12271dcd170edf2e0d0afae1484ab0fe298  energy-source.zip' | sha256sum -c -
+          python -m zipfile -e energy-source.zip .
+          git rm -- energy-source.zip
+      - name: Check topics, collection and exports
+        run: python -m unittest discover -s tests
+      - name: Build the journal
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          DEEPL_AUTH_KEY: ${{ secrets.DEEPL_AUTH_KEY }}
+          DAYS: ${{ inputs.days }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            python run.py --cards
+          elif [ -n "$DAYS" ]; then
+            python run.py --once --days "$DAYS" --no-push
+          else
+            python run.py --once --no-push
+          fi
+          test -s docs/index.html
+      - name: Save the updated library
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- .gitattributes .gitignore LICENSE README.md config.json run.py run_daily.cmd data docs jalert notes reports state tests tools
+          if ! git diff --cached --quiet; then
+            git commit -m "Update energy journal $(date +%F)"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
