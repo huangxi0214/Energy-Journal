@@ -1,0 +1,1493 @@
+{
+  "date": "2026-12-20",
+  "days": 3,
+  "updated": "2026-12-20T10:06:11",
+  "fetched": 273,
+  "matched": 47,
+  "new_total": 20,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129621",
+        "title": "Physics-guided hybrid deep learning for physically consistent and robust output forecasting of multi-energy complementary power systems",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129621",
+        "doi": "10.1016/j.apenergy.2026.129621",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Ying Song",
+          "Jianqiu Zhou",
+          "Jin Yan",
+          "Rongyue Sun",
+          "Yu Peng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129523",
+        "title": "Thermodynamic cost of annual adequacy in solar hydrogen microgrids: restricted advanced exergy pareto optimisation using a hydrogen resilience number",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129523",
+        "doi": "10.1016/j.apenergy.2026.129523",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Hooman Mehdizadeh-Rad",
+          "Maurizio Cirrincione",
+          "Sami Azam",
+          "Pranjal Kumar",
+          "Bahman Shabani",
+          "Luis Herrera Diaz",
+          "Suresh Thennadil"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 36,
+        "labels": [
+          "电力系统",
+          "可再生能源制氢"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrids",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "可再生能源制氢",
+            "term": "solar hydrogen",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129638",
+        "title": "Predictive energy management for extended-range hybrid mining trucks: A multi-objective framework integrating driving condition forecasting and life-cycle assessment",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129638",
+        "doi": "10.1016/j.apenergy.2026.129638",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Yao Lu",
+          "Zhiqiang Lin",
+          "Zengliang Zhao",
+          "Yuzhen Yuan",
+          "Minyuan Jiang",
+          "Yangjun Cao"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "life cycle assessment",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129517",
+        "title": "Operationally-secure scheduling of renewable-hydrogen microgrids: Physical-economic trade-off efficiency in islanding resilience",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129517",
+        "doi": "10.1016/j.apenergy.2026.129517",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Hojun Lee",
+          "JiWoong Choi",
+          "Fangxing Li",
+          "Minhan Yoon"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 45,
+        "labels": [
+          "电力系统",
+          "可再生能源制氢",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrids",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "可再生能源制氢",
+            "term": "renewable hydrogen",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "renewable hydrogen",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129557",
+        "title": "Hydrologically constrained hydropower representation in PyPSA-Eur: Implications for European energy system planning",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129557",
+        "doi": "10.1016/j.apenergy.2026.129557",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Valeria Amato",
+          "Davide Selva",
+          "Alice di Bella",
+          "Andrea Ficchì",
+          "Filippo Pecci",
+          "Andrea Castelletti"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "地热与其他可再生能源"
+        ],
+        "matches": [
+          {
+            "label": "地热与其他可再生能源",
+            "term": "hydropower",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.gloenvcha.2026.103279",
+        "title": "A global analysis of climate justice integration in urban adaptation plans",
+        "url": "https://doi.org/10.1016/j.gloenvcha.2026.103279",
+        "doi": "10.1016/j.gloenvcha.2026.103279",
+        "journal": "Global Environmental Change",
+        "issn": "0959-3780",
+        "date": "2027-02",
+        "abstract": "",
+        "authors": [
+          "Sidique Gawusu",
+          "Seidu Abdulai Jamatutu",
+          "Abubakari Ahmed",
+          "Alfred Dongzagla",
+          "Abdul-Rashid Adam",
+          "Abdul Alim Ibrahim",
+          "Mohammed Okoe Alhassan"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "减排政策与能源战略"
+        ],
+        "matches": [
+          {
+            "label": "减排政策与能源战略",
+            "term": "climate justice",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01632-0",
+        "title": "Source-aware diagnosis distinguishes structural resemblance from initialized decadal drought predictability over East Asia",
+        "url": "https://www.nature.com/articles/s41612-026-01632-0",
+        "doi": "10.1038/s41612-026-01632-0",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-19",
+        "abstract": "npj Climate and Atmospheric Science, Published online: 19 December 2026; doi:10.1038/s41612-026-01632-0 Source-aware diagnosis distinguishes structural resemblance from initialized decadal drought predictability over East Asia",
+        "authors": [
+          "OkYeon Kim"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "drought",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "drought",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl125568",
+        "title": "Contrasting Shifts in Tropical Cyclone Seasonality Across Global Basins",
+        "url": "https://doi.org/10.1029/2026gl125568",
+        "doi": "10.1029/2026gl125568",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-19",
+        "abstract": "Abstract Tropical cyclone (TC) seasonality is commonly summarized using monthly counts or first/last‐storm dates, approaches that can obscure subtle timing changes and multi‐modal regimes. We develop a distribution‐based framework that quantifies seasonality across seven major basins during the 1980–2024 period. Daily TC activity is converted to circular time and modeled within 15‐year rolling windows with mixtures of von Mises distributions, yielding percentiles of onset, central timing and decay, and their changes over time are tested statistically through a permutation approach. The North Atlantic tropical‐storm season starts about 12 days/decade earlier, the Eastern Pacific season ends later, and the late Western Pacific tropical‐storm season moves earlier, similar to the post‐monsoon North Indian hurricanes. Indicators of favorable conditions for cyclone formation change in the same direction in most basins, but not in the North Atlantic, where storms develop earlier without a strong indication of the environment becoming favorable any sooner.",
+        "authors": [
+          "Dario Treppiedi",
+          "Gabriele Villarini",
+          "Enrico Scoccimarro",
+          "Wenchang Yang",
+          "Gabriel A. Vecchi",
+          "Leonardo V. Noto"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "tropical cyclone",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1021/acs.est.6c10274",
+        "title": "Sulfur-Induced Surface Acidic and Electronic Modulation Promoting the Valorization of Alcohol-Based VOCs to Olefins",
+        "url": "https://doi.org/10.1021/acs.est.6c10274",
+        "doi": "10.1021/acs.est.6c10274",
+        "journal": "Environmental Science & Technology",
+        "issn": "0013-936X",
+        "date": "2026-12-19",
+        "abstract": "Abstract Upgrading alcohol volatile organic compounds (VOCs) from the electronics and printing industries to high-value olefins offers a potential carbon valorization pathway compared to conventional catalytic oxidation. However, ambiguous alcohol dehydration mechanisms hinder rational catalyst design for resource recovery. Herein, the sulfur-modified TiO2 (S-TiO2) catalyst significantly outperforms S-free TiO2 for the valorization of C3/C4 alcohol-based VOCs. At 140 °C, S-TiO2 exhibits 283-fold higher isopropanol consumption and 1430-fold greater propylene formation rates than TiO2. Atomic-level analyses suggest possible sulfur substitution for lattice oxygen in S-TiO2, forming localized Ti–S interactions, while complementary surface analyses identify coexisting SO42–. The sulfur species induce abundant vacancy clusters, coordinatively unsaturated Ti sites, and hydroxyls, which modulate the electronic structure and enhance acidity. Ab initio molecular dynamics (AIMD) simulations indicate that isopropanol dehydration on pristine TiO2 predominantly proceeds via a stepwise E2-like mechanism over Ti–O Lewis acid–base pairs. In contrast, on S-TiO2, terminal hydroxyls (Brønsted acid) and Ti (Lewis acid) synergistically catalyze this reaction, favoring a stepwise E1 mechanism. Beyond providing molecular-level insights into sulfur-regulated active sites, this work highlights the environmental significance of selective catalytic conversion in controlling VOC pollution, advancing chemical recycling, with potential implications for carbon emissions reduction.",
+        "authors": [
+          "Honghong Zhang",
+          "Ning Liu",
+          "Peijie Ma",
+          "Xiang Liu",
+          "Zhiwei Wang",
+          "Lu Wei",
+          "Zhiquan Hou",
+          "Yuxi Liu",
+          "Hongxing Dai",
+          "Zhenxia Zhao",
+          "Daojian Cheng",
+          "Liangshi Wang",
+          "Jiguang Deng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "emissions reduction",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1021/acs.est.6c11117",
+        "title": "Airport Emissions and Pulmonary Inflammation: Comparative Effect of Particulate Matter from Airport and Urban Sources on the Human Alveolar Epithelium",
+        "url": "https://doi.org/10.1021/acs.est.6c11117",
+        "doi": "10.1021/acs.est.6c11117",
+        "journal": "Environmental Science & Technology",
+        "issn": "0013-936X",
+        "date": "2026-12-19",
+        "abstract": "Abstract Particulate matter (PM) emissions at airports cause increased ambient particle number (PN) concentrations downwind, yet their health impacts remain unclear. To investigate this, we measured ambient PN concentrations at a site 1.5 km northeast of London Gatwick Airport (LGW) and collected samples of ambient PM for 4 h, for offline in vitro cell exposure studies of a human respiratory epithelial cell line (TT-1). PN concentrations were dominated by ultrafine particles (UFPs) with geometric mean diameters below 100 nm (96.9% of total PN concentrations). When winds blew from the direction of LGW (Airport PM, wind direction 180–240°), PN concentrations were 7.95 ± 6.43 × 104 cm–3, 4.0-fold higher than when winds were from other directions (denoted Urban PM). TT-1 cells exposed to Airport PM for 24 h experienced significant increases in IL-6 mediator release (a 57% increase compared to the untreated control; p &lt; 0.001, 95% CI: 3.22–8.94). Conversely, TT-1 cells exposed to Urban PM experienced significant mitochondrial respiration (an 8% increase compared to the untreated control; p &lt; 0.05, 95% CI: 0.01–0.15) and increased IL-8 mediator release (a 2-fold increase compared to the untreated control; p &lt; 0.01, 95% CI: 2.08–6.57). These data support the possibility of a relationship between the source of the PM and the profile of cellular outcomes. We found a positive correlation among flight movements, wind direction, and PN concentrations (r = 0.55). Although annual WHO and UK Government air quality regulatory targets for PM and PN concentrations were not breached, our data indicate inflammation below these annual regulatory targets and that the respiratory effects of PM and PN near airports may be overlooked and the mechanisms and scale of impact on respiratory health require further investigation.",
+        "authors": [
+          "Georgia M. Gamble",
+          "Roger Teoh",
+          "Teresa D. Tetley",
+          "Marc E. J. Stettler"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "particulate matter",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-81144-w",
+        "title": "Machine learning-guided spatial omics for tissue-scale discovery of cell-type-specific architectures",
+        "url": "https://doi.org/10.1038/s41467-026-81144-w",
+        "doi": "10.1038/s41467-026-81144-w",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-18",
+        "abstract": "Multiplexed protein imaging enables spatially resolved analysis of molecular organization in tissue, but existing platforms are limited in scalability, throughput, and integration with RNA measurements and interpretable computational analysis. Here, we present an integrated spatial omics framework that combines multiplexed protein and RNA imaging with explainable machine learning to map cell-type-specific molecular and structural architectures at tissue scale. Using this platform, we profile up to 46 proteins and 79 RNA species across ~370,000 cells in male mouse brain at diffraction-limited subcellular resolution ( ~ 260 nm). We develop a scalable, open-source pipeline for large-scale image analysis and demonstrate that nuclear protein and chromatin features alone enable accurate brain cell-type classification and mapping of spatial organization. Explainable deep learning identifies interpretable, cell-type-specific subnuclear structural features, which we independently validate through quantitative analysis. This framework enables tissue-scale cell-type classification and structural feature discovery, providing a broadly applicable platform for mechanistic studies, high-content screening, and translational applications.",
+        "authors": [
+          "Yumin Lian",
+          "Diane-Yayra A Adjavon",
+          "Takashi Kawase",
+          "Jun Kim",
+          "Greg M. Fleishman",
+          "Stephan Preibisch",
+          "Jan Funke",
+          "Zhe J. Liu"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "能源地理与全球空间布局"
+        ],
+        "matches": [
+          {
+            "label": "能源地理与全球空间布局",
+            "term": "spatially resolved",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-81097-0",
+        "title": "NO2 drives para-selective oxidative nitration of phenol in droplets",
+        "url": "https://doi.org/10.1038/s41467-026-81097-0",
+        "doi": "10.1038/s41467-026-81097-0",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-18",
+        "abstract": "NO2 is a key precursor to tropospheric ozone and secondary aerosols, but whether it can directly initiate the oxidation of atmospheric organics has remained unclear. Here, we show that NO2 directly drives the oxidative nitration of phenol in aqueous droplets to form p-nitrophenol through an interfacial pathway that bypasses its limited solubility in bulk water. Isotope-tracing and quenching experiments identify NO2 as both the dominant oxidant and nitrating agent. Theoretical calculations reveal that NO2 adsorbed at the aqueous interface preferentially oxidises interface-enriched phenolate (PhO⁻), rather than neutral phenol (PhOH), to form a phenoxy radical (PhO•), followed by regioselective addition of NO2 at the para position and water-assisted proton transfer. This interfacial pathway provides a molecular basis for the unexpectedly high p-/o-nitrophenol ratios observed in cloud and fog waters, which are difficult to explain by bulk-water chemistry alone. Such isomeric signatures may therefore help elucidate nitrophenol sources and formation pathways and indicate the contribution of interfacial processing in atmospheric waters. Our results uncover an overlooked role of NO2 as an interfacial oxidant and nitrating agent and identify a previously unrecognised route to atmospheric nitrogen-containing organics. NO2 is a key precursor to tropospheric ozone and secondary aerosols, but whether it can directly initiate the oxidation of atmospheric organics has remained unclear. Here, the authors show that NO2 directly drives the oxidative nitration of phenol in aqueous droplets to form p-nitrophenol through an interfacial pathway that bypasses its limited solubility in bulk water.",
+        "authors": [
+          "Haiping Xiong",
+          "Wenbo You",
+          "Fangfang Ma",
+          "Runqi Zhang",
+          "Jiangbin Shu",
+          "Xinke Wang",
+          "Liwu Zhang",
+          "Hong-bin Xie",
+          "Christian George",
+          "Jonathan P. D. Abbatt",
+          "Jianmin Chen"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "空气污染",
+          "大气化学"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosols",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "大气化学",
+            "term": "tropospheric ozone",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80920-y",
+        "title": "Energy-transfer-driven photopolymerization with transient-persistent radical pairs for high-precision 3D printing",
+        "url": "https://doi.org/10.1038/s41467-026-80920-y",
+        "doi": "10.1038/s41467-026-80920-y",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-18",
+        "abstract": "Visible-light-driven polymerization is an important technology for precision photomanufacturing. Many conventional oxime ester-based photoinitiators, however, exhibit limited visible-light absorption, can release CO 2 upon photolysis, and often provide limited control over polymerization. Here, we report a modular two-component photoinitiating system based on triplet-triplet energy transfer (TTEnT) catalysis. This system, comprising a readily accessible benzophenone oxime carbonate and a thioxanthone photosensitizer, decouples light absorption from radical generation, enabling efficient N–O bond cleavage under visible-light irradiation with no detectable CO 2 evolution under our conditions. This process generates in situ a functionally complementary transient (O-centered alkoxycarbonyloxyl) and persistent (N-centered iminyl) radical pair (TPRP). The transient radical initiates rapid chain growth of acrylate/acrylamide monomers, while the persistent radical mediates controlled chain termination through the persistent radical effect (PRE), providing improved control over the polymerization. As a result, well-defined polymers with high monomer conversion, moderately narrow dispersities, and predominantly dual end-group fidelity are obtained. The system exhibits rapid kinetics under the investigated conditions and effective light-gated spatiotemporal control, and has been applied in high-precision DLP 3D printing, demonstrating potential for precision photomanufacturing.",
+        "authors": [
+          "Yanbing Wang",
+          "Haozheng Sun",
+          "Liuyan Wu",
+          "Ruobing Li",
+          "Yuyang Tang",
+          "Yinuo Song",
+          "Chengming Li",
+          "Jingsong You",
+          "Guangying Tan"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150214",
+        "title": "Let's close the loop: Towards a circular economy framework for heat pumps (CE-HP) in residential buildings",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150214",
+        "doi": "10.1016/j.jclepro.2026.150214",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2026-12-18",
+        "abstract": "While heat pumps significantly reduce greenhouse gas emissions in heating buildings, recent studies show increased environmental impacts in categories beyond climate change (burden-shifting). To mitigate burden-shifting, this work develops a circular economy framework for heat pumps in residential buildings that integrates circular strategies into an existing life cycle assessment of heat pumps and refrigerants. Four strategies of the R-strategy concept (reduce, repair, remanufacture, and recycle) are tailored to air-to-water heat pumps and implemented as seven scenarios. The framework couples the environmental assessment (Environmental Footprint 3.1 mid-points, ReCiPe 2016 end-points) with a charge-dependent efficiency decline and an economic model. Required data is taken from literature, the ecoinvent database, and two expert interviews. Under the current German electricity mix, five of six circular strategies, excluding the reference case of a reduced heat demand, reduce the environmental impacts. Remanufacturing yields the largest reduction in human health (10%), which increases to 23% under a future low-carbon electricity mix. In contrast, maintenance every two years instead of every ten years increases ozone depletion by 17% at additional costs of EUR 1413 (burden-shifting). For charge-sensitive units, the cost penalty largely vanishes, while the increase in ozone depletion persists. A Monte Carlo analysis identifies the service life, collection rate, heat pump mass, and material composition as dominant uncertainties. Since the economic assessment rests on sparse data and two expert interviews, the results identify starting points and pain points for further research. Harmonized data and a holistic assessment are key to implementing circular strategies for heat pumps already in early design stages.",
+        "authors": [
+          "Christian Vering",
+          "C Knieps",
+          "Raphael Kiesel",
+          "Cedric Maria Kötting",
+          "Moritz Beckschulte",
+          "Tim Klebig",
+          "Dirk Müller"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 15,
+        "labels": [
+          "CO2减排与碳排放",
+          "气候变化与极端天气",
+          "城市与环境空间建模",
+          "生命周期与技术经济评价",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "greenhouse gas emissions",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "城市与环境空间建模",
+            "term": "environmental assessment",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "life cycle assessment",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150200",
+        "title": "Understanding the environmental implications of solvent water content in reductive catalytic fractionation of poplar wood",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150200",
+        "doi": "10.1016/j.jclepro.2026.150200",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2026-12-18",
+        "abstract": "Partial replacement of alcohol with water has been proposed to reduce solvent requirements and improve the sustainability of reductive catalytic fractionation (RCF), but its environmental effects remain poorly understood. This study evaluated methanol/water and ethanol/water RCF systems containing 0–100 vol% water using coupled process simulation and life cycle assessment (LCA) across nine midpoint impact categories. Increasing water content reduced virgin alcohol requirements and solvent-related emissions but increased solvent-recovery energy, creating a tradeoff. Environmental responses varied among categories and solvent systems. Ethanol/water systems generally exhibited substantial improvements with increasing water content, whereas methanol/water systems showed smaller and more nonlinear responses, particularly for climate change, acidification, and particulate matter formation. As water content increased, solvent acquisition became less important while distillation and downstream contributions became more important in some scenarios. Despite this burden shifting, aggregated environmental performance generally improved with increasing water content for both solvent systems under the baseline modeling assumptions. Lower solvent loading reduced modeled impacts, while collecting dryer vapors produced category-dependent changes because recovery also required utilities. These results indicate that replacing alcohol with water does not inherently reduce environmental impacts; the benefits depend on the balance between reduced solvent burdens and increased recovery requirements. Background uncertainty limits the interpretation of scenario differences. Evaluating multiple environmental impact categories is therefore critical when assessing solvent strategies intended to improve the environmental sustainability of RCF.",
+        "authors": [
+          "Sayed Mahdi Hossaini",
+          "Nicole D. Berge"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "气候变化与极端天气",
+          "生命周期与技术经济评价",
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "life cycle assessment",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "空气污染",
+            "term": "particulate matter",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl124594",
+        "title": "Soil Amendments Provide a Potential Solution to Reduce Wetland Methane Emissions",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL124594?af=R",
+        "doi": "10.1029/2026gl124594",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-18",
+        "abstract": "Abstract Wetlands account for ∼30% of global methane (CH 4 ) emissions, with emissions rising due to climate warming. Chemical soil amendments may offer a CH 4 mitigation strategy, yet few studies directly compare their efficacy. We used microcosm incubations to evaluate effects of high and low concentrations of nitrate, iron, sulfate, and high-temperature biochar on net CH 4 production, and evaluated trade-offs in production of other greenhouse gases (GHGs). High concentrations of all amendments reduced CH 4 relative to controls, with strongest effects from biochar (10% by weight), which reduced net CH 4 production by 63% and CO 2 -equivalent net production by 51%. Microbial analyses suggest that biochar suppressed methanogens while supporting competing microbial groups, including Geobacter, sulfate-reducers, and methanotrophs. Biochar amendments offer promise for reducing wetland net GHG production in the lab; future studies should investigate field scalability and possible side effects.",
+        "authors": [
+          "Mira M. Lamble",
+          "Meredith E. Theus",
+          "Rachael E. Tomasko",
+          "Brittni L. Bertolet",
+          "Martha Braun",
+          "Jasmine Stovall",
+          "Joseph B. Yavitt",
+          "Brian Buma",
+          "Meredith A. Holgerson"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 15,
+        "labels": [
+          "CO2减排与碳排放",
+          "CDR碳移除与负排放",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "biochar",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "methane emissions",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129518",
+        "title": "Towards realistic energy harvesting for internet of things (IoT) – review of requirements, performance and applicability",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129518",
+        "doi": "10.1016/j.apenergy.2026.129518",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2026-12-18",
+        "abstract": "Large scale deployment of the I nternet o f T hings ( IoT ) networks is hindered by the lack of economically attractive and energy-efficient power devices. With the forecasted number of IoT nodes ( several billion ), reliable periodic battery maintenance and replacement would require massive human resources and generate tons of toxic battery waste. E nergy H arvesting ( EH ) could be an ideal candidate for powering low-power IoT nodes. Decades of intensive research resulted in EH performance improvement to the level where full energy autonomy for low-power IoT nodes could be offered but paradoxically powering IoT with EH is not a common practice. The EH applicability in IoT ecosystem is hindered by lack of universality. Indeed, the operating requirements of the nodes ( day/night, outdoor/indoor, in hidden and hard-to-reach locations ), still remain a significant challenge for EH . None of the existing conventional EH methods is capable of winning this challenge and generate energy everywhere, regardless of the installation spot. Moreover, the source-to-harvester contact quality is one of the important factors that requires careful installation. Photovoltaics do not work at night and in hidden places where light is unavailable; thermoelectric generator performance depends strongly on the thermal resistance to a hot source, and vibrational energy harvesters must be attached directly to vibrating objects, etc. This paper reviews recent progress in the EH field from a realistic perspective. In many review papers only performance, efficiency and other technical parameters are reported. In this paper, unlike prior reviews we take into consideration the full picture. The state-of-the-art EH solutions are confronted with all IoT requirements to compare their applicability. This is amount of harvested energy, size, suitability for monolithic integration, necessity of installation and universality. Based on the critical EH comparison with IoT requirements, an ideal and realistic EH solution for the entire IoT ecosystem is defined. Perfect EH for IoT would be an energy generation technique that works always and everywhere, forming a quasi-omnipresent energy source. Battery-free, self-supplying IoT nodes that can be deployed anywhere without installation remain beyond our current reach, but there are new research approaches towards this EH idea that would constitute a Holy Grail for IoT , ensuring its future expansion.",
+        "authors": [
+          "Naveed Ahmed",
+          "Maciej Haras",
+          "Maciej Filipiak",
+          "Bartłomiej Stonio",
+          "Lidia Łukasiak",
+          "Julia Gajewska",
+          "Thomas Skotnicki"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaics",
+            "field_name": "abstract",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129546",
+        "title": "A holistic agent-based analysis of V2X charging strategies: Economics, substation loading, and battery usage patterns",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129546",
+        "doi": "10.1016/j.apenergy.2026.129546",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2026-12-18",
+        "abstract": "The growing adoption of Battery Electric Vehicles (BEVs) is expected to increase electricity demand on regional distribution grids. Leveraging BEV flexibility can help accommodate this demand while providing economic benefits for BEV owners. This study compares two Vehicle-to-X (V2X) charging strategies aligned with current European and German regulatory frameworks: system-level Frequency Containment Reserve (FCR) market participation through aggregation, and local energy sharing modeled as Vehicle-to-Home Peer-to-Peer (V2home-P2P). Both strategies are evaluated regarding operational cost, low voltage substation loading, and BEV battery usage patterns. The analysis is conducted using a generalizable agent-based modeling framework representing BEVs, households, substations, charging points, and an EV aggregator for the town of Schutterwald in Germany. Results show strong seasonal dependency and a clear economic-technical trade-off. In winter, Frequency Containment Reserve (FCR) participation reduces net charging expenditures by 37% compared to V2home-P2P and by 57% compared to uncoordinated charging. In summer, V2home-P2P reduces expenditures by 52% compared to FCR by maximizing local photovoltaic self-consumption. However, V2home-P2P increases battery cycling to 1.9 times that of uncoordinated charging (versus 1.4 times for FCR) and doubles V2X operating hours. For grid planning, V2X strategies reduce peak loading at mixed and non-residential substations by up to 24%, but can trigger overloading at residential substations with high charger density. Furthermore, under grid-aware operation, load curtailment to prevent overloading causes up to 11.5% unmet FCR activation energy, revealing a conflict between system-level market commitments and local grid constraints.",
+        "authors": [
+          "Sermisha Narayana",
+          "Dominik Husarek",
+          "Benedikt Tepe",
+          "Martín Cornejo"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "电力系统",
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "electricity demand",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "abstract",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126888",
+        "title": "Waste-to-energy: A synergistic approach to enhance methane production from silage waste using biochar and nano-Fe3O4 under a weak magnetic field",
+        "url": "https://doi.org/10.1016/j.renene.2026.126888",
+        "doi": "10.1016/j.renene.2026.126888",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Yu Tang",
+          "Hongxiang Zhao",
+          "Ting Wang",
+          "Pan Wang",
+          "Yubo Zhang",
+          "Guangrou Lu",
+          "Meiyan Zhang",
+          "Shiyong Chen",
+          "Wenlong Gou",
+          "Ping Li"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CDR碳移除与负排放"
+        ],
+        "matches": [
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "biochar",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126889",
+        "title": "Experimental Investigation of Photovoltaic Module Performance Along a Latitudinal Transect Under Arctic Conditions: The TASE-V Case Study",
+        "url": "https://doi.org/10.1016/j.renene.2026.126889",
+        "doi": "10.1016/j.renene.2026.126889",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Erhan Arslan",
+          "Mehmet Das",
+          "Doğaç Baybars Işıler",
+          "Burcu Özsoy"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 5,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 11,
+      "seconds": 0.66,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 42,
+      "seconds": 0.24,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.53,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 11,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 12,
+      "seconds": 0.82,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.39,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 1.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.37,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.57,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.77,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.13,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.74,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 72,
+      "seconds": 0.35,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 97,
+      "seconds": 0.58,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.5,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 41,
+      "seconds": 0.25,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 42,
+      "seconds": 0.39,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.47,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 9,
+      "seconds": 1.06,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.64,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 5,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.72,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 59,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.76,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 72,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.21,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 1.28,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 89,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 25,
+      "seconds": 1.14,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 26,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 1.21,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 38,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 1.26,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 84,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 13,
+      "seconds": 1.13,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.54,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.72,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 37,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 17,
+      "seconds": 0.57,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.87,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.97,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.56,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.1,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 5,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 6,
+      "seconds": 0.4,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.61,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.76,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.54,
+      "note": ""
+    }
+  ],
+  "generated": "2026-12-20 10:06"
+}
