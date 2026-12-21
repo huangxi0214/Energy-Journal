@@ -1,0 +1,889 @@
+{
+  "date": "2026-12-21",
+  "days": 3,
+  "updated": "2026-12-21T10:28:08",
+  "fetched": 108,
+  "matched": 17,
+  "new_total": 5,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117797",
+        "title": "Excess heat integration from power-to-X in future district heating systems: A case study of Aalborg, Denmark",
+        "url": "https://doi.org/10.1016/j.rser.2026.117797",
+        "doi": "10.1016/j.rser.2026.117797",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Toke Borg Kjær Christensen",
+          "Martin Schmidt",
+          "Anders N. Andersen",
+          "Henrik Lund"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "power-to-x",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129623",
+        "title": "Path-dependent planning of green hydrogen infrastructure for industrial decarbonization under uncertainty",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129623",
+        "doi": "10.1016/j.apenergy.2026.129623",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Bishakha Rani Bhagwan Sahu",
+          "Zumbul Atan",
+          "Tej Singh",
+          "Vedant Singh"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "可再生能源制氢",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "可再生能源制氢",
+            "term": "green hydrogen",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "green hydrogen",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.gloenvcha.2026.103282",
+        "title": "Headwinds for conspiracy beliefs: The moderating roles of social and institutional context in local opposition to wind farms",
+        "url": "https://doi.org/10.1016/j.gloenvcha.2026.103282",
+        "doi": "10.1016/j.gloenvcha.2026.103282",
+        "journal": "Global Environmental Change",
+        "issn": "0959-3780",
+        "date": "2027-02",
+        "abstract": "",
+        "authors": [
+          "Kevin Winter",
+          "Leonie Ströbele",
+          "Laura Henn"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind farms",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80113-7",
+        "title": "A framework for assessing distributive justice and fairness in energy systems",
+        "url": "https://doi.org/10.1038/s41467-026-80113-7",
+        "doi": "10.1038/s41467-026-80113-7",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-20",
+        "abstract": "Abstract Ensuring that the costs and benefits of the energy transition are allocated fairly across society is a key challenge for energy system design. This paper introduces a framework to assess distributive justice in energy systems, combining a methodological structure with quantitative indices. The framework is applied to several energy systems and market solutions, including dynamic retail tariffs, local energy markets, residential flexibility schemes, wholesale electricity markets, and international financial flows supporting clean energy. For each case, the framework evaluates how the resulting outcomes align with fairness principles, including equality, equity, contribution-based fairness, and utilitarian fairness. Results show that egalitarian outcomes are promoted by national pricing, retail fixed tariffs, and water-filling allocation mechanisms in wholesale, retail, and local energy markets, respectively. In contrast, equity can be improved through flexibility schemes in areas where renewable generation coincides with higher levels of deprivation. Finally, we discuss how solutions across cyber-physical social energy systems can support distributive energy justice outcomes.",
+        "authors": [
+          "Benoit Couraud",
+          "Valentin Robu",
+          "Erwin Franquet",
+          "Merlinda Andoni",
+          "Ümit Cali",
+          "Zoya Pourmirza",
+          "Ahmad Taha",
+          "Si Chen",
+          "Jamie Blanche",
+          "Meiliu Wu",
+          "Wenshuo Tang",
+          "Shilong Yan",
+          "Satria Putra Kanugrahan",
+          "Yann Rozier",
+          "Clara Crivellaro",
+          "Mela Bettega",
+          "Mehmet Bozdal",
+          "Sonam Norbu",
+          "Jennifer Challinor",
+          "Bridgette Wessels",
+          "David Flynn"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "电力系统",
+          "能源转型与低碳技术",
+          "减排政策与能源战略"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "electricity markets",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "能源转型与低碳技术",
+            "term": "energy transition",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "减排政策与能源战略",
+            "term": "energy justice",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01618-y",
+        "title": "An autoencoder-based framework for detecting rare precipitation events over China",
+        "url": "https://www.nature.com/articles/s41612-026-01618-y",
+        "doi": "10.1038/s41612-026-01618-y",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-19",
+        "abstract": "Extreme precipitation events have profound societal impacts, yet existing definitions primarily emphasize rainfall intensity while overlooking spatial characteristics. Here, we developed a deep learning framework based on an Autoencoder reconstruction algorithm to identify rare precipitation events over China by jointly considering precipitation intensity and spatial distribution. Subsequently, four dominant spatial modes of the identified events are classified via the Hierarchical Density-Based Spatial Clustering of Applications with Noise (HDBSCAN) method, featuring extreme precipitation concentrated in the Jiang-Huai River Basin, South China, the South China coast, and the North China Plain. Moisture budget analysis shows that dynamically induced moisture transport dominates all four modes, whereas thermodynamic and nonlinear contributions are comparatively weak. The four modes are associated with distinct circulation combinations of the western North Pacific circulation anomalies, landfalling tropical cyclones, and orographic effect, and are further modulated by tropical sea surface temperature forcing and mid- to high-latitude Rossby wave trains. These findings provide a novel perspective for identifying extreme precipitation events and reveal distinct physical mechanisms underpinning each mode, offering critical insights for future climate research.",
+        "authors": [
+          "Yang Zhang",
+          "Ya Wang",
+          "Weichen Tao",
+          "Yong Liu",
+          "Haijie Li",
+          "Gang Huang"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "extreme precipitation",
+            "field_name": "abstract",
+            "points": 6
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 15.7,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 42,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 21.65,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 18.62,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 11.04,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 3.33,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 8.26,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 20.0,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.9,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 16.93,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 31,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 55,
+      "seconds": 23.24,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 21.28,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.31,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 20.87,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 25.69,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 26.39,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 27.6,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 61,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 5,
+      "seconds": 24.09,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 26.55,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 26.51,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 99,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 14,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 16,
+      "seconds": 23.23,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 26,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 24.39,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 39,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 23.6,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 6,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 7,
+      "seconds": 21.55,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.46,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 19.62,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 46,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 9,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 15,
+      "seconds": 21.4,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 76,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 19.47,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.03,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 20.31,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 20.89,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 20.36,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 19.59,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 19.28,
+      "note": ""
+    }
+  ],
+  "generated": "2026-12-21 10:28"
+}
