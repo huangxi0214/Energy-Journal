@@ -1,0 +1,2233 @@
+{
+  "date": "2026-12-22",
+  "days": 3,
+  "updated": "2026-12-22T12:05:47",
+  "fetched": 202,
+  "matched": 43,
+  "new_total": 37,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117818",
+        "title": "Colored building-integrated photovoltaics: A critical review of optical coloration strategies, performance trade-offs, and future pathways toward net-zero buildings",
+        "url": "https://doi.org/10.1016/j.rser.2026.117818",
+        "doi": "10.1016/j.rser.2026.117818",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Mohammad Khairul Basher",
+          "Boon Kar Yap",
+          "Mohammad Tariqul Islam",
+          "M. Khalid Hossain",
+          "Mohammad Nur-E-Alam"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "风电与光伏",
+          "能源转型与低碳技术"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaics",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "能源转型与低碳技术",
+            "term": "net zero",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129636",
+        "title": "Reactor-informed techno-economic assessment of a transoceanic power-to-chemical-to-power supply chain via a liquid organic hydrogen carrier: A multi-energy integrated framework",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129636",
+        "doi": "10.1016/j.apenergy.2026.129636",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Zhi-Qi Lin",
+          "Chong Wei Ong",
+          "Chun-Cheng Li",
+          "Wei-Jyun Wang",
+          "Cheng-Liang Chen"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "生命周期与技术经济评价",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "techno-economic assessment",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "hydrogen carrier",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129581",
+        "title": "Multi-geometry spatiotemporal learning for photovoltaic power: Single- and multi-site forecasting with missing-data robustness and attention-driven fusion",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129581",
+        "doi": "10.1016/j.apenergy.2026.129581",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Yuxiang Gao",
+          "Lu Liang",
+          "Youcai Liang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150244",
+        "title": "ESG controversies, climate risk, and renewable energy: Firm-level evidence on the social cost of carbon",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150244",
+        "doi": "10.1016/j.jclepro.2026.150244",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Mubasher Iqbal",
+          "Noman Arshed",
+          "Judit Oláh"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "气候变化与极端天气",
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate risk",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "social cost of carbon",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150238",
+        "title": "Coordinating end-use technologies and upstream energy supply in selected Tokyo passenger and road-freight subsectors: A LEAP scenario analysis",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150238",
+        "doi": "10.1016/j.jclepro.2026.150238",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Deming Kong",
+          "Lei Li",
+          "Shujie Sun",
+          "Deshi Kong",
+          "Hongbo Ren",
+          "Weisheng Zhou",
+          "Xuepeng Qian"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "综合评估模型（GCAM/IAM）"
+        ],
+        "matches": [
+          {
+            "label": "综合评估模型（GCAM/IAM）",
+            "term": "scenario analysis",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150085",
+        "title": "Methane production from sweet sorghum juice in UASB reactors in series: effects of organic loading rate and biochar on process stability and microbial dynamics",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150085",
+        "doi": "10.1016/j.jclepro.2026.150085",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Eliane Cristine Soares da Costa",
+          "Gabriel Richard da Silva Del Vecchio",
+          "Lucas Amoroso Lopes de Carvalho",
+          "Daniel Guariz Pinheiro",
+          "Rose Maria Duda",
+          "Roberto Alves de Oliveira"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CDR碳移除与负排放"
+        ],
+        "matches": [
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "biochar",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee05640g",
+        "title": "Ni–Mg interfacial engineering enables highly efficient and stable low-temperature CO 2 methanation",
+        "url": "https://doi.org/10.1039/d6ee05640g",
+        "doi": "10.1039/d6ee05640g",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027",
+        "abstract": "Silica-confined Ni–Mg-containing species favour formate-mediated CO 2 hydrogenation, enabling efficient low-temperature methane production.",
+        "authors": [
+          "Penghui Yan",
+          "Hong Peng",
+          "Yun Han",
+          "Guangyu Zhao",
+          "Yonggang Jin",
+          "Lei Ge",
+          "Desheng Feng",
+          "Hesamoddin Rabiee",
+          "Yilun Weng",
+          "Beibei Ma",
+          "Juntao Wang",
+          "John Vogrin",
+          "Michael Stockenhuber",
+          "Muxina Konarova",
+          "Aijun Du",
+          "Zhonghua Zhu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01631-1",
+        "title": "Stratosphere-troposphere exchange modulates summertime tropospheric ozone extremes over the Beijing metropolitan region",
+        "url": "https://www.nature.com/articles/s41612-026-01631-1",
+        "doi": "10.1038/s41612-026-01631-1",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-21",
+        "abstract": "npj Climate and Atmospheric Science, Published online: 21 December 2026; doi:10.1038/s41612-026-01631-1 Stratosphere-troposphere exchange modulates summertime tropospheric ozone extremes over the Beijing metropolitan region",
+        "authors": [
+          "Zhixiong Chen",
+          "Xiushu Qie",
+          "Xiangting Zeng",
+          "Yunhui Xie",
+          "Jianchun Bian",
+          "Rubin Jiang",
+          "Jane Liu",
+          "Dan Li",
+          "Zhixuan Bai",
+          "Jinqiang Zhang",
+          "Hongbo Zhang",
+          "Xiaoting Ji",
+          "Yonghong Wang",
+          "Jinsheng Chen",
+          "Hong He"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "大气化学"
+        ],
+        "matches": [
+          {
+            "label": "大气化学",
+            "term": "tropospheric ozone",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2616895123",
+        "title": "Aviation’s stratospheric SO 2 and aerosol signature revealed by a decade of in situ measurements",
+        "url": "https://doi.org/10.1073/pnas.2616895123",
+        "doi": "10.1073/pnas.2616895123",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-21",
+        "abstract": "Using aircraft-based measurements spanning 10 y and a wide geographical region, we have mapped the vertical and latitudinal extent of civil aviation’s sulfur dioxide (SO 2 ) and aerosol impact on the upper troposphere and lower stratosphere (UT/LS). Our analysis shows that SO 2 is a key and persistent signature of aviation emissions in the northern LS which generate a roughly fivefold enhancement in stratospheric SO 2 . While little is known about sulfur emissions from global aircraft operations due to a lack of current data on fuel sulfur, our observations show that atmospheric perturbations due to the current fleet include ubiquitous and dramatic increases in SO 2 and changes in aerosol number and size distributions throughout the northern LS. Direct emissions of particles in jet exhaust are unlikely to explain the observed aerosol concentrations, and instead new particle formation from diluted trace gas emissions from aviation in the stratosphere likely contributes to increased numbers of nucleation and accumulation mode particles. This has important consequences for the understanding of the aerosol optical depth of the stratosphere in its current state, and additionally under stratospheric aerosol injection (SAI) climate intervention scenarios. The dispersal of SO 2 into the LS using aircraft is frequently discussed as a potential SAI method, and the current fleet is affecting the northern LS in a manner that may be comparable to an early SAI scenario. This region of the atmosphere could be targeted for future measurements to refine understanding of chemical and microphysical processes controlling how SO 2 -SAI might impact the climate and stratospheric chemistry.",
+        "authors": [
+          "Andrew W. Rollins",
+          "Adam T. Ahern",
+          "Charles A. Brock",
+          "Zachary C. J. Decker",
+          "Sebastian Eastham",
+          "Colin Gurganus",
+          "Agnieszka Kupc",
+          "Ming Lyu",
+          "Gordon Novak",
+          "Pamela Rickly",
+          "Joshua P. Schwarz",
+          "Troy D. Thornberry",
+          "Eleanor M. Waxman",
+          "Christina J. Williamson"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41561-026-02145-4",
+        "title": "Widespread acute exposure and health impacts of surface nitrogen dioxide",
+        "url": "https://www.nature.com/articles/s41561-026-02145-4",
+        "doi": "10.1038/s41561-026-02145-4",
+        "journal": "Nature Geoscience",
+        "issn": "1752-0908",
+        "date": "2026-12-21",
+        "abstract": "Nature Geoscience, Published online: 21 December 2026; doi:10.1038/s41561-026-02145-4 Acute nitrogen dioxide exposure and its associated health risks are widespread worldwide, disproportionately affecting densely populated regions and nearly all megacities, according to a global daily surface nitrogen dioxide dataset developed using satellite observations and machine learning.",
+        "authors": [
+          "Jing Wei",
+          "Zhanqing Li",
+          "Zeyu Yang",
+          "Chi Li",
+          "Fan Cheng",
+          "Jun Wang",
+          "Kai Yang",
+          "Daniel Tong",
+          "Susan Anenberg",
+          "Gaige Hunter Kerr",
+          "Folkert Boersma",
+          "Kai Qin",
+          "Song Liu",
+          "Lin Sun",
+          "Jicheng Gong",
+          "Yuming Guo",
+          "Tong Zhu"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "空气污染",
+          "遥感"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "nitrogen dioxide",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "遥感",
+            "term": "satellite observations",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80780-6",
+        "title": "Spatiotemporal programming for sustainable urea electrosynthesis via electrochemical carbon capture",
+        "url": "https://www.nature.com/articles/s41467-026-80780-6",
+        "doi": "10.1038/s41467-026-80780-6",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-21",
+        "abstract": "Nature Communications, Published online: 21 December 2026; doi:10.1038/s41467-026-80780-6 Electrocatalytic coupling of carbon dioxide and nitrate offers a sustainable route to urea synthesis. Here, the authors report a pulsed electrochemical carbon capture strategy to enrich carbon dioxide near active sites and coordinate reactive intermediate generation for urea synthesis.",
+        "authors": [
+          "Qingshuo Li",
+          "Bincheng Xu",
+          "Yahui Li",
+          "Jinli Fan",
+          "Ying Wang"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "carbon dioxide",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80482-z",
+        "title": "Human adaptation to climate change drives increased pathogen spillover risk",
+        "url": "https://doi.org/10.1038/s41467-026-80482-z",
+        "doi": "10.1038/s41467-026-80482-z",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-21",
+        "abstract": "",
+        "authors": [
+          "Scott L. Nuismer",
+          "Waiguru Muriuki",
+          "Evan A. Eskew",
+          "Erin Clancey",
+          "Christopher H. Remien",
+          "Dismas C.O. Oketch",
+          "Dalmas Ochieng Omia",
+          "Ruth Njoroge",
+          "Samoel Ashimosi Khamadi",
+          "Isaac Ngere",
+          "John Gachochi",
+          "M. Kariuki Njenga",
+          "Eric Mogaka Osoro"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80790-4",
+        "title": "Solar-driven arene cleavage with CO2 consumption for wastewater treatment",
+        "url": "https://doi.org/10.1038/s41467-026-80790-4",
+        "doi": "10.1038/s41467-026-80790-4",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-21",
+        "abstract": "",
+        "authors": [
+          "Fangbo Yu",
+          "Yilong Ren",
+          "Junxiang Wu",
+          "Boxu Chen",
+          "Yuting Yin",
+          "Feng Wang",
+          "Shengjie Bai",
+          "Eric Lichtfouse",
+          "Ya Liu",
+          "Liejin Guo"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80888-9",
+        "title": "Predicting unprecedented hot temperature extreme occurrences up to a year in advance",
+        "url": "https://doi.org/10.1038/s41467-026-80888-9",
+        "doi": "10.1038/s41467-026-80888-9",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-21",
+        "abstract": "Abstract Unprecedented hot temperature extremes (UTEx) severely stress human and natural systems by exceeding historical climate ranges and regionally even breaching potential adaptability limits, making reliable predictions crucial. Using initialised decadal hindcasts and historical forcing simulations from the Coupled Model Intercomparison Project Phase 6, we explore to what extent UTEx can be predicted on interannual time scales. We find that the occurrence of UTEx in the following year can be skilfully predicted in some predominantly tropical regions using initialised climate predictions, while historical climate simulations show little skill. This suggests that to predict the annual occurrences of UTEx, correctly capturing the phase of climate variability is key. UTEx in these regions occur predominantly during El Niño years, grounding the prediction of such extremes in tropical Pacific predictability. Our findings establish the feasibility of predicting annual occurrences of unprecedented climate extremes, providing a foundation for future early warning systems.",
+        "authors": [
+          "P. De Luca",
+          "J. C. Acosta Navarro",
+          "E. M. Fischer",
+          "M. G. Donat"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "climate extremes",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate extremes",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-79616-0",
+        "title": "Evolution of the Antarctic climate-atmospheric CO2 phasing over the past five glacial terminations",
+        "url": "https://doi.org/10.1038/s41467-026-79616-0",
+        "doi": "10.1038/s41467-026-79616-0",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-21",
+        "abstract": "Abstract Determining the evolution of the phase relationship between Antarctic climate and atmospheric CO₂ variations across the glacial terminations is key to our understanding of the processes responsible for carbon cycle changes during global-scale warming transitions. Here we quantify the evolution of the Antarctic climate-atmospheric CO 2 phasing across the past five terminations using several statistical approaches in order to disentangle method-biased results from the climatic signal. To do so, we base our phasing analyses on new and existing high-resolution records from the EPICA Dome C ice core, namely the atmospheric CO₂ concentration and the isotopic composition of nitrogen (δ¹⁵N) which is considered a gas-phase proxy of Antarctic surface climate during terminations. Our analysis reveals that the phasing at the onset of the termination depends on the considered methodology and termination. Conversely, peak atmospheric CO₂ concentrations lag Antarctic climate change by ~500 years at the end of terminations regardless of the methodology used, a value similar to that observed during millennial-scale variability of the last glacial period. These results suggest that the final stages of deglaciations may be marked by related millennial-scale mechanisms.",
+        "authors": [
+          "Etienne Legrain",
+          "Emilie Capron",
+          "Marie Bouchet",
+          "Frédéric Parrenin",
+          "Nicolas Caillon",
+          "Antoine Grisart",
+          "Frédéric Prié",
+          "Jai Chowdhry Beeman",
+          "Amaëlle Landais"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 15,
+        "labels": [
+          "CO2减排与碳排放",
+          "气候变化与极端天气",
+          "生物地球化学"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生物地球化学",
+            "term": "carbon cycle",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80420-z",
+        "title": "Climate and taxonomic drivers of global forest growth resilience synchrony",
+        "url": "https://doi.org/10.1038/s41467-026-80420-z",
+        "doi": "10.1038/s41467-026-80420-z",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-21",
+        "abstract": "Abstract Forest growth components, especially growth resilience and its synchrony, are important predictors of future forest productivity and carbon storage potential under climate warming, as they reflect how trees cope with and recover from climate stressors. However, the global spatiotemporal dynamics and main drivers of resilience synchrony remain unclear. To address this question, we analyze 2,233 global tree-ring records and evaluate potential drivers, including functional and hydraulic traits, stand features (age and density), growth variability, climate synchrony, and taxonomic and geographic factors. Resilience synchrony is 28.6% higher in arid than humid regions (0.464 ± 0.007 vs. 0.361 ± 0.004) and 55.1% higher among angiosperms than gymnosperms (weighted means of 0.028 and 0.018, respectively, p −1 ). Growth and climate variability contribute greatly to resilience synchrony. Higher resilience synchrony in xeric angiosperm forests may reflect synchronized responses to climate extremes, such as hotter droughts driven by elevated evaporative demand, whereas changes in gymnosperm resilience synchrony depend more on precipitation. Under future warming and aridification, increasing resilience synchrony may enhance spatially coherent growth responses to climate stress, with potential implications for forest productivity and carbon uptake.",
+        "authors": [
+          "Jitang Li",
+          "Antonio Gazol",
+          "Josep Peñuelas",
+          "Xiaoping Wang",
+          "Yuyang Xie",
+          "Jan Tumajer",
+          "Zhenhong Hu",
+          "J. Julio Camarero"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "climate extremes",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate extremes",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41558-026-02843-2",
+        "title": "Funding for local adaptation",
+        "url": "https://www.nature.com/articles/s41558-026-02843-2",
+        "doi": "10.1038/s41558-026-02843-2",
+        "journal": "Nature Climate Change",
+        "issn": "1758-6798",
+        "date": "2026-12-21",
+        "abstract": "Nature Climate Change, Published online: 21 December 2026; doi:10.1038/s41558-026-02843-2 Global climate finance still favours large and complex projects over local ones, yet international talks struggle to reach a common ground. Expanding small, flexible community-driven grants offers a practical way forward.",
+        "authors": [],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "气候变化与极端天气",
+          "减排政策与能源战略"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "减排政策与能源战略",
+            "term": "climate finance",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl125855",
+        "title": "Contribution of Snow on Arctic Sea Ice to Solid Freshwater Export Through Fram Strait and Davis Strait",
+        "url": "https://doi.org/10.1029/2026gl125855",
+        "doi": "10.1029/2026gl125855",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-21",
+        "abstract": "Abstract Fram Strait and Davis Strait are major passageways for transport of freshwater to the North Atlantic. When calculating lateral sea ice freshwater fluxes in the Arctic, the contribution from snow on Arctic sea ice is seldom considered. This work presents a first assessment of snow‐on‐sea‐ice freshwater flux across Fram Strait and Davis Strait flux gates over six winter seasons (October‐April) from 2016/17 to 2021/22. We estimate the freshwater content of snow on Arctic sea ice using snow loading from models and remote sensing observations and combine this with satellite‐derived sea ice area flux to estimate snow freshwater flux. The average winter‐season snow freshwater volume flux from 2016/17 to 2021/22 is 74 ± 27 km 3 in Fram Strait and 24 ± 6 km 3 in Davis Strait, corresponding to 7% and 4% of the total (ice‐plus‐snow) average winter‐season freshwater volume flux in each strait, respectively.",
+        "authors": [
+          "A. Cabaj",
+          "S. E. L. Howell",
+          "M. Bocquet",
+          "R. Ricker",
+          "A. A. Petty",
+          "S. Kacimi",
+          "N. A. Loeb",
+          "K. McNeil",
+          "M. Brady"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "遥感"
+        ],
+        "matches": [
+          {
+            "label": "遥感",
+            "term": "remote sensing",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1021/acs.est.6c08154",
+        "title": "Closing the Winter HONO Budget through Humidity-Activated, Ammonia-Enhanced Heterogeneous Formation",
+        "url": "https://doi.org/10.1021/acs.est.6c08154",
+        "doi": "10.1021/acs.est.6c08154",
+        "journal": "Environmental Science & Technology",
+        "issn": "0013-936X",
+        "date": "2026-12-21",
+        "abstract": "Abstract Nitrous acid (HONO) is a key precursor of hydroxyl radicals (OH), driving atmospheric oxidation and secondary pollution. Yet HONO remains underestimated in models during winter haze, indicating unresolved heterogeneous formation pathways. Here we conducted winter observations at six sites in the middle Yangtze River region of China, providing a rare data set for constraining HONO budgets under humid haze. Using an observation-constrained box model with a validated heterogeneous framework, we compared recognized sources and diagnosed the unexplained source. The six-site observations revealed a coherent missing HONO source that intensified under humid, particle-rich conditions, reaching 3.65 ± 1.32 ppbv/h in severe haze. This residual could not be explained by aerosol surface-area effects alone and depended strongly on relative humidity and ammonia (NH3). We developed a humidity-activated, NH3-enhanced parametrization for heterogeneous HONO formation, improving budget closure from 64 ± 5% to 95 ± 4% across the six sites and from 76 ± 6% to 96 ± 3% in independent Beijing, Shanghai, and Guangzhou data sets. The NH3-enhanced pathway contributed 28 ± 6% of total HONO production and 20.3 ± 7.6% of daytime ROx production. Beyond neutralizing aerosol acidity and promoting ammonium nitrate, NH3 can enhance HONO-driven radical production, with implications for atmospheric oxidation and secondary pollution.",
+        "authors": [
+          "Kun Lan",
+          "Feng Ding",
+          "Yuxuan Song",
+          "Xuezhen Xu",
+          "Ce Chen",
+          "Chong Liu",
+          "Bin Cai",
+          "Wei Deng",
+          "Jiao Wang",
+          "Xilai Yang",
+          "Liang Xu",
+          "Yao Wang",
+          "Nan Ma",
+          "Wenkang Gao",
+          "Huabin Dong",
+          "Xin Li",
+          "Xiang Tu",
+          "Zhaofeng Tan"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "空气污染",
+          "大气化学"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "大气化学",
+            "term": "atmospheric oxidation",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1021/acs.est.6c12135",
+        "title": "Decoupling Bulk Acidity from Interfacial Alkalinity by a Porous Carbon Overlayer for Enhanced Urea Electrosynthesis",
+        "url": "https://doi.org/10.1021/acs.est.6c12135",
+        "doi": "10.1021/acs.est.6c12135",
+        "journal": "Environmental Science & Technology",
+        "issn": "0013-936X",
+        "date": "2026-12-21",
+        "abstract": "Abstract Electrochemical urea synthesis from CO2 and nitrate offers a sustainable route for the simultaneous utilization of greenhouse gases and the recovery of nitrogen resources from nitrate-containing waters. However, its efficiency is constrained by a bulk-electrolyte pH dilemma. Alkaline media suppress the hydrogen evolution reaction (HER) but limit effective CO2 utilization, whereas acidic media improve CO2 availability while accelerating proton-driven HER and destabilizing Cu-based catalysts. Here, we report a porous Ketjen black (KB) overlayer on a basic copper carbonate (BCC) electrode that decouples bulk acidity from interfacial alkalinity through interfacial microenvironment regulation. The KB overlayer regulates interfacial alkalinity by retaining locally generated OH– and enriching K+, thereby creating a locally alkaline interfacial microenvironment within acidic-to-neutral bulk electrolytes. Combined interfacial characterization and simulations show that this regulated interface suppresses the HER, delays over-reduction of BCC-derived Cu species, and preserves a mixed Cu+/Cu0 working state for selective C–N coupling. The optimized 0.25KB/BCC electrode delivers a urea yield rate of 69.81 mmol h–1 gcat.–1 and a Faradaic efficiency of 38.46% at −0.9 V versus RHE at pH 7, corresponding to 1.99- and 4.26-fold improvements, respectively, over those of pristine BCC. Moreover, it sustains urea formation at 1 mM nitrate and under a 10% CO2 feed, exhibits enhanced tolerance to common coexisting ions, and retains approximately 90% of its initial activity and selectivity during 24 h flow-cell operation. This work establishes porous carbon-mediated interfacial alkalinity regulation as a generalizable strategy for reconciling CO2 availability, HER suppression, and dynamic Cu-state stabilization in environmentally relevant urea electrosynthesis.",
+        "authors": [
+          "Ke Wu",
+          "Xiaoyang He",
+          "Guojie Ye",
+          "Zhengwei Zhou",
+          "Zuofeng Chen",
+          "Zhendong Lei",
+          "Deli Wu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "CO2减排与碳排放",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gases",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1088/1748-9326/aed172",
+        "title": "Development and intercomparison of global intact and modified forest area datasets for years 2001 to 2020",
+        "url": "https://doi.org/10.1088/1748-9326/aed172",
+        "doi": "10.1088/1748-9326/aed172",
+        "journal": "Environmental Research Letters",
+        "issn": "1748-9326",
+        "date": "2026-12-21",
+        "abstract": "Abstract Forest plays a critical role in the global carbon cycle assessments and environmental studies, yet no consistent globally harmonized dataset exists that distinguishes intact from modified forest across regions. Here we develop and compare total, intact, and modified forest area estimates from three widely used global datasets namely MODIS, ESA CCI, and HILDA+ at the country and agro-ecological zone (AEZ) level over the period 2001–2020. We find substantial disagreements in forest area estimates in certain countries and regions, particularly in ecologically heterogeneous biomes such as tropical savanna-forest transition zones and sparse woodland margins which are likely driven by differences in canopy cover thresholds and classification schemes. However, global forest area shares by country show strong agreements between these datasets and with FAO national forest inventory data. The resulting dataset provides a useful resource for quantifying forest biomass and carbon inventories, modelling land-use-based greenhouse gas emissions, and supporting climate policy analysis under international frameworks.",
+        "authors": [
+          "Ye Yuan",
+          "Uris Baldos",
+          "Qianlai Zhuang",
+          "Farzad Taheripour",
+          "Shuo Chen",
+          "Lauren Benavidez-Brouk"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 15,
+        "labels": [
+          "CO2减排与碳排放",
+          "减排政策与能源战略",
+          "遥感",
+          "生物地球化学",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "greenhouse gas emissions",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "减排政策与能源战略",
+            "term": "climate policy",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "遥感",
+            "term": "modis",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生物地球化学",
+            "term": "carbon cycle",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1088/1748-9326/aed175",
+        "title": "Inferring Stratospheric Aerosol Injection Climate Response Inequality",
+        "url": "https://doi.org/10.1088/1748-9326/aed175",
+        "doi": "10.1088/1748-9326/aed175",
+        "journal": "Environmental Research Letters",
+        "issn": "1748-9326",
+        "date": "2026-12-21",
+        "abstract": "Abstract A warming climate that is cooled with stratospheric aerosol injection (SAI) would differ from a warming climate that is cooled by the same amount via lowering atmospheric CO 2 concentrations: some regions will cool more or less in an SAI and CO 2 -forced climate than in a CO 2 -only forced climate. This heterogeneity in the regional response to SAI is not well-constrained, but could potentially be better constrained during an SAI deployment using observations of the climate response to SAI. Here, we formulate a hierarchy of models to understand the rate at which uncertainty in the inequality of the regional response to SAI -- summarized by the SAI \"angle parameter\" -- would decline during an SAI deployment. We identify three factors that influence learning about the angle parameter: (1) the SAI forcing magnitude, (2) the CO 2 forcing magnitude, and (3) the temporal covariance between the two forcings. We find that higher SAI signal accelerates learning, while higher CO 2 forcing and temporal covariance between the SAI and CO 2 forcings dampen learning. Numerical simulations suggest that the impact of the CO 2 forcing magnitude and covariance structure between SAI and CO 2 forcings on angle parameter uncertainty resolution is larger than the impact of the SAI forcing magnitude. This indicates that limiting CO 2 emissions and slowly ramping up SAI would result in the most favorable conditions for detecting inequalities in SAI benefits.",
+        "authors": [
+          "Adam Bauer",
+          "B. B. Cael",
+          "David W. Keith"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "CO2减排与碳排放",
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2 emissions",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1088/1748-9326/aed176",
+        "title": "Mind the methane gap",
+        "url": "https://doi.org/10.1088/1748-9326/aed176",
+        "doi": "10.1088/1748-9326/aed176",
+        "journal": "Environmental Research Letters",
+        "issn": "1748-9326",
+        "date": "2026-12-21",
+        "abstract": "Abstract Summary (there is no abstract because this is a perspectives submission)&#xD;&#xD;Reconciling methane emission inventories with atmospheric observations can strengthen efforts to achieve and verify emission reductions. New reconciliation methods consistent with Intergovernmental Panel on Climate Change (IPCC) inventory guidelines are needed but require both inventories and observation-based emission estimates to increase resolution, improve uncertainty estimates, and establish sustained, iterative feedback frameworks.&#xD;&#xD;Methane, a potent greenhouse gas, continues to accumulate in the atmosphere. Many climate initiatives, including the Global Methane Pledge, pursue methane emission reductions to target short-term climate and air-quality benefits [1]. These initiatives often use emission inventories developed following IPCC guidelines to identify mitigation opportunities and evaluate progress toward emission reduction goals [2]. However, methane inventories often disagree with atmospheric data [3–5], complicating efforts to use inventories effectively. While the IPCC recognizes the value of atmospheric observations for verifying inventories [2], reconciling atmospheric observations and inventories through iterative, observation-informed updates to the underlying inventory methods remains challenging due to mismatches in the spatial, temporal, and sectoral scales of the estimates; the need for high-resolution data on emissions and emission drivers; and the limited interaction between the communities generating the estimates. Bridging these gaps requires that inventories and observation-based estimates improve resolution, coverage, and uncertainty quantification, and that both communities provide sustained support for iterative and collaborative development of reconciliation methods. We propose three complementary reconciliation approaches (model selection, design, and optimization) that depend on the quality of inventory and observation-based data. We illustrate these approaches for US landfill methane emissions.",
+        "authors": [
+          "Hannah Nesser",
+          "Sudhanshu Pandey",
+          "John R Worden",
+          "Kevin Bowman",
+          "Monica Crippa",
+          "Thomas Diehl",
+          "Daniel H Cusworth",
+          "Daniel J Jacob",
+          "Joannes D Maasakkers",
+          "Taku Umezawa",
+          "Melissa Weitz",
+          "William Irving"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "CO2减排与碳排放",
+          "气候变化与极端天气",
+          "空气污染",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "emission reduction",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "空气污染",
+            "term": "air quality",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1088/1748-9326/aed177",
+        "title": "Decarbonization pathways and equity implications of Pakistan's climate ambition",
+        "url": "https://doi.org/10.1088/1748-9326/aed177",
+        "doi": "10.1088/1748-9326/aed177",
+        "journal": "Environmental Research Letters",
+        "issn": "1748-9326",
+        "date": "2026-12-21",
+        "abstract": "Abstract Without well-defined technology pathways and investment timelines risks climate commitments being inactionable, a challenge shared by many developing economy signatories to the Paris Agreement, including Pakistan. This study presents the first multi-model assessment of Pakistan's energy transition, using MESSAGEix-Pakistan (cost-optimisation) and GCAM-Pakistan (market-equilibrium) to evaluate technology pathways, investment requirements, and equity implications across four scenarios: Current Measures, NDC Unconditional, NDC Conditional, and Net Zero. Both models indicate that under Current Measures, Pakistan's energy system becomes increasingly fossil dependent, with fossil fuel use in primary energy increasing 2.1-3.6 times by 2050. Meeting the unconditional NDC requires only 6% more than Current Measures in energy supply investment, making it a no-regrets pathway. Net Zero requires a 160% increase in cumulative energy supply investment above Current Measures. The conditional NDC requires higher near-term investment than Net Zero, primarily due to solar, grid and storage requirements. Under Net Zero, the power sector fully decarbonizes in MESSAGEix-Pakistan by 2050, while GCAM-Pakistan retains small residual emissions that are offset by bioenergy with carbon capture and storage. In both models, Net Zero require steep electrification of transport and buildings. When NDC reduction targets are applied to modelled baseline emissions rather than official projections, the unconditional pathway remains compliant with most equity-based allocations of the global carbon budget until 2040. Under the conditional and net-zero pathways, emissions fall below most burden-sharing thresholds, reframing international climate finance as compensation for mitigation delivered on behalf of the global carbon budget rather than as development assistance. Solar-led electrification, coal phase-down under binding targets and industry as the hardest sector are robust across both models, whereas the roles of gas and bioenergy depend on model structure. Re-applying baseline-referenced NDC targets to modelled trajectories and testing them across structurally different models offers a transferable approach for other emerging economies with similar pledges.",
+        "authors": [
+          "Arfa Yaseen",
+          "Muhammad Awais",
+          "Hassan Niazi",
+          "Joudat Bint Khalil",
+          "Talha Manzoor",
+          "Abubakr Muhammad"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 21,
+        "labels": [
+          "电力系统",
+          "CCUS与地质封存",
+          "CDR碳移除与负排放",
+          "能源转型与低碳技术",
+          "综合评估模型（GCAM/IAM）",
+          "减排政策与能源战略"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power sector",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "CCUS与地质封存",
+            "term": "carbon capture and storage",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "bioenergy with carbon capture and storage",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "能源转型与低碳技术",
+            "term": "energy transition",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "综合评估模型（GCAM/IAM）",
+            "term": "gcam",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "减排政策与能源战略",
+            "term": "climate finance",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1088/1748-9326/aed17b",
+        "title": "Legacy effects amplify the reduction in phytoplankton primary production caused by the 2023 North Atlantic marine heatwave",
+        "url": "https://doi.org/10.1088/1748-9326/aed17b",
+        "doi": "10.1088/1748-9326/aed17b",
+        "journal": "Environmental Research Letters",
+        "issn": "1748-9326",
+        "date": "2026-12-21",
+        "abstract": "Abstract Marine heatwaves (MHWs) are extreme events characterized by anomalously high ocean temperatures that can substantially affect marine ecosystems, including phytoplankton. Beyond their direct effects, MHWs can generate physical and biogeochemical anomalies whose delayed consequences continue to affect phytoplankton after the thermal anomaly has dissipated. We refer to these delayed consequences as legacy effects. Despite their potential to amplify the overall ecological impact of MHWs, they have received limited attention and remain poorly understood. Here, we show that legacy effects can substantially amplify the impact of MHWs on phytoplankton, depending notably on the timing of the event. We develop a modelling framework to isolate the oceanic response to MHW-related atmospheric forcing and quantify its impacts on phytoplankton. Applied to the record-breaking 2023 North Atlantic MHW, it reveals contrasting responses across latitudes. At subtropical latitudes, the event generated persistent anomalies in nutrient distributions and gyre circulation that continued to affect phytoplankton growth in 2024. In contrast, at subpolar latitudes, the MHW primarily affected phytoplankton metabolic rates through its direct thermal impact, without generating substantial persistent anomalies or detectable legacy effects. This contrast is primarily explained by the timing of the event: it developed during winter in the subtropics, when mixed-layer dynamics were more sensitive to atmospheric forcing, but only reached subpolar latitudes in June, when the water column was already strongly stratified. Accounting for these legacy effects increases the total reduction in net primary production attributable to the MHW by 18.2 % across the North Atlantic. Our results demonstrate that wintertime MHWs can generate legacy effects that substantially amplify their impact on phytoplankton productivity, highlighting the need to account for delayed physical and biogeochemical responses when assessing their ecological consequences.",
+        "authors": [
+          "Stéphane Doléac",
+          "Olivier Torres",
+          "Elsa Bernard",
+          "Marina Levy",
+          "Laurent Bopp"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 30,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气",
+          "生物地球化学"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "heatwave",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "heatwave",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "生物地球化学",
+            "term": "biogeochemical",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-80707-1",
+        "title": "Meta-analysis reveals that phylogenetic constraints influence the conservative C:N:P stoichiometry of global forest ecosystems",
+        "url": "https://doi.org/10.1038/s41467-026-80707-1",
+        "doi": "10.1038/s41467-026-80707-1",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-20",
+        "abstract": "Ecosystem C:N:P stoichiometry reflects nutrient availability and strongly affects ecosystem functions. However, variations in C:N:P stoichiometry across global forest ecosystems and their underlying mechanisms remain unclear. A global meta-analysis of 10030 observations from 397 tree species across 614 sites was conducted to examine the patterns, drivers, and scaling relationships of C:N:P stoichiometry in forest ecosystems. Although climate, soil nutrient status, and community attributes substantially affected ecosystem C:N:P stoichiometry, evolutionary history contributed the greatest explanatory power, accounting for 58.9% of the variation in the C:N:P stoichiometry of plant tissues and ecosystem components. Additionally, the allometric exponents for the C-N-P scaling relationships in most plant tissues were approximately 1, but those for the ecosystem components were predominantly <1, even across different tree functional groups, indicating a general conservatism in the scaling relationships between C, N, and P. These results underscore the crucial role of evolutionary history in driving differences in C:N:P stoichiometry, suggesting that long-term species adaptation is critical in determining stoichiometric patterns, alongside environmental factors. These findings should be incorporated into biogeochemical cycle models to enhance predictions of the impacts of future climate change on carbon sequestration and nutrient dynamics in terrestrial ecosystems.",
+        "authors": [
+          "Peng Zhang",
+          "Yibo Wu",
+          "Zhili Liu",
+          "Jordi Sardans",
+          "Guangze Jin",
+          "Josep Peñuelas"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "气候变化与极端天气",
+          "生物地球化学"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生物地球化学",
+            "term": "biogeochemical",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl125286",
+        "title": "Compound Heatwave Drought Conditions Amplify Global Fire Activity",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125286?af=R",
+        "doi": "10.1029/2026gl125286",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-20",
+        "abstract": "Abstract The frequency and intensity of compound heatwave drought (CHD) extremes are increasing, yet the role of these compound extremes in driving fire activity remains less well quantified globally. Here, we investigate daily burned area during CHD, heatwave-only, drought-only, and non-extreme days from 2001 to 2024 across global ecoregions. Relative daily burned area during the fire season was disproportionately higher during CHD than heatwave-only (+40%), drought-only (+70%), and non-extreme (+187%) days across ecoregions. We find a significantly stronger response of burned area to CHD in forests than in non-forests. Burned area during CHD increased approximately 4-fold in forests during 2013–2024 compared to 2001–2012, while non-forests did not show a significant change. The influence of CHD on fire activity is likely to grow as compound extremes become more frequent and intense under continued warming. CHD forecasts could complement existing fire-weather and fuel-moisture indicators in fire early-warning systems, supporting proactive fire adaptation efforts.",
+        "authors": [
+          "Mukesh Kumar, John T. Abatzoglou, Dmitri A. Kalashnikov, Mojtaba Sadegh, Crystal A. Kolden"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "heatwave",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "heatwave",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl126574",
+        "title": "Record‐Breaking 2026 Early‐Winter Antarctic Peninsula Heatwave Amplified by Eastward‐Shifting Tropical Convection",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126574?af=R",
+        "doi": "10.1029/2026gl126574",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-20",
+        "abstract": "Abstract From late May to mid-June 2026, the Antarctic Peninsula experienced an early-winter heatwave event that broke calendar-day temperature records. All four stations examined recorded above-freezing temperatures, while daily maximum anomalies exceeded 20°C at Esperanza and Marambio; Esperanza reached 15.4°C on 5 June. The warming was sustained by an anomalous anticyclone northeast of the Peninsula within a Pacific–South American-like wave train associated with enhanced tropical western Pacific convection. As the Madden–Julian Oscillation propagated into the western Pacific, convection and the associated circulation shifted eastward. This shift changed the anomalous flow over the Peninsula from northwesterly to nearly northerly and strengthened poleward warm-air advection, amplifying the warming to record-breaking levels. Linear baroclinic model experiments reproduce this displacement in response to the shifted tropical heating. These results highlight the tropical convection's longitude, alongside its intensity, as a control on subseasonal Antarctic Peninsula extremes.",
+        "authors": [
+          "Peiqiang Xu, Hongjie Fang, Zizhen Dong, Lin Wang"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "heatwave",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "heatwave",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl126227",
+        "title": "Baroclinic Annular Mode Modulates Global Atmospheric Rivers and Extreme Precipitation",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126227?af=R",
+        "doi": "10.1029/2026gl126227",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-20",
+        "abstract": "Abstract The Baroclinic Annular Mode (BAM) is a leading mode of hemispheric storm-track variability, yet its role in the global hydrological cycle remains unclear. Using ERA5 reanalysis and a global atmospheric river (AR) database, we show that BAM systematically reorganizes AR occurrence and extreme precipitation in both hemispheres. During high-BAM states, AR frequency increases along the flanks of major storm tracks and decreases near their climatological cores, redistributing preferred AR corridors. Relative AR-frequency changes locally exceed 50%, with the most zonally coherent patterns over the Southern Ocean. High-BAM states also coincide with enhanced poleward moist static energy transport and relative increases exceeding 50% in 99th-percentile precipitation occurrence across broad poleward storm-track regions. A large fraction of these extremes coincide with ARs. Low-BAM states show broadly opposite anomalies. These results identify BAM as a key mode linking large-scale circulation to global moisture transport and hydrological extremes.",
+        "authors": [
+          "Yuan‐Bing Zhao, Lei Wang, Yi Ming"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "extreme precipitation",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026ef008083",
+        "title": "Worldwide Benefits of Fair Climate Finance and Mitigation",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF008083?af=R",
+        "doi": "10.1029/2026ef008083",
+        "journal": "Earth's Future",
+        "issn": "2328-4277",
+        "date": "2026-12-20",
+        "abstract": "Abstract Economic damages from climate change are rising, with low-emitting regions bearing a disproportionate burden. Yet progress under the UNFCCC on financing mitigation, adaptation, and responses to losses and damages has been slow, with major pushback from high-emitting countries. Approaches to analyze climate impacts and mitigation in the context of fair financing remain limited and focus on global cost-effective mitigation, often overlooking regional inequalities in responsibility and vulnerability. Here, we integrate climate-related future damages with regional mitigation costs, considering different fairness principles to allocate regional costs based on responsibility for historical and expected future emissions. We show that future economic damages are projected to be substantial enough to reduce the plausibility of high-emissions scenarios. Fairer financing and stringent mitigation could halve global damages by 2050 compared to current trends, with potential net benefits across all regions. Mitigation investments could reduce finance needs by $0.3 trillion annually after 2040 and $2.5 trillion by 2050. Under current emissions trends, damages could reach US$0.6–2.3 trillion per year in 2030, with associated financing needs of $0.4–2 trillion per year, exceeding existing UNFCCC commitments. Our findings emphasize that proactive investment in mitigation and resilience is cost-effective under the scenarios considered, and is associated with lower climate-finance needs and reduced global inequality.",
+        "authors": [
+          "Adriano Vinca, Marina Andrijevic, Edward Byers, Jarmo Kikstra, Setu Pelz, Matt Gidden, Volker Krey, Keywan Riahi"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "气候变化与极端天气",
+          "减排政策与能源战略"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "减排政策与能源战略",
+            "term": "climate finance",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126865",
+        "title": "Translating vehicle-integrated photovoltaic generation into reductions in annual grid-charging events and battery-side grid energy through battery-state evolution",
+        "url": "https://doi.org/10.1016/j.renene.2026.126865",
+        "doi": "10.1016/j.renene.2026.126865",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Qiangyan Hao",
+          "Zequan Lin",
+          "Maobin Hu",
+          "Chuanyu Wang",
+          "Gang Pei",
+          "Bin Zhao"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126899",
+        "title": "Study of energy and economic potential of hybrid power plants based on solar photovoltaic and wind power in Brazil",
+        "url": "https://doi.org/10.1016/j.renene.2026.126899",
+        "doi": "10.1016/j.renene.2026.126899",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Matheus Rodrigues dos Santos",
+          "Ivan Felipe Silva dos Santos",
+          "Johnson Herlich Roslee Mensah",
+          "Regina Mambeli Barros",
+          "Geraldo Lucio Tiago Filho",
+          "Sabi Yari Moïse Bandiri",
+          "Monica Suelen dos Santos Ribeiro"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "风电与光伏",
+          "电力系统与风光资源"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind power",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "电力系统与风光资源",
+            "term": "solar photovoltaic",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126890",
+        "title": "Microbial Dynamics Driving Hydrogen Biogeochemistry in Aquifer Storage: Insights into the H2S-CH4 Co-Generation and Regulatory-Informed Operational Optimization",
+        "url": "https://doi.org/10.1016/j.renene.2026.126890",
+        "doi": "10.1016/j.renene.2026.126890",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Jie Zhan",
+          "Yike Li",
+          "Jiaxiang Cheng",
+          "Renshi Nie",
+          "Xiangpeng Lin",
+          "Peng Tan",
+          "Zhenzihao Zhang",
+          "Xianlin Ma",
+          "Zhangxin Chen"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "生物地球化学"
+        ],
+        "matches": [
+          {
+            "label": "生物地球化学",
+            "term": "biogeochemistry",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.eneco.2026.109783",
+        "title": "Data center-generator cooperation through direct renewable electricity supply under uncertainty: cooperative surplus formation and sharing",
+        "url": "https://doi.org/10.1016/j.eneco.2026.109783",
+        "doi": "10.1016/j.eneco.2026.109783",
+        "journal": "Energy Economics",
+        "issn": "0140-9883",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Shicheng Peng",
+          "Debin Fang",
+          "He Li",
+          "Qian Liu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "数据中心用电"
+        ],
+        "matches": [
+          {
+            "label": "数据中心用电",
+            "term": "data center",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3766211",
+        "title": "Risk-Adjusted Decision-Focused Scenario Reduction for Two-Stage Stochastic Unit Commitment",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3766211",
+        "doi": "10.1109/tpwrs.2026.3766211",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Shuxian Liu",
+          "Chao Ning"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "电力系统",
+          "电力系统与风光资源"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "unit commitment",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "电力系统与风光资源",
+            "term": "unit commitment",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3765716",
+        "title": "Distributed AC Optimal Power Flow: A Scalable Solution for Large-Scale Problems",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3765716",
+        "doi": "10.1109/tpwrs.2026.3765716",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Xinliang Dai",
+          "Yuning Jiang",
+          "Yi Guo",
+          "Colin N. Jones",
+          "Moritz Diehl",
+          "Veit Hagenmeyer"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "optimal power flow",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3766215",
+        "title": "Homotopy-Based Re-Initialization for Switched DAEs in Power System Transient Simulation",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3766215",
+        "doi": "10.1109/tpwrs.2026.3766215",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Ahmad Ali",
+          "Hantao Cui"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power system",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 16,
+      "seconds": 23.09,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 42,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 4.45,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 27,
+      "seconds": 15.79,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 7.92,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.25,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 26.77,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 10.75,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 26.33,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.41,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 25.62,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 26,
+      "seconds": 0.53,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 92,
+      "seconds": 31.7,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 32.2,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 28.64,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.24,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 28.19,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 29.77,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 32.0,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 63,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 7,
+      "seconds": 30.05,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 77,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 7,
+      "seconds": 30.34,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.32,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 28.75,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.27,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 11,
+      "seconds": 33.67,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 28,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 35.66,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 40,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 31.08,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 91,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 5,
+      "seconds": 31.73,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 7,
+      "seconds": 33.08,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 51,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.32,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 35.05,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 76,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 36.18,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.48,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 34.9,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.54,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.24,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 36.43,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 34.2,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 30.76,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.25,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 30.28,
+      "note": ""
+    }
+  ],
+  "generated": "2026-12-22 12:05"
+}
