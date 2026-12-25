@@ -1,0 +1,1456 @@
+{
+  "date": "2026-12-25",
+  "days": 3,
+  "updated": "2026-12-25T11:23:14",
+  "fetched": 191,
+  "matched": 45,
+  "new_total": 22,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117856",
+        "title": "Transport membrane condenser for energy-efficient CO2 regeneration: An overview from waste heat recovery to scalable deployment prospects",
+        "url": "https://doi.org/10.1016/j.rser.2026.117856",
+        "doi": "10.1016/j.rser.2026.117856",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Te Tu",
+          "Xiaowen Cheng",
+          "Feihong Liang",
+          "Yaxiong Gao",
+          "Tiezhou Wu",
+          "Enyu Wang",
+          "Shuiping Yan",
+          "Qi Feng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117850",
+        "title": "Wave energy converter impacts on coastal dynamics: A systematic review on the importance of methodology choices",
+        "url": "https://doi.org/10.1016/j.rser.2026.117850",
+        "doi": "10.1016/j.rser.2026.117850",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "James Thompson",
+          "Nick Cartwright",
+          "Amir Etemad-Shahidi",
+          "Guilherme Vieira da Silva"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "地热与其他可再生能源"
+        ],
+        "matches": [
+          {
+            "label": "地热与其他可再生能源",
+            "term": "wave energy",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129648",
+        "title": "A light-conversion radiative cooling photosynthetically active film: Solving greenhouse heat stress under the trend of “global warming”",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129648",
+        "doi": "10.1016/j.apenergy.2026.129648",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Chunzhe Li",
+          "Fuqiang Wang",
+          "Xiaowei Sun",
+          "Zhenning Yang",
+          "Guoliang Zhang",
+          "Xiaofeng Zheng",
+          "Emmanuel Nyankson",
+          "Arıcı Müslüm",
+          "Yuying Yan"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "heat stress",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150248",
+        "title": "Advancing environmental assessment through knowledge-graph–driven semantic search of life cycle inventory databases",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150248",
+        "doi": "10.1016/j.jclepro.2026.150248",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Erasmo Cadena",
+          "Leonie Reif",
+          "Gero Walter",
+          "Oscar Rodriguez",
+          "Achim Kampker",
+          "Jana Gerta Backes"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "城市与环境空间建模"
+        ],
+        "matches": [
+          {
+            "label": "城市与环境空间建模",
+            "term": "environmental assessment",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150275",
+        "title": "Combined biochar-pyrite drive nitrogen transformation in constructed wetlands: New insights on enhanced performance and chemical-microbial coupling mechanisms",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150275",
+        "doi": "10.1016/j.jclepro.2026.150275",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Xiuwen Qian",
+          "Juan Huang",
+          "Jin Xu",
+          "Jiawei Yao",
+          "Shiyu Shan",
+          "Zhishui Liang",
+          "Chong Cao",
+          "Ming Tang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CDR碳移除与负排放"
+        ],
+        "matches": [
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "biochar",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150277",
+        "title": "Integrated life cycle assessment and techno-economic analysis of sustainable aviation fuel production via Arundo donax gasification and Fischer-Tropsch synthesis",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150277",
+        "doi": "10.1016/j.jclepro.2026.150277",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Xiang Guo",
+          "Hao Li",
+          "Chunting Liu",
+          "Tian Li",
+          "Meng Zhang",
+          "Jixing Lv",
+          "Hongli Liu",
+          "Xiaojun Yang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "生命周期与技术经济评价",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "life cycle assessment",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "sustainable aviation fuel",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150287",
+        "title": "When easy gains are over: What drives household intentions to adopt PV systems in the post-subsidy era? Evidence from rural Poland",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150287",
+        "doi": "10.1016/j.jclepro.2026.150287",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Maria Kola-Bezka",
+          "Marcin Kuzel",
+          "Yusheng Fu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "PV systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3763283",
+        "title": "IEEE Transactions on Smart Grid Information for Authors",
+        "url": "https://doi.org/10.1109/tsg.2026.3763283",
+        "doi": "10.1109/tsg.2026.3763283",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "smart grid",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3763281",
+        "title": "IEEE Transactions on Smart Grid Publication Information",
+        "url": "https://doi.org/10.1109/tsg.2026.3763281",
+        "doi": "10.1109/tsg.2026.3763281",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "smart grid",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee06047a",
+        "title": "Atmospheric CO 2 splitting using a visible light-driven Z-scheme photocatalyst in a gas-phase flow reactor",
+        "url": "https://doi.org/10.1039/d6ee06047a",
+        "doi": "10.1039/d6ee06047a",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027",
+        "abstract": "Artificial photosynthesis using atmospheric CO 2 and moisture through integrated gas-phase direct air capture (DAC) and photocatalytic CO 2 splitting (CO 2 U).",
+        "authors": [
+          "Ariffin Bin Mohamad Annuar",
+          "Ji Woo Park",
+          "Yongpeng Liu",
+          "Yuichi Yamaguchi",
+          "Hamish W. MacLeod",
+          "Sayan Kar",
+          "David Fairen-Jimenez",
+          "Akihiko Kudo",
+          "Erwin Reisner"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "CO2减排与碳排放",
+          "CDR碳移除与负排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "direct air capture",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1126/science.aen2439",
+        "title": "Climate change imperils noncharismatic species",
+        "url": "https://www.science.org/doi/abs/10.1126/science.aen2439?af=R",
+        "doi": "10.1126/science.aen2439",
+        "journal": "Science",
+        "issn": "0036-8075",
+        "date": "2026-12-24",
+        "abstract": "Science, Volume 394, Issue 6831 , Page 1415-1416, December 2026.",
+        "authors": [
+          "Jiangwei Zhu, Li Fu, Min Wang, and Meixia Guo"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1126/science.aen4515",
+        "title": "Emerging pollutant risks in urban floods",
+        "url": "https://www.science.org/doi/abs/10.1126/science.aen4515?af=R",
+        "doi": "10.1126/science.aen4515",
+        "journal": "Science",
+        "issn": "0036-8075",
+        "date": "2026-12-24",
+        "abstract": "Science, Volume 394, Issue 6831 , Page 1415-1415, December 2026.",
+        "authors": [
+          "Licheng Peng, Yanping Fan, Hanxu Bu, and Yifei Sun"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "floods",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "url:http://ieeexplore.ieee.org/document/11866904",
+        "title": "IEEE Transactions on Smart Grid Publication Information",
+        "url": "http://ieeexplore.ieee.org/document/11866904",
+        "doi": "",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026-12-24",
+        "abstract": "null",
+        "authors": [],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "smart grid",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "url:http://ieeexplore.ieee.org/document/11866903",
+        "title": "IEEE Transactions on Smart Grid Information for Authors",
+        "url": "http://ieeexplore.ieee.org/document/11866903",
+        "doi": "",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026-12-24",
+        "abstract": "null",
+        "authors": [],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "smart grid",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl126260",
+        "title": "Transient Mechanisms of the Interhemispheric Thermal Contrast in an Earth System Model",
+        "url": "https://doi.org/10.1029/2026gl126260",
+        "doi": "10.1029/2026gl126260",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-24",
+        "abstract": "Abstract The interhemispheric thermal contrast (IHTC), a measure of hemispheric sea surface temperature (SST) asymmetry, crucially influences tropical climate, yet the processes governing its variability remain insufficiently understood. Using CESM2 Large Ensemble and single‐forcing simulations, we decompose forced and internal IHTC from 1850 to 2100 and conduct surface energy budget analysis. The forced IHTC is historically dominated by anthropogenic aerosols, through shortwave radiation during 1850–1980 and latent heat flux thereafter, while greenhouse gas forcing becomes dominant in future projections. The internal IHTC is characterized by a Pacific Meridional Mode–like pattern in the preindustrial climate, linked to wind–evaporation–SST and cloud–SST feedbacks. The Atlantic Meridional Overturning Circulation (AMOC) emerges as an additional contributor under transient forcing, which explains ∼50% of the IHTC variance in members with strong AMOC variability. These results reveal that IHTC mechanisms are neither stationary nor uniform across forced and internal components, with implications for climate prediction.",
+        "authors": [
+          "Feiyu Huang",
+          "Chengfei He",
+          "Yishuai Jin"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "空气污染",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosols",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl127822",
+        "title": "Multi‐Objective Surrogate‐Assisted Optimization of Heterogeneous Desert Photovoltaic Arrays",
+        "url": "https://doi.org/10.1029/2026gl127822",
+        "doi": "10.1029/2026gl127822",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-24",
+        "abstract": "Abstract Desert photovoltaic (PV) farms must balance sand mitigation and power generation, yet integrated layout strategies remain limited. Mesoscale sand‐transport simulations, a physics‐enhanced surrogate model, and a multi‐objective genetic algorithm are coupled to optimize a heterogeneous 10 × 10 array of tilted and vertical panels. Along the Pareto front, sand‐blocking benefit increases by nearly 30% while power revenue decreases by 10%. Controlled comparisons identify an asymmetric three‐segment layout with predominantly flow‐facing panels upwind, the other panel type downwind, and a checkerboard buffer between them. Sensitivity tests confirm that this ordering advantage persists across the tested wind speeds and directions when panel placement is adapted to the inflow. Computational fluid dynamics shows nearly 15% lower mean wind speed, while sand‐transport simulations show over 45% greater net sand‐blocking. These results demonstrate that panel sequencing improves sand control with a modest power penalty, providing a transferable framework for desert PV layout design.",
+        "authors": [
+          "Yang Zhang",
+          "Jiaqi Dai",
+          "Yong Chen",
+          "Menglei Li",
+          "Kaiyuan Guan",
+          "Penghua Guo",
+          "Yuanwei Lin"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1088/1748-9326/aed313",
+        "title": "Fast energy transitions can reduce climate tipping risks",
+        "url": "https://doi.org/10.1088/1748-9326/aed313",
+        "doi": "10.1088/1748-9326/aed313",
+        "journal": "Environmental Research Letters",
+        "issn": "1748-9326",
+        "date": "2026-12-24",
+        "abstract": "Abstract Exceeding 1.5◦C warming is now unavoidable, which increases the risk for triggering climate tipping elements. Although ambitious mitigation and carbon dioxide removal might still reduce these risks, the extent of feasible risk reduction remains unclear. Here, we couple three models—the 3-machines energy transition model, the FaIR climate emulator, and the conceptual model for interacting tipping elements PyCascades—to simulate tipping probabilities of four climate tipping elements. With this model pipeline, we quantify the probability of triggering climate tipping elements under fastest-possible, yet technically feasible energy transitions that return to 1.0◦C warming. We find that, relative to following current policies, the mean probability of tipping at least one element could still be reduced from 5.8% to 0.1% over the next 100 years and by 78.0 percentage points over the next 50,000 years. Besides lowering tipping probabilities, starting fast energy transitions earlier may also delay tipping events by centuries, providing more adaptation time to adverse tipping impacts. Keeping long-term tipping probabilities below 0.5% would require limiting peak warming to 2.0◦C and returning to 0.8◦C or lower in the long term. Although our analysis is limited to four tipping elements and a simplified representation of the global energy and carbon removal system, we expect the reduction in tipping risk achieved by the highest-ambition pathways compared with current policies to be robust.",
+        "authors": [
+          "Hauke Schlesier",
+          "Nico Wunderling",
+          "Gonzalo Guillén-Gosálbez",
+          "Harald Desing"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 15,
+        "labels": [
+          "CO2减排与碳排放",
+          "CDR碳移除与负排放",
+          "能源转型与低碳技术"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "carbon dioxide",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "carbon dioxide removal",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "能源转型与低碳技术",
+            "term": "energy transitions",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129610",
+        "title": "Mapping the cost-competitiveness of alternative industrial heat supply portfolios",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129610",
+        "doi": "10.1016/j.apenergy.2026.129610",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2026-12-23",
+        "abstract": "Heat production accounts for a large share of industrial final energy consumption and remains largely based on natural gas. Despite the availability of mature power-to-heat technologies, their industrial uptake remains limited, highlighting the need to better understand their economic competitiveness across plausible future energy prices and industrial contexts. Accordingly, this study develops a multi-scale sensitivity framework to assess the levelized cost of heat (LCOH) of alternative technology portfolios across future energy-system conditions and industrial-site characteristics. A key novelty is the consistent representation of electricity and methane prices while retaining a detailed representation of the industrial heat-supply system. Results for a chemical facility in France show that hybrid gas–electric portfolios are economically preferred across the investigated parameter space. When the gas boiler is removed, on-site PV generation and thermal energy storage are jointly deployed across most scenarios, substantially improving the competitiveness of full electrification and reducing the LCOH range from 50–125 €/MWh for an electric boiler alone to 47–69 €/MWh. The multi-scale analysis further shows that LCOH remains primarily driven by energy-system conditions, although this dependence weakens as more integrated, capital-intensive portfolios are deployed. This underscores the need to represent methane and electricity prices consistently when assessing industrial electrification. Integrated portfolios, in turn, demonstrate their hedging potential across future energy prices. Finally, contrasting emissions obtained using average and marginal carbon accounting highlight the importance of considering industrial electrification within the broader evolution of the energy system when jointly assessing its economic and environmental implications.",
+        "authors": [
+          "Thibaut Knibiehly",
+          "Thomas Heggarty",
+          "Pedro Affonso Nóbrega",
+          "Robin Girard"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "风电与光伏",
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "PV generation",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "levelized cost",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126912",
+        "title": "ThermoHydroNet: A Physics-Informed Surrogate Model for Production Optimization of 3D Enhanced Geothermal Systems",
+        "url": "https://doi.org/10.1016/j.renene.2026.126912",
+        "doi": "10.1016/j.renene.2026.126912",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Jingwei Zhu",
+          "Hang Deng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "地热与其他可再生能源"
+        ],
+        "matches": [
+          {
+            "label": "地热与其他可再生能源",
+            "term": "enhanced geothermal systems",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126911",
+        "title": "From literature-based suitability to observed deployment: A spatially validated machine-learning framework benchmarked against FAHP for utility-scale solar PV siting across the contiguous United States",
+        "url": "https://doi.org/10.1016/j.renene.2026.126911",
+        "doi": "10.1016/j.renene.2026.126911",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Emine Ilhan",
+          "Forooza Samadi"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "风电与光伏",
+          "能源地理与全球空间布局"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "solar PV",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "能源地理与全球空间布局",
+            "term": "siting",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.eneco.2026.109778",
+        "title": "Geopolitical risk, corporate carbon emissions, and firm value: international evidence",
+        "url": "https://doi.org/10.1016/j.eneco.2026.109778",
+        "doi": "10.1016/j.eneco.2026.109778",
+        "journal": "Energy Economics",
+        "issn": "0140-9883",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Sudipta Bose",
+          "Swadip Bhattacharjee"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "carbon emissions",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3767566",
+        "title": "City-Scale Evaluation of Air-Conditioning Demand Response Capacity via Large Language Model–Assisted Hygro-Thermal Modeling",
+        "url": "https://doi.org/10.1109/tsg.2026.3767566",
+        "doi": "10.1109/tsg.2026.3767566",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Taoyi Qi",
+          "Hongxun Hui",
+          "Yonghua Song",
+          "Chengjin Ye",
+          "Yi Ding",
+          "Hong Tang",
+          "Shengwei Wang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "demand response",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 16.67,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 43,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 37,
+      "seconds": 5.35,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 87,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 9,
+      "seconds": 0.27,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 18,
+      "seconds": 46.28,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.65,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 51.95,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 40.03,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 12.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 54.91,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.01,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 73.43,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.53,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 99.83,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.01,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 88.23,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 95.76,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 103.77,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 6,
+      "seconds": 102.05,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 6,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 12,
+      "seconds": 87.64,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 81,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 9,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 16,
+      "seconds": 67.65,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 92,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 7,
+      "seconds": 61.21,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 78.48,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.29,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 9,
+      "seconds": 69.91,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 29,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 73.05,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 41,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 86.55,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 11,
+      "seconds": 0.31,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 28,
+      "seconds": 89.23,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 98.8,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 57,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 80.54,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 86,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 77.86,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.53,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 94.77,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 79.69,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.27,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 67.23,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 68.08,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 59.72,
+      "note": ""
+    }
+  ],
+  "generated": "2026-12-25 11:23"
+}
