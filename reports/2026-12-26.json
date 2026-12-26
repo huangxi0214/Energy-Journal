@@ -1,0 +1,950 @@
+{
+  "date": "2026-12-26",
+  "days": 3,
+  "updated": "2026-12-26T11:18:51",
+  "fetched": 123,
+  "matched": 31,
+  "new_total": 7,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129574",
+        "title": "Integrated disturbance mitigation and energy management in off-grid DC microgrids for renewable hydrogen production",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129574",
+        "doi": "10.1016/j.apenergy.2026.129574",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Mingshun Zhang",
+          "Xianyong Xiao",
+          "Zixuan Zheng",
+          "Chunjun Huang",
+          "Yunzhu Chen",
+          "Junhao Ma",
+          "Xiaoyuan Chen"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 45,
+        "labels": [
+          "电力系统",
+          "可再生能源制氢",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrids",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "可再生能源制氢",
+            "term": "renewable hydrogen",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "renewable hydrogen",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150301",
+        "title": "Nitrogen use and abatement cost analysis for Lithuanian cereal farms",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150301",
+        "doi": "10.1016/j.jclepro.2026.150301",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Vida Dabkiene",
+          "Tomas Balezentis"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "abatement cost",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150279",
+        "title": "Household energy transition through an energy justice lens: Evidence from hydropower-resettled communities in Southwestern China",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150279",
+        "doi": "10.1016/j.jclepro.2026.150279",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Xiaoyin He",
+          "Wenjuan Zhao",
+          "Ronghua Zhong",
+          "Ranhao Sun"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "能源转型与低碳技术",
+          "减排政策与能源战略",
+          "地热与其他可再生能源"
+        ],
+        "matches": [
+          {
+            "label": "能源转型与低碳技术",
+            "term": "energy transition",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "减排政策与能源战略",
+            "term": "energy justice",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "地热与其他可再生能源",
+            "term": "hydropower",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1021/acs.est.6c15897",
+        "title": "Preconception PM2.5 Exposure and Maternal Thyroid Dysfunction: Temporal Susceptibility, Constituent Mixtures, and Metabolomic Patterns in a Dual-Cohort Study",
+        "url": "https://doi.org/10.1021/acs.est.6c15897",
+        "doi": "10.1021/acs.est.6c15897",
+        "journal": "Environmental Science & Technology",
+        "issn": "0013-936X",
+        "date": "2026-12-25",
+        "abstract": "Abstract Preconception exposure to fine particulate matter (PM2.5) may influence maternal thyroid function, yet its temporal, compositional, and metabolic characteristics remain unclear. We conducted a dual-cohort study in Nanjing, China, including a retrospective birth cohort (n = 11504) and an independent prospective cohort (n = 577). Monthly preconception PM2.5 and constituent exposures were evaluated in relation to gestational hypothyroidism, thyroid biomarkers, mixture effects, and urinary metabolomic profiles (n = 483). In the retrospective cohort, PM2.5 exposure in the first preconception month was associated with increased odds of gestational hypothyroidism (OR: 1.161, 95% CI: 1.031 to 1.307; Holm-adjusted P = 0.042), with significant heterogeneity across monthly estimates (P = 0.009). In the prospective cohort, PM2.5 was inversely associated with free thyroxine (FT4) (β: −0.484, 95% CI: −0.732 to −0.236, P &lt; 0.001), providing complementary biomarker-level evidence relevant to the clinical hypothyroidism findings. Organic matter and black carbon received the largest relative weights in the constituent mixture associated with lower FT4. Among the 483 participants with available metabolomic data in the prospective cohort, 47 metabolites were associated with both preconception PM2.5 and FT4 after false discovery rate (FDR) correction. Pathway analysis identified nominal enrichment of primary bile acid biosynthesis, the tricarboxylic acid (TCA) cycle, and β-alanine metabolism. These findings identify temporal, compositional, and metabolomic patterns associated with preconception PM2.5-related maternal thyroid alterations.",
+        "authors": [
+          "Gaoju Pan",
+          "Sirui Yu",
+          "Ning Zhang",
+          "Yuting Cheng",
+          "Yujia Huang",
+          "Xu Wang",
+          "Mingzhi Zhang",
+          "Yankai Xia"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "pm2.5",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126898",
+        "title": "A Synergistic Strategy for Biobutanol Production from Food Waste: Integrating Steam Pretreatment and Biochar in Non-sterile Fermentation",
+        "url": "https://doi.org/10.1016/j.renene.2026.126898",
+        "doi": "10.1016/j.renene.2026.126898",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Yu Chen",
+          "Xingyang Cheng",
+          "Jing Tang",
+          "Lin Tang",
+          "Jie Yuan"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CDR碳移除与负排放"
+        ],
+        "matches": [
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "biochar",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3768424",
+        "title": "Learning What to Fit: Forecastability-Aware Supervision Routing for Robust Load Forecasting",
+        "url": "https://doi.org/10.1109/tsg.2026.3768424",
+        "doi": "10.1109/tsg.2026.3768424",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Zhaoxi Li",
+          "Weihao Hu",
+          "Pengfei Zhao",
+          "Haoyang Fan",
+          "Shihua Luo",
+          "Zhe Chen"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "load forecasting",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3768296",
+        "title": "Chaos-Theoretic Characterisation of Post-Demand Response Rebound in Aggregated HVAC Systems",
+        "url": "https://doi.org/10.1109/tsg.2026.3768296",
+        "doi": "10.1109/tsg.2026.3768296",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Jalal Faraji",
+          "Barry P. Hayes"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "demand response",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.7,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 29.74,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 43,
+      "seconds": 0.23,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 25,
+      "seconds": 0.62,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 37,
+      "seconds": 18.51,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 87,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 7,
+      "seconds": 0.56,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 9,
+      "seconds": 6.65,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.7,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 36.81,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.69,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 47.92,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.68,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 24.74,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.56,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 48.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.56,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.24,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 55.84,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.55,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 53.2,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.57,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 63.41,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 67.74,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.24,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.23,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 59.46,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 55.4,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 5,
+      "seconds": 0.29,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 64.13,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 86,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 5,
+      "seconds": 0.27,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 9,
+      "seconds": 79.94,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 93,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.23,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 70.42,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 67.95,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 66,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 72.22,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 29,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 91.86,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 41,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 70.06,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 15,
+      "seconds": 0.46,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 24,
+      "seconds": 58.76,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.28,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 73.76,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 4,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 69.17,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 86,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 64.64,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.63,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.3,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 50.29,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.56,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 53.32,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.45,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 48.1,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.32,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 11,
+      "seconds": 30.0,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 31.78,
+      "note": ""
+    }
+  ],
+  "generated": "2026-12-26 11:18"
+}
