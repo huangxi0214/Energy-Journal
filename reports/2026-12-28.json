@@ -1,0 +1,896 @@
+{
+  "date": "2026-12-28",
+  "days": 3,
+  "updated": "2026-12-28T11:12:17",
+  "fetched": 43,
+  "matched": 14,
+  "new_total": 6,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129647",
+        "title": "Energy savings potential of solar PV vacuum glazing (SPVG) for window retrofits",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129647",
+        "doi": "10.1016/j.apenergy.2026.129647",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Hao Zhou",
+          "Jinqing Peng",
+          "Yupeng Wu",
+          "Lin Lu",
+          "Hongxing Yang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "solar PV",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.gloenvcha.2026.103284",
+        "title": "Diverging paths to resilience: Investigating the global convergence and Club formation of climate change vulnerability and readiness",
+        "url": "https://doi.org/10.1016/j.gloenvcha.2026.103284",
+        "doi": "10.1016/j.gloenvcha.2026.103284",
+        "journal": "Global Environmental Change",
+        "issn": "0959-3780",
+        "date": "2027-02",
+        "abstract": "",
+        "authors": [
+          "Deepen Chettri",
+          "Bhagirath Behera",
+          "Pritha Datta",
+          "Ranajit Bera"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl125854",
+        "title": "Evaluating the Eastern Equatorial Pacific as a Source or Sink for Atmospheric p CO 2 Over the Last 25 kyr",
+        "url": "https://doi.org/10.1029/2026gl125854",
+        "doi": "10.1029/2026gl125854",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-27",
+        "abstract": "Abstract Today the eastern equatorial Pacific (EEP) is an important source of CO 2 to the atmosphere, but studies suggest the region may have been a sink for atmospheric CO 2 under different climate states. To test this hypothesis, we measured B/Ca and Mg/Ca ratios in the planktic foraminifera Globigerina bulloides from core MV1014‐17JC (00°10.83′S, 85°52.00′W; 2,846 m water depth) as proxies for changes in carbon chemistry and temperature, respectively, and present the first EEP mixed layer Ω Calcite (Ω Ca ) reconstruction for the last 25 kyr. Results show that mixed layer Ω Ca at 17JC decreased by more than two units relative to the modern during the Last Glacial Maximum (LGM), suggesting the eastern EEP was even more of a source of CO 2 to the atmosphere as compared to today. Elevated nannofossil CaCO 3 productivity, likely resulting from increased Fe supplied by dust during the LGM can explain the lower glacial mixed layer Ω Ca values.",
+        "authors": [
+          "Lenzie G. Ward",
+          "Matthew W. Schmidt",
+          "Jennifer E. Hertzberg",
+          "Franco Marcantonio"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl126858",
+        "title": "The Global Color Space of Inland Waters",
+        "url": "https://doi.org/10.1029/2026gl126858",
+        "doi": "10.1029/2026gl126858",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-27",
+        "abstract": "Abstract The color of inland waters integrates climate, watershed inputs, and aquatic ecosystem processes, yet its global organization and long‐term change remain poorly understood. Using four decades of satellite observations, we map inland‐water color using dominant wavelength. Rivers are divided between green (∼56%) and yellow (∼44%) states, whereas lakes are predominantly green (∼90%). Across both systems, water color is strongly structured by climate, with temperature explaining ∼40% of spatial variability and channel slope ∼20%. Despite this shared environmental organization, rivers and lakes follow contrasting temporal trajectories. Rivers show a modest long‐term shift toward yellowing and frequent transitions between green and yellow states, whereas lakes exhibit a stronger shift toward shorter, greener wavelengths, including pronounced changes in a subset of lakes. These contrasting trajectories reveal fundamentally different responses of flowing and standing waters to environmental forcing and provide a unified perspective on global inland‐water change.",
+        "authors": [
+          "Jingning Lv",
+          "Xianghan Sun",
+          "R. Iestyn Woolway",
+          "Yan Zheng",
+          "Lian Feng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "遥感"
+        ],
+        "matches": [
+          {
+            "label": "遥感",
+            "term": "satellite observations",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026ef008619",
+        "title": "Significant Intensification of the Indian Summer Monsoon Cross‐Equatorial Circulation in a Warming Climate",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF008619?af=R",
+        "doi": "10.1029/2026ef008619",
+        "journal": "Earth's Future",
+        "issn": "2328-4277",
+        "date": "2026-12-26",
+        "abstract": "Deep moist convective processes to the south of the Himalayas are central to coupling of the Indian summer monsoon (ISM) precipitation and cross‐equatorial monsoon circulation over the Indian Ocean. Yet, future responses of monsoon winds and precipitation to anthropogenic warming remain poorly understood. Here, we examine the monsoon precipitation‐circulation response to future climate warming using simulations from a single global atmospheric model, with high‐resolution (grid‐size <35 km) zooming over South Asia, that is capable of reasonably capturing the regional monsoon circulation‐convection coupling. Our results indicate a substantial enhancement of monsoon precipitation over the Indian subcontinent and significant strengthening of the monsoon cross‐equatorial circulation by the end of the 21st century, following two medium‐emission scenarios. Specifically, the mid‐tropospheric vertical velocity and monsoon cross‐equatorial flow intensify, and in the scenario with only greenhouse gas forcing the ISM rainfall increases faster than the Clausius‐Clapeyron scaling of 7% K −1. In these simulations, which better resolve the orography that insulates the precipitating monsoon domain from dry extratropical air, the sub‐cloud entropy of the monsoon thermal maximum increases and the free‐tropospheric poleward temperature gradient amplifies; this creates a conducive background for heavier precipitation, stronger monsoon low‐pressure systems, and intensified cross‐equatorial circulation. Our findings run counter to the prevailing view that the monsoon circulation weakens under future warming, despite increasing precipitation, and instead indicate that an intensifying monsoon precipitation–circulation system could entail significant socio‐economic opportunities and challenges with increasing extremes for the region.",
+        "authors": [
+          "Aswin Sagar",
+          "Raghavan Krishnan",
+          "Thazhe Purayil Sabin",
+          "Ayantika Dey Choudhury",
+          "Panickal Swapna",
+          "V. Krishna Kumar",
+          "William R. Boos",
+          "Raghu G. Murtugudde",
+          "Dev Niyogi"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129646",
+        "title": "State of charge guided time series aggregation to capture long duration energy storage behaviour in energy system models",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129646",
+        "doi": "10.1016/j.apenergy.2026.129646",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2026-12-26",
+        "abstract": "Long-duration energy storage (LDES) is critical for climate-neutral energy systems and derives much of its value from seasonal to interannual balancing and rare long-term supply-demand imbalances. Capturing these emergent dynamics requires multi-year chronological modelling, yet such models quickly become computationally intractable for capacity expansion planning problems. Time series aggregation (TSA) is widely used to improve tractability, but conventional aggregation techniques can mute the very dynamics that drive LDES investment and operation. We introduce a charge–discharge signal (CDS), derived ex ante from standard planning inputs, that represents long-horizon storage dynamics and is supplied to TSA as an additional clustering feature. For 10-year models aggregated to 10–180 representative days, conventional TSA underestimates LDES capacity by a median of 17–33%, whereas moderate CDS weighting reduces median errors to within ± 8 % and enables runtime reductions of up to 99.9%. We further show that residual signed LDES capacity error can be estimated ex post from information available without a full-resolution reference model. A compact prediction model explains approximately 80% of the variation in signed LDES capacity error across development and validation cases. Together, these results establish storage-informed TSA and the feasibility of ex post error diagnostics for multi-year LDES modelling, although broader validation is required to establish their generality.",
+        "authors": [
+          "Daniel Hawkins",
+          "Machteld A. van den Broek",
+          "Kenneth Bruninx"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "电力系统",
+          "电力系统与风光资源"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "capacity expansion planning",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "电力系统与风光资源",
+            "term": "capacity expansion",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.6,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 99.2,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 43,
+      "seconds": 0.31,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.23,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 82.41,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 87,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 34.39,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.6,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 124.53,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.6,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 118.04,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.6,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 88.42,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.54,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 97.19,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.56,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 56.36,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.55,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 60.37,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.54,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.23,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 65.76,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 102.53,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 102.16,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 141.84,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 143.02,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 140.78,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 98,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 136.36,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 106.28,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 69,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 6,
+      "seconds": 107.93,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 103.65,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 41,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 106.24,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 7,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 7,
+      "seconds": 103.41,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.27,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 134.6,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 14,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 6,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 19,
+      "seconds": 118.72,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 88,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 119.75,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.62,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 80.41,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.55,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 77.29,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 123.16,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.33,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 92.46,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 86.68,
+      "note": ""
+    }
+  ],
+  "generated": "2026-12-28 11:12"
+}
