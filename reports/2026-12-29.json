@@ -1,0 +1,1429 @@
+{
+  "date": "2026-12-29",
+  "days": 3,
+  "updated": "2026-12-29T12:50:39",
+  "fetched": 119,
+  "matched": 24,
+  "new_total": 20,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117861",
+        "title": "Liquid organic hydrogen carriers: A critical review of molecular design principles and selection criteria",
+        "url": "https://doi.org/10.1016/j.rser.2026.117861",
+        "doi": "10.1016/j.rser.2026.117861",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Giorgia De Guido",
+          "Paolo Colbertaldo"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "hydrogen carriers",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126916",
+        "title": "Energy–light trade-off of semi-transparent CdTe photovoltaics for greenhouse agrivoltaics: measured light transmission and modelled energy yield under temperate conditions",
+        "url": "https://doi.org/10.1016/j.renene.2026.126916",
+        "doi": "10.1016/j.renene.2026.126916",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Hasan Alkhateeb",
+          "Mustafa M. Aziz",
+          "Akbar A. Javadi"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaics",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126923",
+        "title": "Transparent radiative cooling for photovoltaic glazing: Optical and energy trade-offs for multifunctional material integration",
+        "url": "https://doi.org/10.1016/j.renene.2026.126923",
+        "doi": "10.1016/j.renene.2026.126923",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Jiamin Yan",
+          "Penglei Li",
+          "Zhen Lu",
+          "Yuxin Ma",
+          "Xiao Duan",
+          "Yang Liu",
+          "Runze Shi",
+          "Haifeng Wu",
+          "Jinxin Guo",
+          "Peng Xue"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129654",
+        "title": "Cyber-physical coordinated optimization of Carnot-battery-integrated AI data centers for renewable energy accommodation",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129654",
+        "doi": "10.1016/j.apenergy.2026.129654",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Xueru Lin",
+          "Wei Zhong",
+          "Jing Li",
+          "Xiaojie Lin",
+          "Long Huang",
+          "Wei Wei"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "数据中心用电"
+        ],
+        "matches": [
+          {
+            "label": "数据中心用电",
+            "term": "data centers",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129664",
+        "title": "Semi-Markov availability scenarios for power plants under extreme weather",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129664",
+        "doi": "10.1016/j.apenergy.2026.129664",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Malo Lahogue",
+          "Rahman Khorramfar",
+          "Saurabh Amin"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "extreme weather",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "extreme weather",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129662",
+        "title": "Climate-adjusted performance benchmarking for tropical photovoltaic systems: stochastic frontier and quantile regression analysis of a 50 MW installation at BUI power authority",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129662",
+        "doi": "10.1016/j.apenergy.2026.129662",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Sidique Gawusu",
+          "Xiaobing Zhang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129671",
+        "title": "Dynamic performance and power response analysis of distributed energy system consisting of nuclear-driven S-CO2 system and storage battery",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129671",
+        "doi": "10.1016/j.apenergy.2026.129671",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Juwei Lou",
+          "Jiangfeng Wang",
+          "Jiaxi Xia",
+          "Bin Hu",
+          "Liangqi Chen",
+          "M.R. Islam",
+          "Pan Zhao",
+          "K.J. Chua"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150305",
+        "title": "Dynamic simulation and techno-economic assessment of cargo handling in CO2-MeOH dual-cargo carrier",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150305",
+        "doi": "10.1016/j.jclepro.2026.150305",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Euichan Lee",
+          "Hyunjick Kim",
+          "Minsoo Choi",
+          "Youngkyun Seo",
+          "Daejun Chang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "CO2减排与碳排放",
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "techno-economic assessment",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3762699",
+        "title": "IEEE Transactions on Power Systems Information for Authors",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3762699",
+        "doi": "10.1109/tpwrs.2026.3762699",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2619422124",
+        "title": "Future soil NO x emissions partially offset the efforts on tropospheric O 3 control",
+        "url": "https://doi.org/10.1073/pnas.2619422124",
+        "doi": "10.1073/pnas.2619422124",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-28",
+        "abstract": "The global phase-down of fossil fuels is shifting the burden of future NO x (NO + NO 2 ) pollution toward rising agricultural soil emissions. We quantify and evaluate soil-derived NO x emissions by integrating measurements with simulations from an Earth System Model. Model results suggest a global agricultural soil NO x emission factor (EF-NO) of 0.9 ± 1.4%, independently supporting the 1.1% Intergovernmental Panel on Climate Change (IPCC) default derived from spatially and temporally limited field studies. While EF-NO robustly estimates fertilizer-induced NO x emissions, our results reveal that nonfertilizer background emissions contribute 41% of agricultural flux; meanwhile, unmanaged soils exhibit an emission factor (EF-NO-nat) of 1.7%. Currently, NO x emissions from agricultural (2.9 Tg N y −1 ) and unmanaged soils (1.9 Tg N y −1 ) are equivalent to 15% of fossil-fuel-derived NO x emissions, a proportion projected to rise to 22% and 30% by 2050 under Shared Socioeconomic Pathway (SSP2-4.5 and SSP1-2.6) scenarios. Under SSP2-4.5, global warming is anticipated to increase global soil NO x emissions by 8% in 2050. At present, soil NO x emissions enhance global mean surface O 3 by 0.9 ppb or 3%. Under an assumption of a 25 to 50% mitigation in future fossil-fuel NO x emissions, the relative contribution of soil NO x emissions to O 3 production increases. Seasonally, future soil NO x emissions increase O 3 by 3 to 5 ppb in key agricultural regions like the US Corn Belt and Western Europe, offsetting 15 to 27% of projected surface O 3 mitigation efforts by 2050 (SSP2-4.5). Thus, addressing agricultural NO x is an underappreciated but pressing public health challenge.",
+        "authors": [
+          "Jinmu Luo",
+          "Peter G. Hess",
+          "Steven J. Hall",
+          "Danica L. Lombardozzi",
+          "Maria Val Martin",
+          "William R. Wieder",
+          "David Kanter"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2622936123",
+        "title": "Concurrent risks of heat stress and multipollutant exposure",
+        "url": "https://doi.org/10.1073/pnas.2622936123",
+        "doi": "10.1073/pnas.2622936123",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-28",
+        "abstract": "Air pollution and global warming represent two interlinked threats confronting humankind in the 21st century, yet their synergistic environmental impacts remain highly uncertain. Here, we elucidate the interactions between extreme heat, air quality, and human health by assessing concurrent heat-stress risks and photochemical processes to produce multipollutants relevant to emission shifts and a warming climate. Extreme and high heat-stress threats, reflected by high wet bulb globe temperatures, consistently coincide with elevated levels of ozone and ultrafine particles (UFPs,",
+        "authors": [
+          "Yixin Li",
+          "Lijun Zhao",
+          "Yuhan Wang",
+          "Yuan Wang",
+          "Erik R. Nielsen",
+          "Bianca Aridjis-Olivos",
+          "Jiayun Zhao",
+          "Veronica Kowalewski",
+          "Maisha Kabir",
+          "Nadia Small",
+          "Jinjian Zhang",
+          "Canon Brackeen",
+          "Natalie M. Johnson",
+          "Alana Dodero",
+          "Yue Zhang",
+          "Sarah D. Brooks",
+          "Arnold Vedlitz",
+          "Annie L. Zhang",
+          "Haneen Khreis",
+          "Weston Porter",
+          "Wanhe Li",
+          "John H. Seinfeld",
+          "Michael W. Young",
+          "Renyi Zhang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气",
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "concurrent heat",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "heat stress",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "空气污染",
+            "term": "air pollution",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2625344123",
+        "title": "Landscape-scale lidar reveals forest elephants increase aboveground carbon in Afrotropics",
+        "url": "https://doi.org/10.1073/pnas.2625344123",
+        "doi": "10.1073/pnas.2625344123",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-28",
+        "abstract": "Forest elephants are hypothesized to increase aboveground carbon in Central Africa by dispersing seeds of large trees and browsing on understory vegetation, which may contribute to the broad structural differences between the Neotropics and Afrotropics. Here, we used data from the Global Ecosystem Dynamics Investigation, the first spaceborne lidar designed for forests, to compare canopy structure in protected areas with and without elephants. After controlling for environmental, edaphic, and human influences, we found forests with higher-elephant densities had taller forests with 27 ± 22.8% more aboveground carbon than forests with no- or low-densities of elephants after ~200 y of hunting. Further, elephants impacted forest architecture by decreasing understory vegetation and reducing canopy cover. Using an individual-based model, we simulated African tropical forests and elephant engineering roles to determine the impact of elephant losses. After elephants were lost, carbon stores decreased by an average of 24 ± 22.5% over ~250 y, mainly because elephants disperse seeds of tall, carbon-dense trees across large distances and forage on fast-growing vegetation. By increasing forest carbon content, African forest elephants could play a critical role in combating anthropogenic climate change.",
+        "authors": [
+          "Jenna M. Keany",
+          "Patrick Burns",
+          "Andrew J. Abraham",
+          "Scott Goetz",
+          "Patrick Jantz",
+          "Fabio Berzaghi",
+          "Christopher E. Doughty"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2611137123",
+        "title": "Tipping points and emergent phases of species diversity in mutualistic ecological networks under global warming",
+        "url": "https://doi.org/10.1073/pnas.2611137123",
+        "doi": "10.1073/pnas.2611137123",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-28",
+        "abstract": "Global warming poses a severe threat to ecosystem resilience and biodiversity, potentially driving species loss and ecosystem collapse. Accurately predicting tipping points of ecological systems under global warming remains a fundamental challenge in resilience research. Here, we develop a theoretical framework to identify temperature-induced tipping points in mutualistic ecological networks, capturing critical transitions under warming scenarios. We show that rising temperatures, increasing intraspecific competition and deteriorating mutualistic interaction strength, can drive ecological networks with obligate mutualistic interactions through three distinct dynamical phases of species diversity: stable full coexistence, stable partial coexistence, and total extinction. Notably, we find that ecosystems with low initial effective abundance are particularly vulnerable to warming, facing heightened risks of diversity loss and extinction. Moreover, we show how the warming rate itself modulates these transitions, as slower warming grants endangered species a window of time within which to adjust and attenuate the loss of resilience. Applying this framework to assess various emission mitigation pathways, we find that “pollute first, clean up later” scenarios can cause irreversible biodiversity loss in ecological communities with obligate mutualistic interactions, even after subsequent emission reductions. Our findings offer critical insights into the timing and mechanisms of ecological tipping points under climate change and underscore the urgency of proactive mitigation strategies.",
+        "authors": [
+          "Yongzheng Sun",
+          "Jiayi Wang",
+          "Man Qi",
+          "Guanghui Wen",
+          "Wei Lin",
+          "Roberto Salguero-Gómez",
+          "Philip K. Maini"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2616679124",
+        "title": "PA–PHOT–HSFA2 module couples blue-light and lipid signaling to mediate heat stress memory in plants",
+        "url": "https://doi.org/10.1073/pnas.2616679124",
+        "doi": "10.1073/pnas.2616679124",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-28",
+        "abstract": "Increasing frequency of extreme heat events imposes severe pressure on plant growth and viability. Heat stress memory (HSM) represents an essential adaptive mechanism by which plants tolerate recurring extreme heat events. Plants can establish HSM through transcription and epigenetic regulation; however, it remains unclear how plants integrate additional signals to modulate HSM. Here, we show that plants integrate blue-light and lipid cues to strengthen HSM capacity. Specifically, under blue-light exposure, plants maintain heat-enhanced activity of the blue light receptor PHOT1 even after returning to normal temperatures. Moreover, the membrane lipid phosphatidic acid (PA) acts as a molecular “sustainer” required for this sustained activation of PHOT1 in plants during HSM. Furthermore, direct phosphorylation of HSFA2 by PHOT1/2 enhances its nuclear accumulation during recovery and drives the transcriptional memory of HSM genes. Together, this study uncovers a function of PHOTs in plant HSM and defines a PA–PHOT–HSFA2 module that converges lipid and blue-light signaling to govern HSM.",
+        "authors": [
+          "Shifeng Wu",
+          "Jing Li",
+          "Zhiyuan Tian",
+          "Kun Wang",
+          "Yang Xu",
+          "Xiaoyan Zhang",
+          "Shuhua Yang",
+          "Yanglin Ding"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 15,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "extreme heat",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "heat stress",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2616687124",
+        "title": "An integrative proxy for soil redox state predicts As mobilization and CH 4 emissions in rice agroecosystems",
+        "url": "https://doi.org/10.1073/pnas.2616687124",
+        "doi": "10.1073/pnas.2616687124",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-28",
+        "abstract": "Flooded soils dominate global rice production but also drive the mobilization of arsenic (As) and emission of methane (CH 4 ), linking food safety and climate impacts through redox-driven processes. While these outcomes arise under reducing conditions and are mitigated under oxidizing conditions, practical approaches to quantify and integrate redox dynamics across field systems remain limited. Such integrated approaches are critical for resolving tradeoffs between contaminant exposure, greenhouse gas emissions, and food security. We show that an integrative proxy of soil reduction based on the dissolution of iron and manganese oxide-coated films captures coupled processes governing As mobilization and CH 4 emissions through Fe reduction-mediated redox transitions in rice paddies and performs as well as or better than conventional measurements. Across diverse water management regimes, the film response of metal-oxide reduction tracked soil redox potential and porewater Fe(II) and quantitatively predicted dissolved and grain As concentrations, as well as cumulative CH 4 emissions. Iron oxide-coated films provided a robust predictor of these outcomes, with increasing film response indicating elevated risk. These results demonstrate that a single measurable expression of the soil redox state can integrate multiple microbially-mediated processes, linking contaminant mobility and greenhouse gas production. As a low-cost and field-deployable approach, this framework provides a pathway to scale monitoring of redox-driven processes across agroecosystems and other periodically reduced environments, with implications for mitigating both human exposure to toxic elements and greenhouse gas emissions, particularly in resource-limited agricultural systems.",
+        "authors": [
+          "Angelia L. Seyfferth",
+          "Matt A. Limmer",
+          "Rebekah Hanrahan"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "CO2减排与碳排放",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "greenhouse gas emissions",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2633582124",
+        "title": "A structural window into the guard cell CO 2 sensor of plants",
+        "url": "https://doi.org/10.1073/pnas.2633582124",
+        "doi": "10.1073/pnas.2633582124",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-28",
+        "abstract": "Stomatal responses to CO 2 balance carbon uptake for photosynthesis with water loss, yet the molecular mechanism by which guard cells directly sense changes in CO 2 /HCO 3 – remains unresolved. The protein kinases HT1 and MPK4/12 form a central CO 2 -responsive signaling module, but how CO 2 and/or bicarbonate regulate HT1–MPK4/12 interaction and inhibit HT1 kinase activity is unknown. Here, we determine the x-ray crystal structure of the HT1–MPK4 complex at 2.2 Å resolution and interestingly resolve five bound bicarbonate ions organized into two distinct structural features. Four bicarbonates (BCT2-5) form an extended, hydrated network within an HT1 pocket, whereas a fifth identified bicarbonate (BCT1) directly bridges the HT1–MPK4 interface. HT1-Y166 and MPK4-Y203 form an aromatic latch that structurally couples the internal BCT2-5 network of four bicarbonates to the interprotein BCT1 bicarbonate. Biolayer interferometry shows that increasing added NaHCO 3 stabilizes the HT1–MPK4 complex primarily by slowing dissociation, whereas bicarbonate depletion rapidly promotes complex disassembly. Strikingly, BCT2-5 occupy the HT1 nucleotide-binding region and overlap with the adenosine 5′-triphosphate (ATP)-binding pocket. Bicarbonate occupancy is accompanied by noncanonical organization of the αC helix and an Asp-Phe-Gly motif, providing a structural basis for disfavoring ATP engagement and HT1 kinase activity. The high-resolution x-ray structure further reveals the basis for the dominant active mutants HT1-R102K and HT1-A109V and for recessive MPK4/12 stomatal CO 2 response mutants. Together, these findings reveal a reversible bicarbonate-dependent mechanism in which MPK4 functions as a noncatalytic structural component that stabilizes an inhibited HT1 state, providing an atomic framework for rapid CO 2 -dependent control of stomatal signaling.",
+        "authors": [
+          "Mritunjay Kasera",
+          "Xinying Shi",
+          "Daniel Quinnell",
+          "Ying-Chieh Kao",
+          "Yohei Takahashi",
+          "Julian I. Schroeder",
+          "Geoffrey Chang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "url:http://ieeexplore.ieee.org/document/11868638",
+        "title": "IEEE Transactions on Power Systems Information for Authors",
+        "url": "http://ieeexplore.ieee.org/document/11868638",
+        "doi": "",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026-12-28",
+        "abstract": "null",
+        "authors": [],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl126384",
+        "title": "Pushing the Envelope: Rossby Wave Packets Slow Down and Amplify During the Onset of Most Severe U.S. Heatwaves",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126384?af=R",
+        "doi": "10.1029/2026gl126384",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-28",
+        "abstract": "Abstract Heatwaves are among the most damaging weather extremes and are frequently associated with persistent upper-tropospheric circulation patterns. Recent theoretical advances suggest that Rossby wave packets slow down and amplify as circulation approaches blocked states, yet systematic reanalysis-based evidence for this behavior in the days surrounding heatwave onset remains limited. Using ERA5 reanalysis, we examine Rossby wave packet evolution during U.S. heatwave onset. Approximately 60% of heatwaves, including many of the most severe events, exhibit a distinct regime of strengthened Rossby wave packet envelopes and reduced propagation, emerging upstream before progressively amplifying across the North Pacific, with both phase and group velocities reaching minima near onset. In contrast, other heatwaves lack this signature and occur preferentially in the central U.S., a region of strong land-atmosphere coupling. These results provide systematic reanalysis-based evidence for a common, but not universal, Rossby wave dynamical regime that evolves before and during U.S. heatwave onset.",
+        "authors": [
+          "Valentina Castañeda, Lei Wang, Yuan‐Bing Zhao"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 21,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "heatwaves",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "heatwave",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tste.2026.3768621",
+        "title": "A Graph-based Deep Reinforcement Learning Wake Control for Large-Scale Offshore Wind Farms Considering Stochastic Turbine Outages",
+        "url": "https://doi.org/10.1109/tste.2026.3768621",
+        "doi": "10.1109/tste.2026.3768621",
+        "journal": "IEEE Transactions on Sustainable Energy",
+        "issn": "1949-3029",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Lingling Huang",
+          "Zhangjie Fu",
+          "Yang Fu",
+          "Yang Liu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind farms",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3768714",
+        "title": "Geographically Distributed Co-Simulation of Power Systems: Time Delay Characterization and Deep Reinforcement Learning Aided Adaptive Compensation",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3768714",
+        "doi": "10.1109/tpwrs.2026.3768714",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Zhiwang Feng",
+          "Pedro Barbalho",
+          "Mazheruddin Syed",
+          "Alkistis Kontou",
+          "Yin Chen",
+          "Rafael Peña-Alzola",
+          "Ibrahim Abdulhadi",
+          "Denis Coury",
+          "Graeme Burt",
+          "Nikos Hatziargyriou"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.6,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 18.55,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 43,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 2.74,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 87,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.24,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 45,
+      "seconds": 9.94,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.59,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 27.3,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.59,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.47,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 31.85,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.59,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 25.0,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.56,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 33.35,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.56,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 29.59,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.56,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.25,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 27.58,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.56,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 23.96,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.57,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 29.42,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 30.56,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 29.55,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.23,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 31.75,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 91,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 7,
+      "seconds": 28.77,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 70,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 6,
+      "seconds": 31.11,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 31.47,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 76,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 13,
+      "seconds": 32.88,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 32.2,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 42,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 32.14,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 32.52,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.7,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 29.99,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 25,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 9,
+      "seconds": 0.36,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 14,
+      "seconds": 27.14,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 88,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 25.27,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.57,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.46,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 24.2,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 1.55,
+      "note": "www.nature.com -> HTTP 503 Backend is unhealthy"
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 25.28,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.3,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 29.92,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.21,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 31.05,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 38.64,
+      "note": ""
+    }
+  ],
+  "generated": "2026-12-29 12:50"
+}
