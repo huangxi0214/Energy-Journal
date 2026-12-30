@@ -1,0 +1,1505 @@
+{
+  "date": "2026-12-30",
+  "days": 3,
+  "updated": "2026-12-30T11:39:54",
+  "fetched": 198,
+  "matched": 45,
+  "new_total": 21,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117811",
+        "title": "Technoeconomic assessment of a concentrating solar thermal receiver with multiscale fractal textured solar selective coatings",
+        "url": "https://doi.org/10.1016/j.rser.2026.117811",
+        "doi": "10.1016/j.rser.2026.117811",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "K. Nithyanandam",
+          "K. Kant",
+          "K.P. Sibin",
+          "R. Pitchumani"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "technoeconomic assessment",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117849",
+        "title": "Unlocking hydrogen storage in clathrate hydrates: From phase equilibrium to kinetic breakthrough",
+        "url": "https://doi.org/10.1016/j.rser.2026.117849",
+        "doi": "10.1016/j.rser.2026.117849",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Haoning Ye",
+          "Yangmin Kuang",
+          "Yidi Zhang",
+          "Likai Nie",
+          "Yuhui Ruan",
+          "Bingyi Ran",
+          "Yanpeng Zheng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "hydrogen storage",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117835",
+        "title": "SHARP-G: A global segment-wise heterogeneous-source adaptive radiation post-processing network for day-ahead solar irradiance forecasting",
+        "url": "https://doi.org/10.1016/j.rser.2026.117835",
+        "doi": "10.1016/j.rser.2026.117835",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Jiayu Zhou",
+          "Bin Zou",
+          "Zhengyi Luo",
+          "Yanbo Shen",
+          "Qiangzhi Zhang",
+          "Sifan Huang",
+          "Shuhao Wang",
+          "Mengying Li",
+          "Jinqing Peng"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "solar irradiance forecasting",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117882",
+        "title": "Transforming geological reservoirs into high-enthalpy geothermal energy storage (HGeo-TES) systems: Deep-Earth solutions for sustainability",
+        "url": "https://doi.org/10.1016/j.rser.2026.117882",
+        "doi": "10.1016/j.rser.2026.117882",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Chengyu Li",
+          "Hongle Li",
+          "Dongjie Hua",
+          "Feng Xiong",
+          "Fubin Tu",
+          "Song Du",
+          "Guohua Zhang",
+          "Yanxin Wang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "地热与其他可再生能源"
+        ],
+        "matches": [
+          {
+            "label": "地热与其他可再生能源",
+            "term": "geothermal energy",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129698",
+        "title": "A discrete probabilistic framework for short-term solar irradiance forecasting",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129698",
+        "doi": "10.1016/j.apenergy.2026.129698",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Mengna Zheng",
+          "Leqing Xu",
+          "Liwenbo Zhang",
+          "Yupeng Wu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "solar irradiance forecasting",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129622",
+        "title": "A multi-load forecasting method with consideration of small-scale distributed generation integration",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129622",
+        "doi": "10.1016/j.apenergy.2026.129622",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Jilong Ma",
+          "Dazhong Ma",
+          "Xuguang Hu",
+          "Rui Wang",
+          "Qiuye Sun"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "load forecasting",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129682",
+        "title": "Quantifying the investment recoverable penetration boundary of battery energy storage systems in competitive electricity markets",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129682",
+        "doi": "10.1016/j.apenergy.2026.129682",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Fei Guo",
+          "Pei Yong",
+          "Juan Yu",
+          "Zhifang Yang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "electricity markets",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129691",
+        "title": "Adding more extreme weather events increases the cost of building a resource-adequate electricity system",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129691",
+        "doi": "10.1016/j.apenergy.2026.129691",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Rebecca Fuchs",
+          "Jennie Jorgenson",
+          "Claire Halloran",
+          "Greg Brinkman"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 45,
+        "labels": [
+          "电力系统",
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "electricity system",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "极端天气",
+            "term": "extreme weather",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "extreme weather",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150300",
+        "title": "Effects of feedstock type and pyrolysis reactor technology on net carbon storage of livestock manure-derived biochar: A comparative life cycle assessment",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150300",
+        "doi": "10.1016/j.jclepro.2026.150300",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Bangun Adi Wijaya",
+          "Ho-Kyung Choi",
+          "Sang-Do Kim",
+          "Hyuk Im",
+          "Dong-Hyuk Chun",
+          "Soo Hyun Kim",
+          "Ji-Ho Yoo",
+          "Young-Hwan Chu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "CDR碳移除与负排放",
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "biochar",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "life cycle assessment",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150236",
+        "title": "Process simulation-based life cycle assessment of cobalt sulphate heptahydrate production for lithium-ion batteries",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150236",
+        "doi": "10.1016/j.jclepro.2026.150236",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Babatunde Olaiya Omojola",
+          "Anish Koyamparambath",
+          "Guido Sonnemann",
+          "Christoph Helbig"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "life cycle assessment",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1073/pnas.2617724124",
+        "title": "Global grassland biomass response to pulse versus press precipitation change is modulated by soil fertility",
+        "url": "https://doi.org/10.1073/pnas.2617724124",
+        "doi": "10.1073/pnas.2617724124",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "issn": "0027-8424",
+        "date": "2026-12-29",
+        "abstract": "Short-term precipitation experiments and long-term observations often yield divergent estimates of grassland biomass sensitivity to water availability. Here we integrate data from 204 globally distributed grassland sites with both long-term observational biomass records and paired water manipulation experiments, alongside 349 factorial water-nutrient and 4,617 single-factor (water or nutrient) experiments, to resolve the magnitude and direction of this divergence. We show that the ratio of experimental to observational sensitivity to precipitation variation declines predictably with soil organic carbon (SOC, a key proxy for soil fertility). In low-SOC soils, experimental sensitivity exceeds observational sensitivity because water pulses trigger transient, nutrient-mediated biomass spikes that long-term records average out. In high-SOC soils, the pattern reverses: observational sensitivity exceeds experimental sensitivity because short-term experiments truncate slow community reorganization and legacy effects. The two sensitivities converge at ~3.2% SOC. This threshold defines asymmetric responses: water addition interacts synergistically with nutrients in low-SOC soils, inflating pulse responses, whereas drought interacts antagonistically, muting the drought response. Temporal synchrony between experimental treatments and natural climate extremes strengthens alignment but does not replace SOC as the primary predictor. These results confirm water-nutrient colimitation in grasslands and recast experimental–observational divergence as a predictable, fertility-driven scaling problem. By quantifying context-dependent discrepancies, this framework provides a quantitative basis for forecasting grassland biomass responses under accelerating hydroclimatic and nutrient change.",
+        "authors": [
+          "Zhiyou Yuan",
+          "Peter B. Reich",
+          "Zhenhong Hu",
+          "Liang Guo",
+          "Senmao Zhang",
+          "Shouzhang Peng",
+          "Scott L. Collins",
+          "Elizabeth T. Borer",
+          "Anu Eskelinen",
+          "Nico Eisenhauer",
+          "Eduardo Moreno-Jiménez",
+          "Rachael R. Brenneman",
+          "Risto Virtanen",
+          "Laura Yahdjian",
+          "Josep Peñuelas"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "climate extremes",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "drought",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl123667",
+        "title": "Understanding Mechanisms of the Zero Emission Commitment Using MIROC‐ES2L",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL123667?af=R",
+        "doi": "10.1029/2026gl123667",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-29",
+        "abstract": "Abstract Zero Emissions Commitment (ZEC), defined as change in global-mean surface air temperature (GSAT) after achieving anthropogenic net-zero emissions, is expected to be zero from carbon budget arguments, but Earth system models show uncertainty of ZEC in sign and magnitude. To investigate the state-dependence of ZEC and its mechanism, we conducted idealized emission-driven experiments using MIROC-ES2L: global warming experiment with 10 PgC/year emissions and zero-emission runs branched off when GSAT increase reached 2, 4, 6, and 8°C, respectively. We find that the ZEC for 200 years, ZEC 200 , is negative when emissions stop at warming levels below 4°C but positive at higher levels, leading to an estimate of ZEC 200 being zero at 4.3–5.0°C. This state-dependence is explained by decreasing effective radiative forcing, which is less at a larger global warming level and causes a positive ZEC. These results suggest that early achievement of net-zero emissions is crucial for preventing further climate warming.",
+        "authors": [
+          "N. Watanabe, M. Watanabe"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "能源转型与低碳技术",
+          "减排政策与能源战略"
+        ],
+        "matches": [
+          {
+            "label": "能源转型与低碳技术",
+            "term": "net zero",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "减排政策与能源战略",
+            "term": "net-zero emissions",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl126544",
+        "title": "From Offshore Jet Cores to Theoretical Wind‐Energy Potential: Vertical Accessibility and Horizontal Extent",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL126544?af=R",
+        "doi": "10.1029/2026gl126544",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-29",
+        "abstract": "Abstract Strong offshore low-level-jet (LLJ) cores do not guarantee strong turbine-height wind. We analyze 2,833 regional LLJ events during 2015–2025 using ERA5 model-level profiles across three Chinese offshore sectors. LLJ events occupy 28%–49% of the record but account for 51%–64% of theoretical wind energy; core speed alone explains 64%–67% of event-mean regional 100-m wind variance. We define vertical accessibility as the 100-m-to-jet-core wind-speed ratio. A resistance model estimates accessibility from core speed, height, friction velocity, and air–sea temperature difference. With other inputs fixed, model-estimated accessibility increases with friction velocity and decreases with core height. Without the temperature term, fixed ERA5-fitted coefficients give 100-m wind root-mean-square error (RMSE) of 1.03–1.51ms−1 $1.51\\,\\mathrm{m}\\,{\\mathrm{s}}^{-\\mathrm{1}}$ using observed inputs from four marine campaigns. Accounting for LLJ area lowers theoretical capacity-factor RMSE in all 33 excluded region–year tests. Regional theoretical wind-energy potential depends on core strength, vertical accessibility, and horizontal extent.",
+        "authors": [
+          "Wenyu Huang, Dian H. W. Liu, Danyi Sun, Kun Yang, Yongqian Liu, Deliang Chen"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "风电与光伏",
+          "电力系统与风光资源"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind energy",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "电力系统与风光资源",
+            "term": "wind energy potential",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl127138",
+        "title": "Super‐Resolution for Fengyun‐4B Infrared Imagery",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL127138?af=R",
+        "doi": "10.1029/2026gl127138",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-29",
+        "abstract": "Abstract Geostationary meteorological satellites provide continuous atmospheric observations vital for weather services, yet a persistent spatial resolution mismatch remains between visible bands and coarser infrared bands. Because multi-spectral retrieval products inherit the resolution of their coarsest component, valuable physical details are often lost, limiting efficacy in resolution-sensitive applications like solar forecasting or wildfire surveillance. Accordingly, we introduce a cross-spectral, visible-guided super-resolution framework to downscale geostationary infrared imagery to sub-kilometer scales. Utilizing China's Fengyun-4B satellite, we adapt a deep neural network with cascaded Swin transformer blocks to transfer sharp structural priors from 0.5-km visible to 4-km infrared bands. A controlled (32-to-4 km) experiment demonstrates that guided super-resolution outperforms single-band alternatives, increasing peak signal-to-noise ratio by 8.49% and structural similarity by 9.09%. A practical (4-to-0.5 km) experiment achieves an MAE of 4.27 K, an RMSE of 6.45 K, a PSNR of 36.14 dB, and an SSIM of 0.75, demonstrating a scalable pathway to enhance multi-spectral satellite products.",
+        "authors": [
+          "Mengmeng Song, Dazhi Yang, Zhiyang Zhang, Hai Zhang, Mengying Li"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "wildfire",
+            "field_name": "abstract",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026ef008914",
+        "title": "Global Patterns and Drivers of Post‐Fire Forest Aboveground Carbon Accumulation",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF008914?af=R",
+        "doi": "10.1029/2026ef008914",
+        "journal": "Earth's Future",
+        "issn": "2328-4277",
+        "date": "2026-12-28",
+        "abstract": "Abstract Wildfires release large amounts of carbon, but whether these carbon losses are transient or persistent depends in part on the pace and extent of post-fire forest carbon recovery. However, the global patterns and climatic controls of this compensatory carbon uptake remain poorly constrained. Here we integrate global field inventories and satellite observations with an observation-constrained growth framework to reconstruct post-fire aboveground carbon (AGC) recovery at 1-km resolution globally. We estimate that forests recovering from fire have re-accumulated 1.64 ± 0.23 Pg C between 2002 and 2020, offsetting roughly one-quarter of contemporary forest aboveground biomass burning emissions over the same period. Recovery rates vary by more than an order of magnitude across biomes and exhibit a pronounced climatic optimum, peaking under moderate radiation and mild temperatures but declining sharply with increasing vapor pressure deficit. This sensitivity indicates that atmospheric drying can strongly constrain post-fire carbon uptake, particularly in boreal and semi-arid forests. As fire frequency and aridity intensify under climate change, this compensatory regrowth sink is unlikely to keep pace with increasing forest fire emissions, potentially amplifying a positive fire-carbon feedback. Our findings provide a spatially explicit, observation-informed basis for improving the representation of post-fire recovery in Earth system models and for informing climate-adaptive forest management under rapidly changing fire regimes.",
+        "authors": [
+          "Wenhua Guo",
+          "Siyu Zhou",
+          "Ashley Ballantyne",
+          "Zheng Fu",
+          "Futao Guo",
+          "Hong S. He",
+          "Shengwei Zong",
+          "Qiushuang Lv",
+          "Kewei Jiao",
+          "Wen J. Wang",
+          "Wenru Xu",
+          "Zhihua Liu"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 15,
+        "labels": [
+          "极端天气",
+          "能源地理与全球空间布局",
+          "气候变化与极端天气",
+          "遥感"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "wildfires",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "能源地理与全球空间布局",
+            "term": "spatially explicit",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "遥感",
+            "term": "satellite observations",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026ef009779",
+        "title": "Rising Proportion of Burned Area in Protected Areas Despite Declining Global Fire Trends",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF009779?af=R",
+        "doi": "10.1029/2026ef009779",
+        "journal": "Earth's Future",
+        "issn": "2328-4277",
+        "date": "2026-12-28",
+        "abstract": "Abstract Climate change and expanding human activity are reshaping fire regimes with far-reaching consequences for biodiversity. Protected areas (PAs) are central to biodiversity conservation, yet their role in the global fire landscape remains poorly quantified. Here, we assess fire activity across 9,587 PAs designated before 2003 (PAs 2003 ) between 2003 and 2022, using the World Database on Protected Areas (PAs). These PAs covered 11.9% of global burnable land and accounted for 19.5% of global burned area, while fire-free PAs represented 28.1% of the total PAs 2003 area. Although burned area declined both globally and within PAs, the decline was slower within PAs, increasing their contribution to global fire. Compared with matched surrounding non-PA areas (those located 10–50 km from PA boundaries), 29.6% of PAs had significantly lower burned area, particularly in tropical forests, whereas 24.5% had higher burned area, mainly in tropical savannas and temperate and boreal forests. Differences in fuel availability and human activity pressure emerged as the key factors associated with PA-surrounding differences in fire activity. In particular, greater human activity pressure within PAs relative to their surroundings was associated with a larger disparity in fire activity. Separately, stricter protection was associated with less burning in several forest biomes. Our results reveal strong biome—and governance-dependent variation in PA fire regimes and highlight the need for context-specific fire management strategies under climate change.",
+        "authors": [
+          "Yang Chu",
+          "Xinrui Guo",
+          "Jingfeng Xiao",
+          "Hans W. Chen",
+          "Lanlan Guo",
+          "Ziqian Zhong",
+          "Tiewei Li",
+          "Hongtao Xu",
+          "Haoxiang Zhao",
+          "Yiyang Gao",
+          "Wenping Yuan",
+          "Bin He",
+          "Deliang Chen",
+          "Jianguo Liu"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126937",
+        "title": "TECHNO-ECONOMIC AND ENVIRONMENTAL ASSESSMENT OF GRID-CONNECTED WIND-POWERED HYDROGEN PRODUCTION INTEGRATED WITH SEAWATER DESALINATION",
+        "url": "https://doi.org/10.1016/j.renene.2026.126937",
+        "doi": "10.1016/j.renene.2026.126937",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Yılser Devrim",
+          "Hasan Altınışık"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 36,
+        "labels": [
+          "可再生能源制氢",
+          "城市与环境空间建模",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "可再生能源制氢",
+            "term": "wind powered hydrogen",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "城市与环境空间建模",
+            "term": "environmental assessment",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "hydrogen production",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126945",
+        "title": "Techno-economic assessment of agrivoltaic green hydrogen for hydrogen-powered trains in South West England",
+        "url": "https://doi.org/10.1016/j.renene.2026.126945",
+        "doi": "10.1016/j.renene.2026.126945",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Samuel Bown",
+          "Matt Hext",
+          "Mohamed Al Mandhari",
+          "Shanza Neda Hussain",
+          "Aritra Ghosh"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 36,
+        "labels": [
+          "可再生能源制氢",
+          "生命周期与技术经济评价",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "可再生能源制氢",
+            "term": "green hydrogen",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "techno-economic assessment",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "green hydrogen",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.eneco.2026.109792",
+        "title": "Unlocking CCUS-ready coal power investments: a spatial real options approach",
+        "url": "https://doi.org/10.1016/j.eneco.2026.109792",
+        "doi": "10.1016/j.eneco.2026.109792",
+        "journal": "Energy Economics",
+        "issn": "0140-9883",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Yun-Long Zhang",
+          "Jia-Ning Kang",
+          "Lan-Cui Liu",
+          "Yi-Zhuo Ji",
+          "Song Peng",
+          "Yi-Ming Wei"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CCUS与地质封存"
+        ],
+        "matches": [
+          {
+            "label": "CCUS与地质封存",
+            "term": "ccus",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.eneco.2026.109795",
+        "title": "Robot installations and industrial CO2 emissions in Europe: Evidence from wavelet analysis and machine learning",
+        "url": "https://doi.org/10.1016/j.eneco.2026.109795",
+        "doi": "10.1016/j.eneco.2026.109795",
+        "journal": "Energy Economics",
+        "issn": "0140-9883",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Muhammad Waqas Khalid",
+          "Lea Nicita"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2 emissions",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tste.2026.3769023",
+        "title": "An Analytical Parameter Identification Method for DFIG Wind Turbine Controllers Based on Designed Excitation-Response-Parameter Triplets",
+        "url": "https://doi.org/10.1109/tste.2026.3769023",
+        "doi": "10.1109/tste.2026.3769023",
+        "journal": "IEEE Transactions on Sustainable Energy",
+        "issn": "1949-3029",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Pupu Chao",
+          "Haohan Cui",
+          "Weixing Li",
+          "Xiaodong Liang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind turbine",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 15.44,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 43,
+      "seconds": 0.36,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 23.83,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 87,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 39,
+      "seconds": 0.41,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 78,
+      "seconds": 32.61,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.01,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 37.55,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 12.19,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.05,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 40.31,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 36.31,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 35.74,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 30.04,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.21,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 31.66,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.27,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 31.15,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 37.22,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 32.9,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 36.3,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 55,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 6,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 14,
+      "seconds": 40.21,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 76,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 11,
+      "seconds": 33.91,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 38.64,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 84,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 22,
+      "seconds": 39.71,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 5,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 47.85,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 42,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 47.65,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 7,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 15,
+      "seconds": 48.05,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 2,
+      "seconds": 50.76,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 29,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 11,
+      "seconds": 48.67,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 88,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 48.92,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.92,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 42.63,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 40.5,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 9,
+      "seconds": 36.33,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.12,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 33.52,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 32.07,
+      "note": ""
+    }
+  ],
+  "generated": "2026-12-30 11:39"
+}
