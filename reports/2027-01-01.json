@@ -1,0 +1,2851 @@
+{
+  "date": "2027-01-01",
+  "days": 3,
+  "updated": "2027-01-01T11:54:28",
+  "fetched": 367,
+  "matched": 105,
+  "new_total": 55,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.rser.2026.117821",
+        "title": "Rethinking carbon management for geothermal power production: from carbon containment to safeguarding the environment in intrinsically open hydrothermal systems",
+        "url": "https://doi.org/10.1016/j.rser.2026.117821",
+        "doi": "10.1016/j.rser.2026.117821",
+        "journal": "Renewable and Sustainable Energy Reviews",
+        "issn": "1364-0321",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "M. de P.S. Zuquim",
+          "S.J. Zarrouk",
+          "E. Kaya",
+          "J.T. McLeod",
+          "K.M. Luketina"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "地热与其他可再生能源"
+        ],
+        "matches": [
+          {
+            "label": "地热与其他可再生能源",
+            "term": "geothermal power",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129677",
+        "title": "PEPGM: A collaborative physics-enhanced and physics-guided method for wind power forecasting",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129677",
+        "doi": "10.1016/j.apenergy.2026.129677",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Yusen Wu",
+          "Guolian Hou",
+          "Fan Zhang",
+          "Congzhi Huang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "wind power",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129665",
+        "title": "Reliability-constrained techno-economic optimization of a wind-powered hybrid microgrid for de-dieselization: a sub-Arctic Canadian community case study",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129665",
+        "doi": "10.1016/j.apenergy.2026.129665",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Ehab M. Attia",
+          "Sherif Fathallah",
+          "Omar Zayed",
+          "Mehdi Narimani"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "microgrid",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129729",
+        "title": "Hydrogen in residential heating and the power system: a merit-order and capital-recovery assessment for the EU-27, the UK, and Swiss markets",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129729",
+        "doi": "10.1016/j.apenergy.2026.129729",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Abdurahman Alsulaiman",
+          "Ali Alajwad"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power system",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129721",
+        "title": "A GIS-driven framework for quantifying agricultural fence-mounted solar photovoltaic energy potential",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129721",
+        "doi": "10.1016/j.apenergy.2026.129721",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2027-03",
+        "abstract": "",
+        "authors": [
+          "Koami Soulemane Hayibo",
+          "Joshua M. Pearce"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "风电与光伏",
+          "电力系统与风光资源"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "电力系统与风光资源",
+            "term": "solar photovoltaic",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.gloenvcha.2026.103286",
+        "title": "Net-zero roadmap for hard-to-abate sectors in carbon-intensive cities",
+        "url": "https://doi.org/10.1016/j.gloenvcha.2026.103286",
+        "doi": "10.1016/j.gloenvcha.2026.103286",
+        "journal": "Global Environmental Change",
+        "issn": "0959-3780",
+        "date": "2027-02",
+        "abstract": "",
+        "authors": [
+          "Hui Yue",
+          "Yilin Shang",
+          "Ernst Worrell",
+          "Wina Crijns-Graus",
+          "Jinchi Dong",
+          "Fei Guo",
+          "Bowen Yi",
+          "Shaohui Zhang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "能源转型与低碳技术"
+        ],
+        "matches": [
+          {
+            "label": "能源转型与低碳技术",
+            "term": "net zero",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee05413g",
+        "title": "Flash recycling of waste cement",
+        "url": "https://doi.org/10.1039/d6ee05413g",
+        "doi": "10.1039/d6ee05413g",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "Electrified flash recycling regenerates alite-rich cement from waste hydrated cement pastes within 60 s, restoring clinker-level reactivity while reducing energy use and CO 2 emissions compared with conventional cement production.",
+        "authors": [
+          "Qiming Liu",
+          "Chanyeong Park",
+          "Yi Cheng",
+          "Samira Hossain",
+          "Justin Sharp",
+          "Ralph S. Abdel Nour",
+          "Haoxin Ye",
+          "Kai Gong",
+          "James M. Tour"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2 emissions",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee06493k",
+        "title": "Chemically modified hydrogels to improve geothermal reservoir performance by enabling flow control via size-shifting microspheres",
+        "url": "https://doi.org/10.1039/d6ee06493k",
+        "doi": "10.1039/d6ee06493k",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "Stimuli-responsive “active” tracers may reduce technical and financial risks in geothermal utilization by dynamically controlling subsurface fluid flow paths in-between injection and production wells.",
+        "authors": [
+          "Aaron M. Baxter",
+          "Danni Tang",
+          "Bryan Abdulaziz",
+          "Reeby J. Puthur",
+          "Patrick Fulton",
+          "Sarah Hormozi",
+          "Christopher A. Alabi",
+          "Ulrich B. Wiesner",
+          "Jefferson W. Tester",
+          "Adam J. Hawkins"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "地热与其他可再生能源"
+        ],
+        "matches": [
+          {
+            "label": "地热与其他可再生能源",
+            "term": "geothermal reservoir",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee04327e",
+        "title": "From active site dynamics to durable Ir-based aerogels: operando insights and a flash calcination strategy for the oxygen evolution reaction in proton exchange membrane water electrolysers",
+        "url": "https://doi.org/10.1039/d6ee04327e",
+        "doi": "10.1039/d6ee04327e",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "Operando X-ray techniques reveal the instability of the IrCu aerogel arising from reversible oxide formation. A flash-calcination strategy enables successive surface passivation of the IrCu aerogel, resulting in an active and stable catalyst.",
+        "authors": [
+          "Meryem Ennaji",
+          "Amir Gasmi",
+          "Tomáš Hrbek",
+          "Michal Ronovský",
+          "Morgane Stodel",
+          "Estelle Guyennot",
+          "Rémi Bacabe",
+          "Rodrigo Schneider",
+          "Marc Dupont",
+          "Frédéric Lecoeur",
+          "Sara Cavaliere",
+          "Pierre‐Yves Blanchard",
+          "Frédéric M. Maillard",
+          "Frédéric Jaouen",
+          "Jakub Drnec",
+          "Raphaël Chattot"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电解水制氢"
+        ],
+        "matches": [
+          {
+            "label": "电解水制氢",
+            "term": "water electrolysers",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee06440j",
+        "title": "Redissolution pathway governed solution-state and crystallization kinetics for scalable perovskite photovoltaics",
+        "url": "https://doi.org/10.1039/d6ee06440j",
+        "doi": "10.1039/d6ee06440j",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "A pre-organized perovskite precursor solution (POPP) derived from microcrystal redissolution exhibits higher vapor pressure, weaker solvent coordination and larger clusters, enabling large-area blade coating to deliver a module with a PCE of 22.80%.",
+        "authors": [
+          "Bowen Xue",
+          "Wenbo Peng",
+          "Bo Jiang",
+          "Xia Lei",
+          "Deng Wang",
+          "Shichu Peng",
+          "Ting Xue",
+          "Yanling Yang",
+          "Sijia Liu",
+          "Yulong Lv",
+          "Zheng Liang",
+          "Sixia Hu",
+          "Ziyue Liu",
+          "Peide Zhu",
+          "Xingzhu Wang",
+          "Baomin Xu"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaics",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee05362a",
+        "title": "Beyond bending: application-driven durability targets for flexible photovoltaics",
+        "url": "https://doi.org/10.1039/d6ee05362a",
+        "doi": "10.1039/d6ee05362a",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "Mechanical performance targets and a suite of test methods are presented to benchmark the reliability of flexible photovoltaics and guide their development toward the demands of real-world applications.",
+        "authors": [
+          "Reece Henry",
+          "Abdullah Al Shafe",
+          "Brendan T. O’Connor"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaics",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee06236a",
+        "title": "Stage-dependent perovskite solidification and spatial heterogeneity under buried-contact regulation in scalable photovoltaics",
+        "url": "https://doi.org/10.1039/d6ee06236a",
+        "doi": "10.1039/d6ee06236a",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "Spatial heterogeneity limits scalable perovskite photovoltaics, yet how buried-contact states established before absorber deposition manifest across solidification stages remains unclear.",
+        "authors": [
+          "Runbo Zhao",
+          "Wenzhen An",
+          "Pengjie Zhang",
+          "Mengfan Ma",
+          "Shen Xing",
+          "Shifeng Deng",
+          "Jiaqi Pan",
+          "Lei Shi",
+          "Yufei Zhong"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaics",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee07019a",
+        "title": "Closing the chloride balance constrains direct seawater electrolysis from the cell to process level",
+        "url": "https://doi.org/10.1039/d6ee07019a",
+        "doi": "10.1039/d6ee07019a",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "For steady operation, direct seawater electrolysis must purge chloride, which drains KOH, while chloride crossing the membrane splits the electrode pH. Together, these effects cost more than desalinating seawater first.",
+        "authors": [
+          "Benjamin Janotta",
+          "Thanh-Khiet Tran",
+          "Jenn‐Kun Kuo",
+          "Hermann Tempel",
+          "Rüdiger-A. Eichel"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电解水制氢"
+        ],
+        "matches": [
+          {
+            "label": "电解水制氢",
+            "term": "seawater electrolysis",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee04441g",
+        "title": "Forward design of thick Fe–N–C cathodes via decoupled self-humidification and anti-flooding",
+        "url": "https://doi.org/10.1039/d6ee04441g",
+        "doi": "10.1039/d6ee04441g",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "The dam-inspired grooved cathode simultaneously enables self-humidification and anti-flooding, thereby balancing proton–oxygen transport and enhancing PEMFC performance in thick Fe–N–C catalyst layers.",
+        "authors": [
+          "Yu Zhou",
+          "Hongxian Luo",
+          "Zhengpei Miao",
+          "Di Zhang",
+          "Xiaojiang Yang",
+          "Ke Yu",
+          "Yichi Guan",
+          "Yuxian Duan",
+          "Qiao Liu",
+          "Jie He",
+          "Daoxiong Wu",
+          "Zhenye Kang",
+          "Peilin Deng",
+          "Ruisong Li",
+          "Junming Luo",
+          "Hao Li",
+          "Jing Li",
+          "Xinlong Tian"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "flooding",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee04479d",
+        "title": "Catalyst–ionomer co-assembly engineering enables uniform electrode architectures for durable anion-exchange membrane electrolysis",
+        "url": "https://doi.org/10.1039/d6ee04479d",
+        "doi": "10.1039/d6ee04479d",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "TFA-conditioned ionomer regulates NiFe-LDH stacking and ink dispersion, enabling more uniform, conformal catalyst coatings. The resulting AEMWE cell delivers 1.0 A cm −2 at 1.59 V (80 °C) and sustains 500 h at 1.0 A cm −2 (60 °C).",
+        "authors": [
+          "임지헌",
+          "Hyeryeon Lee",
+          "Geun Woong Ryoo",
+          "Jeewon Bu",
+          "Jae Kwan Lee",
+          "Inwook Song",
+          "Jin Ho Seo",
+          "Yunseo Lee",
+          "Gi Baek Nam",
+          "Hee A Kim",
+          "Seung Soo Kim",
+          "Minhyeok Choi",
+          "Geonwoo Kim",
+          "Jong Hwan Lim",
+          "Dae‐Hyun Nam",
+          "Byung‐Hyun Kim",
+          "Sun Hwa Park",
+          "Min Sang Kwon",
+          "Ho Won Jang",
+          "Ki Chang Kwon"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电解水制氢"
+        ],
+        "matches": [
+          {
+            "label": "电解水制氢",
+            "term": "anion exchange membrane electrolysis",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee06559g",
+        "title": "Catholyte H 2 crossover as a predictor for degradation in CO 2 electrolyzers",
+        "url": "https://doi.org/10.1039/d6ee06559g",
+        "doi": "10.1039/d6ee06559g",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "Durability remains a key barrier to industrial low-temperature CO 2 electrolysis, as progressive changes in electrode wetting, pore occupancy, and salt distribution restrict reactant transport and favor the hydrogen evolution reaction (HER).",
+        "authors": [
+          "Michael Filippi",
+          "Emilia Wessel",
+          "Baran Sahin",
+          "Kerstin Wiesner‐Fleischer",
+          "Erhard Mágori",
+          "Elfriede Simon",
+          "Maximilian Fleischer",
+          "Peter Strasser"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee06167b",
+        "title": "Hydrothermally stable hydrated oxide electrolytes for low-temperature energy conversion",
+        "url": "https://doi.org/10.1039/d6ee06167b",
+        "doi": "10.1039/d6ee06167b",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "Developing oxide electrolytes that simultaneously combine high ionic conductivity, hydrothermal stability, and low-temperature operation remains a major challenge for electrochemical energy conversion. Here, we report Nb-doped BaScO3-δ as a hydrothermally stable hydrated oxide electrolyte exhibiting fast mixed proton and hydroxide conduction under fully hydrated conditions. BaSc0.75Nb0.25O3- δ (BSN75) achieves an effective ionic conductivity exceeding 0.01 S cm-1 at 170 °C, enabling rapid ion transport at temperatures substantially below those typically required for comparable conductivities in partially hydrated proton-conducting perovskite oxides. In situ neutron diffraction demonstrates that BSN75 retains its structural integrity in water up to 250 °C, while its ionic conductivity maintains Arrhenius behaviour even above the boiling point of water. Density functional theory calculations reveal that Sc-containing local environments suppress ion trapping and provide favourable ion-migration pathways, while machine-learning-accelerated ab initio molecular dynamics estimate a low proton-diffusion activation energy of approximately 0.2 eV, consistent with facile proton conduction and in qualitative agreement with the low activation energies determined experimentally. These results indicate that rapid transport in fully hydrated BSN75 may involve both coupled hydrogen-bond-network-assisted structural diffusion and Grotthuss-type proton transport within the hydrated oxide framework. As a demonstration of its energy-conversion potential, a 100 µm-thick BSN75-SPEEK composite membrane delivers an open-circuit voltage of 0.95 V, a peak current density of 407 mA cm-2, and a peak power density of 53.5 mW cm-2 in a direct methanol fuel cell at 95 °C using humidified air and a low-cost MnCo2O4/C cathode catalyst. The combination of high ionic conductivity, exceptional hydrothermal stability, and CO2 tolerance establishes hydrated oxides as a promising inorganic electrolyte platform for low-temperature electrochemical energy conversion.",
+        "authors": [
+          "Alex J. Brown",
+          "Peimiao Zou",
+          "Stephanie Bachmann",
+          "Dinu Iuga",
+          "Yisong Han",
+          "Ivan da Silva",
+          "Gabriel E. Pérez",
+          "Shanwen Tao"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "CO2减排与碳排放",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "methanol fuel",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee06572d",
+        "title": "Positive-to-negative electrode cross-talk in lithium-ion batteries",
+        "url": "https://doi.org/10.1039/d6ee06572d",
+        "doi": "10.1039/d6ee06572d",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027-01-01",
+        "abstract": "Acid generated at the positive electrode crosses over and degrades the graphite SEI, converting LEDC into LiF, EG, and CO 2 and forcing SEI reformation.",
+        "authors": [
+          "Bernardine L. D. Rinkel",
+          "Bryan D. McCloskey"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150307",
+        "title": "Health and greenhouse gas impacts of individual diets in Denmark: healthier and lower-emission diets already exist",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150307",
+        "doi": "10.1016/j.jclepro.2026.150307",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2027-01",
+        "abstract": "",
+        "authors": [
+          "Matilda Nordman",
+          "Elinor Hallström",
+          "Ellen Trolle",
+          "Eliseu Verly-Jr",
+          "Olivier Jolliet"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1039/d6ee07553c",
+        "title": "Flash Liquid-phase Sintering for Low-carbon Cement with In-situ CO2 Valorization",
+        "url": "https://doi.org/10.1039/d6ee07553c",
+        "doi": "10.1039/d6ee07553c",
+        "journal": "Energy & Environmental Science",
+        "issn": "1754-5692",
+        "date": "2027",
+        "abstract": "The global cement industry is essential for modern building while it is a major climate problem, accounting for 7-8% of CO2 emissions. Decarbonizing this sector is difficult because 60-70% of...",
+        "authors": [
+          "Haoyu Lu",
+          "Wenqiang Zuo",
+          "Huiwen Lin",
+          "Jiahui Zhang",
+          "Xian Xie",
+          "Lizhi Zhang",
+          "Wei She",
+          "Changwen Miao"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl125877",
+        "title": "Resolving Retained Thin Sea Ice at Kilometer Scales in Ross Sea Coastal Polynyas",
+        "url": "https://doi.org/10.1029/2026gl125877",
+        "doi": "10.1029/2026gl125877",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-31",
+        "abstract": "Abstract Antarctic coastal polynyas produce dense water that ventilates the global ocean abyss, yet their internal kilometer‐scale ice structure remains unresolved by existing satellites. Here we combine two‐dimensional swath imagery from the Surface Water and Ocean Topography (SWOT) mission with near‐coincident ICESat‐2 to resolve this missing scale in Ross Sea polynyas. SWOT reveals pronounced sub‐kilometer surface heterogeneity hidden within regions that passive microwave products treat as uniform; using this context to guide ICESat‐2 sea surface referencing, we retrieve coherent thin ice thickness across 30 scenes in September–October 2023. Mean snapshot thickness is 0.65 m (95% interval 0.51–0.80 m), thinner than ESA Climate Change Initiative radar altimeter thickness within the same coastal polynya mask (0.81 m; 0.73–0.92 m). These snapshots record the thin ice retained in the polynya after growth, drift, deformation, and export, complement production‐based estimates, and provide a new observational constraint on dense water source regions.",
+        "authors": [
+          "Lu Zhou",
+          "Andrew F. Thompson",
+          "Marte Hofsteenge",
+          "Sohey Nihashi",
+          "Shiming Xu",
+          "Michiel van den Broeke"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "能源地理与全球空间布局",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "能源地理与全球空间布局",
+            "term": "kilometer-scale",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1021/acs.est.6c10278",
+        "title": "Emission-GPT: A Domain-Specific Agent for Emission Knowledge Retrieval, Emission Factor Recommendation, and Inventory Analysis",
+        "url": "https://doi.org/10.1021/acs.est.6c10278",
+        "doi": "10.1021/acs.est.6c10278",
+        "journal": "Environmental Science & Technology",
+        "issn": "0013-936X",
+        "date": "2026-12-31",
+        "abstract": "Abstract Understanding and analyzing air pollutants and greenhouse gas emissions are essential for improving air quality and addressing climate change. However, current workflows for locating and interpreting emission-related knowledge remain fragmented and labor-intensive, introducing subjectivity and uncertainty into the emission inventory (EI) development. Here, we present Emission-GPT (Generative Pipeline and Tooling), a fine-tuning-free domain-specific agent designed to improve the efficiency of emission-specific knowledge integration, the objectivity of emission factor (EF) evaluation, and the accuracy of inventory analysis and reporting. By integrating retrieval-augmented generation, function calling, chain-of-thought reasoning, and a curated knowledge base of over 11 000 documents, Emission-GPT grounds responses in traceable evidence and reproducible analysis. Against six mainstream large language models, Emission-GPT improved factual grounding, increasing faithfulness from 0.562 to 0.822 and decreasing hallucination by 0.081 on average. Expert assessment yielded a 72% pairwise win rate with the largest improvements in accuracy and citation quality. In expert workflow studies, the EF recommendation reduced data collection time by 49% and confirmation time by 60%. Using national and provincial EIs as case studies, Emission-GPT enables standard EI analysis and reporting while minimizing uncertainty through a database retrieval. Overall, Emission-GPT provides a scalable approach to improving the objectivity, accuracy, and reproducibility of the EI practice.",
+        "authors": [
+          "Jiashu Ye",
+          "Tong Wu",
+          "Weiwen Chen",
+          "Hao Zhang",
+          "Jingjie Li",
+          "Shujuan Weng",
+          "Manni Zhu",
+          "Zeteng Lin",
+          "Xingxing Li",
+          "Xin Yuan",
+          "Xinlong Hong",
+          "Junyu Zheng",
+          "Zhijiong Huang",
+          "Jing Tang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "CO2减排与碳排放",
+          "气候变化与极端天气",
+          "空气污染",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "greenhouse gas emissions",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "空气污染",
+            "term": "air quality",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026ef009690",
+        "title": "A Widespread Decline in Western US Forest Carbon Storage Under +2°C of Warming and Disturbance Interactions",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF009690?af=R",
+        "doi": "10.1029/2026ef009690",
+        "journal": "Earth's Future",
+        "issn": "2328-4277",
+        "date": "2026-12-31",
+        "abstract": "Abstract Climate change and climate-driven disturbances are reshaping forest ecosystems worldwide, affecting their carbon carrying capacity. Here we quantified potential carbon carrying capacity changes across 10,505 conifer-dominated watersheds in the western United States under a +2°C warming scenario, using an analog approach to incorporate climate, high-severity wildfire, and insect mortality. Western forests could lose up to 54.0% of their current carbon stocks of 4,322 TgC, with fire (35.2%), climate (11.2%), and insects (7.6%) jointly driving declines. Climate stress alone could account for carbon density declines or forest-to-non-forest transitions in 55.8% of watersheds. Fire would drive most carbon loss across both coastal and interior ecoregions, with climate-driven loss concentrated in the southernmost, driest ecoregions, the California Central Coast, California South Coast, and Arizona-New Mexico Mountains. These findings suggest a shift in the role of western conifer forests as stable carbon sinks and underscore the need for regionally tailored forest management and climate mitigation strategies.",
+        "authors": [
+          "Kyotaek Hwang, Chang Gyo Jung, Emily J. Francis, Matthew D. Hurteau"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "wildfire",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026ef009692",
+        "title": "From Skin (LST) to 320 cm Depth: Seamless Near‐Real‐Time Intelligent Thermal Sensing of China's Land Surface and Subsurface Using Satellite and Dense In Situ Data",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026EF009692?af=R",
+        "doi": "10.1029/2026ef009692",
+        "journal": "Earth's Future",
+        "issn": "2328-4277",
+        "date": "2026-12-31",
+        "abstract": "Abstract Deep soil temperature integrates long-term land–atmosphere energy exchange and preserves critical signals of climate change, yet continuous large-scale monitoring of subsurface thermal conditions remains a major observational challenge. Sparse in situ networks and coarse-resolution reanalysis products cannot resolve the spatial heterogeneity or support near-real-time applications over the Chinese region east of 80°E, where the terrain is highly diverse. Here we develop an AI-based framework that integrates 10-min multi-channel observations from the Himawari geostationary satellite, high-density measurements from 2,263 meteorological stations, and a LightGBM model to generate seamless estimates of land surface and soil temperature from the surface to a depth of 320 cm at 5-km spatial resolution. The model achieves R 2 ≥ 0.98 for all nine depth layers, with 0.98 at the surface and ≥0.99 for the soil layers, and an RMSE of 1.85°C at the surface and 0.09°C–0.14°C at depths of 80–320 cm. The 5-km/10-min product resolves the seasonal thermal lag with depth and the downward propagation of event-scale signals from the surface to depth—processes previously documented mainly from sparse measurements—and reveals the spatial variability of both over that region. The framework operates without external reanalysis data and is computationally efficient, making it suitable for near-real-time operational deployment. Applications include permafrost degradation monitoring, deep carbon pool stability assessment, geothermal resource evaluation, and extreme event detection. This work provides an observational foundation for understanding China's subsurface thermal regime and its response to ongoing climate change.",
+        "authors": [
+          "Zhaoliang Zeng, Zhanxiang Zhao, Che Wang, Zhaohua Liu, Ke Gui, Yaqiang Wang, Huizheng Che"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01572-9",
+        "title": "Skillful subseasonal-to-seasonal ensemble forecasting with a multi-sphere coupled probabilistic model",
+        "url": "https://doi.org/10.1038/s41612-026-01572-9",
+        "doi": "10.1038/s41612-026-01572-9",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Accurate subseasonal-to-seasonal (S2S) prediction is critical for disaster mitigation under accelerating climate change, yet remains challenging due to complex multi-sphere interactions and intrinsic atmospheric uncertainty. Here we present TianXing-S2S, a multi-sphere coupled probabilistic deep learning model for global S2S ensemble forecasting. TianXing-S2S first encodes diverse multi-sphere predictors into a compact latent space, then employs a diffusion model to generate daily ensemble forecasts. A novel coupling module based on optimal transport (OT) is incorporated in the denoiser to optimize the interactions between atmospheric and multi-sphere boundary conditions. Across key atmospheric variables, TianXing-S2S outperforms both the European Centre for Medium-Range Weather Forecasts (ECMWF) S2S system and FuXi-S2S in 45-day daily-mean ensemble forecasts at 1.5° × 1.5° resolution. Our model improves the prediction of extreme events including heat waves and anomalous precipitation, with multi-sphere coupling identified as a key contributor. Furthermore, we demonstrate that TianXing-S2S can generate stable rollout forecasts up to 180 days, suggesting its potential as a useful framework for probabilistic S2S prediction under a changing climate.",
+        "authors": [
+          "Bin Mu",
+          "Yuxuan Chen",
+          "Shijin Yuan",
+          "Bo Qin",
+          "Hao Guo"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "heat waves",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01562-x",
+        "title": "Deep-learning climate emulator ACE2 reveals a global decrease in 15th-century tropical cyclone frequency under El Niño-like sea surface temperatures",
+        "url": "https://doi.org/10.1038/s41612-026-01562-x",
+        "doi": "10.1038/s41612-026-01562-x",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "The relatively short modern observational record limits our understanding of the relationship between global tropical cyclone (TC) frequency and sea surface temperature (SST), resulting in uncertain future TC projections. Using novel deep-learning-based past-millennium simulations with the Ai2 Climate Emulator version 2 (ACE2), we provide insight into the connections between SSTs and TCs. ACE2 simulations reveal that the Atlantic and global tropical cyclone numbers decreased in the 15 th Century under an El Niño-like SST pattern, consistent with the high-resolution dynamical climate model HiRAM, and Atlantic sediment proxies. Global TC frequency decreased mainly due to stronger vertical wind shear and the drier midtroposphere as the Hadley circulation strengthened. Conversely, global TC frequency would increase under a La Niña-like SST pattern, as shown in idealized SST experiments with ACE2. This study demonstrates an exciting opportunity to examine TC-climate interactions using deep-learning-based paleoclimate simulations and highlights the need to constrain future projections of SST patterns to accurately estimate TC frequency.",
+        "authors": [
+          "Mu-Ting Chien",
+          "Wenchang Yang",
+          "Eric D. Maloney",
+          "Gabriel A. Vecchi",
+          "Elizabeth A. Barnes"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "tropical cyclone",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01561-y",
+        "title": "A recent doubling of global warming rate signals a 1.5 °C breach by 2028",
+        "url": "https://doi.org/10.1038/s41612-026-01561-y",
+        "doi": "10.1038/s41612-026-01561-y",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Timely and accurate projections of when global warming will exceed the Paris Agreement’s 1.5 °C threshold are essential for effective climate policy. Existing estimates place this exceedance in the early 2030 s but carry substantial uncertainty. Here we analyze the latest observational temperature records through 2025 and identify a statistically significant doubling of the global warming rate during 2011–2025 (0.40 °C per decade) compared to 1971–2025 (0.20 °C per decade). Extrapolating this accelerated rate projects a crossing of the 1.5 °C threshold by 2028, nearly a decade earlier than previous estimates. Regional analyses attribute this acceleration primarily to intensified warming over East Asia–the North Pacific, mid-latitude Eurasia, and the South Atlantic–Antarctic regions. The ensemble mean of 26 climate models fails to capture the observed doubling of the warming rate, simulating a rate of only 0.29 °C per decade. These findings suggest a narrower window remains to limit warming to 1.5 °C, underscoring the urgency for rapid and substantial reductions in greenhouse gas emissions.",
+        "authors": [
+          "Qinjian Jin",
+          "Bing Pu"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "CO2减排与碳排放",
+          "减排政策与能源战略",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "greenhouse gas emissions",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "减排政策与能源战略",
+            "term": "climate policy",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01575-6",
+        "title": "Contribution of chemical components to cloud condensation nuclei prediction across multiple continental sites",
+        "url": "https://doi.org/10.1038/s41612-026-01575-6",
+        "doi": "10.1038/s41612-026-01575-6",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Aerosol–cloud interactions represent a major uncertainty in climate projections. Cloud condensation nuclei (CCN) are particles upon which cloud droplets form, yet in situ CCN measurements remain scarce. Aerosol chemical component exerts important control over CCN activity. It remains unclear how reliably aerosol chemical composition predicts CCN number concentration (N CCN ). This study compiled a dataset of N CCN (supersaturation of 0.1 to 1%) collocated with aerosol chemical components at 20 global continental sites, spanning from remote natural to heavily polluted regions. This dataset was applied to evaluate global N CCN retrieval products from spaceborne Cloud Aerosol Lidar with Orthogonal Polarization (CALIOP) and Copernicus Atmosphere Monitoring Service (CAMS), and to develop a chemical component-based random forest (RF) framework for N CCN prediction and key predictor identification at single-site, site-type, and unified spatial scales. CALIOP showed total normalized mean bias (NMB) of 33.6 ± 79.4% at 0.2% supersaturation (Pearson’s r of 0.72), and CAMS showed –33.6 ± 61.5% to 48.6 ± 79.7% across 0.1 − 1.0% supersaturation (Pearson’s r of 0.29 to 0.60). Three RF modeling scales produced an overall Pearson’s r of 0.80–0.85 and total NMB of −17.3 ± 20.9% to 0.1 ± 49.6% across 0.1–1% supersaturation over the compiled dataset, confirming the feasibility of this framework for N CCN prediction. Interpretability analysis identified inorganic species (ammonium at anthropogenic sites and sulfate at natural sites) as leading predictors at 0.1% supersaturation, whereas organic matter becomes dominant for higher supersaturation. Future work incorporating more observational datasets across diverse environments is expected to further improve the accuracy and generalizability of N CCN predictions.",
+        "authors": [
+          "Lin Yang",
+          "Jingye Ren",
+          "Xinya Liu",
+          "Baihua Chen",
+          "Liyuan Zhou",
+          "Darius Čeburnis",
+          "Wei Xu",
+          "Jun Yong He",
+          "Matthew J. Ashfold",
+          "Ru-Jin Huang"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01556-9",
+        "title": "Methane emissions from penguin colonies reshape the natural greenhouse gas budget",
+        "url": "https://doi.org/10.1038/s41612-026-01556-9",
+        "doi": "10.1038/s41612-026-01556-9",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Natural methane (CH 4 ) emissions remain poorly constrained in polar regions, where biogeochemical driven sources are largely unresolved. Here, we quantified CH 4 emissions from Antarctic chinstrap penguin colonies using spatially resolved chamber measurements combined with UAV-derived mapping of guano patches and colony footprints. Area-weighted fluxes revealed intense emissions from guano-enriched ornithogenic soils and negligible release from surrounding non-guano soils. Upscaling yielded an estimated Antarctic chinstrap penguin emission of 0.49 ± 0.16 Tg CH 4 yr -1 . Although modest relative to dominant anthropogenic sources, these estimates identify penguin colonies as exceptionally intense biogeochemical hotspots. Our findings reveal dense wildlife aggregations as a previously overlooked component of the natural CH 4 cycle in the Antarctic and highlight the need to better constrain biologically driven emissions in future CH 4 budgets.",
+        "authors": [
+          "Alejandro Román",
+          "Silvia Amaya-Vías",
+          "Manuel Díez‐Minguito",
+          "Antonio Tovar‐Sánchez",
+          "Gabriel Navarro",
+          "Susana Flecha",
+          "I. Emma Huertas"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 15,
+        "labels": [
+          "能源地理与全球空间布局",
+          "生物地球化学",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "能源地理与全球空间布局",
+            "term": "spatially resolved",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生物地球化学",
+            "term": "biogeochemical",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01573-8",
+        "title": "Long-term variations of cyclone-influenced exchange flows in the coastal Arctic in 2000-2025",
+        "url": "https://doi.org/10.1038/s41612-026-01573-8",
+        "doi": "10.1038/s41612-026-01573-8",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Summertime synoptic weather impacts Arctic land-ocean exchange through meteorological tides during the ice-free period, when the predominantly easterly wind regime of the Beaufort High is punctuated by episodic migrating Arctic cyclones, often changing coastal winds to westerlies. We analyze wind-driven exchange flows in a northern Alaska lagoon using a 26-year reconstruction (2000–2025) validated by new in situ observations and FVCOM simulations. Phase-space EOF analysis of ERA5 data links deep cyclonic anomalies to 89% of Extreme Eastward Throughflow (EET) events (24 of 27). Coastal easterly occurrence frequencies show a consistent decrease (up to 38.3% at >10 m/s) while low-to-moderate westerly occurrence frequencies increase by up to 30.9% but decrease by 40.6% at extreme westerly wind speeds (>10 m/s). Offshore ERA5 wind occurrence frequencies increased, with extreme offshore events (>10 m/s) increasing by 82.4%. Local ASOS observations reveal a near-monotonic ~88% reduction in atmospheric forcing variability (the July-August East-West Wind Excursion variability drops from 2.98 × 10⁴ to 0.35 × 10⁴ km). The July-August In-Out Flow Excursion variability declines steadily by 70% from 1.40 × 10³ to <0.40 × 10³ km, while the positive (outward) flow ratio variability contracts steadily from 7.4% to below 2.2%. Extreme Westward Throughflow (EWT) events were infrequent, but were concentrated in the most recent period, with five of six events occurring in 2022–2024 and one in 2013. These results indicate that although the summertime coastal wind regime remains predominantly easterly, it exhibits progressively lower variability, and the wind distribution shifts toward more frequent low-to-moderate westerlies, consistent with Arctic cyclones. This evolution of weather-forcing may impact flushing and biogeochemical connectivity of coastal Arctic ecosystems.",
+        "authors": [
+          "Chunyan Li"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "生物地球化学"
+        ],
+        "matches": [
+          {
+            "label": "生物地球化学",
+            "term": "biogeochemical",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01555-w",
+        "title": "A physics-guided integrated global to regional method for high-resolution weather forecasting",
+        "url": "https://doi.org/10.1038/s41612-026-01555-w",
+        "doi": "10.1038/s41612-026-01555-w",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "High-resolution regional forecasts support disaster mitigation and sectoral decisions, yet numerical regional models remain costly. Here we introduce AERO-ODE, a physics-guided framework that combines global dynamical information, parameterization increments, and regional terrain constraints. From global initial conditions, AERO-ODE generates 72 h regional forecasts at hourly intervals and 3 km resolution in approximately 21 s, covering pressure-level Z , T , S , U and V and near-surface MSLP, U 10 , V 10 and T 2 m , without separate global surface lateral-boundary inputs. At 48 h, the median reductions in RMSE across the 29 outputs are 29–32% and 28–33% compared with WRF-ARW and YingLong-WRF, respectively; all reductions relative to WRF-ARW are significant in both regions ( p < 0.05). Median anomaly correlation is 0.04–0.05 higher than WRF-ARW, while extreme-event CSI and ETS improve for most variables. AERO-ODE generally shows lower errors than interpolated NeuralGCM, IFS and PanGu-Weather fields. These results demonstrate rapid, high-resolution regional forecasting from global dynamical information and regional constraints.",
+        "authors": [
+          "Jing Zhang",
+          "Yutong Dai",
+          "Yu Wang",
+          "Fang He",
+          "Pengbo Xu",
+          "Junping Yin"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "extreme event",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01564-9",
+        "title": "Explainable Deep Learning Reveals Future Changes in East Asian Extreme Winter Predictability",
+        "url": "https://doi.org/10.1038/s41612-026-01564-9",
+        "doi": "10.1038/s41612-026-01564-9",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Deep learning-based approaches have emerged as powerful tools for seasonal prediction, yet their skill remains limited for extreme anomalies, and warming climates may alter predictability sources. Here we present a convolutional neural network (CNN)-based framework to assess how seasonal predictability changes in a future climate, focusing on East Asian extreme winters. Our CNN, trained on CESM2-LENS simulations for historical and SSP3-7.0 scenarios and optimized with Amplitude Focal Loss, reliably captures seasonal mean and extreme temperatures. Overall prediction skill increases in the future climate, with warm winter extremes becoming more predictable while cold extremes show little change. Using Integrated Gradients, an explainable AI method, we show this future asymmetry is linked to enhanced sensitivity of East Asian winter temperatures to tropical Pacific SST under background warming, where warm-phase SST more effectively drives extratropical circulation changes. Our framework provides a useful tool for exploring how seasonal predictability mechanisms evolve under climate change.",
+        "authors": [
+          "Seo‐Young Jo",
+          "Jeong-Hwan Kim",
+          "Daehyun Kang",
+          "Jae-Heung Park",
+          "Seung‐Ki Min",
+          "Minju Kim",
+          "Mi‐Kyung Sung"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "extreme temperatures",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01560-z",
+        "title": "Twenty years of Kilimanjaro observations across 5000 m reveal tropical elevation-dependent warming under clear-sky conditions",
+        "url": "https://doi.org/10.1038/s41612-026-01560-z",
+        "doi": "10.1038/s41612-026-01560-z",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Mountain regions are experiencing rapid climate change. However, temperature trends along elevation gradients remain poorly understood in the tropics, where long-term high-elevation air temperature (T air) observations are sparse. Here, we examine elevation-dependent warming (EDW) on Mount Kilimanjaro by combining a unique long-term in situ T air transect with Moderate Resolution Imaging Spectroradiometer (MODIS) land-surface temperature (LST), surface and topographic datasets. Using machine learning, we map clear-sky T air at four MODIS overpasses at 1 km resolution for 2004–2024. The models showed strong predictive performance, with RMSE values of 1.76 °C and 1.36 °C, and R 2 values of 0.94 and 0.95 for daytime and nighttime models, respectively. Modelled T air reveals strong diurnal contrasts: daytime T air shows strong spatial variability affected by radiation and surface properties, while nighttime T air varies more gradually with elevation. Trend analysis (2004–2019) identifies EDW under clear-sky conditions. Daytime trends become positive near the summit (+0.05 to +0.10 °C/decade), while strongest cooling occurs at 3000–3500 m (−0.13 to −0.14 °C/decade), coinciding with vegetation and land-cover change. Nighttime weak warming dominates most elevations (+0.04 to +0.15 °C/decade), while the summit remains near-neutral. These contrasts indicate that EDW on Kilimanjaro is shaped not only by elevation-dependent climate responses, but also by vegetation and land-cover changes that modify local surface-atmosphere coupling.",
+        "authors": [
+          "Yaping Mo",
+          "Nicholas C. Pepin",
+          "Harold Lovell",
+          "Yongming Xu"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "气候变化与极端天气",
+          "遥感"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "遥感",
+            "term": "modis",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01566-7",
+        "title": "Modulation of precession-forced Asian–African monsoon and arid climate variability by obliquity",
+        "url": "https://doi.org/10.1038/s41612-026-01566-7",
+        "doi": "10.1038/s41612-026-01566-7",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Precession and obliquity play vital roles in orbital-scale climate change. However, their combined effects remain poorly understood. In this study, we examine how obliquity modulates precession-driven climate responses across Asian–African monsoon and arid regions (AAMAR). Results demonstrate that under high obliquity, the minimum-precession-induced precipitation increase is weakened in the Asian–African monsoon regions but enhanced in the Asian–African arid regions. The changes in precipitation responses over Africa and West Asia are largely explained by an enhanced northward displacement of the regional Hadley circulation, which shifts the zone of precipitation increase northward from monsoon regions into adjacent northern arid regions. Additionally, intensified negative cloud-radiative feedback and adiabatic cooling under high obliquity contribute to attenuated Tibetan Plateau heating, further modulating hydroclimate responses over Asia. Overall, our findings reveal that obliquity modulates low-latitude climate sensitivity to precession and provide new insights into the spatially heterogeneous responses of the climate system to orbital forcing.",
+        "authors": [
+          "Jing Lei",
+          "Yingying Sha",
+          "Xinzhou Li",
+          "Heng Zhang",
+          "Zhengguo Shi"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01557-8",
+        "title": "Rossby wave diversion as a source of subseasonal predictability for extreme Meiyu-Baiu events",
+        "url": "https://doi.org/10.1038/s41612-026-01557-8",
+        "doi": "10.1038/s41612-026-01557-8",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Meiyu-Baiu, the distinct rainy season in subtropical East Asia, is characterized by a quasi-stationary Meiyu-Baiu Front (MBF) along which excessive rainfall and mega floods often occur. This study shows that the spatial stationarity of MBF, and thus its potential to generate catastrophic flooding is inherently modulated by synoptic-scale disturbances over northeastern East Asia. The activity of these disturbances is coupled with the Northern Annular Mode (NAM) and the subtropical westerly jet across the subseasosnal timescales. A prominent negative phase of the NAM shifts the jet and its associated Rossby waveguide equatorward, channeling wave energy toward subtropical East Asia instead of northeastern East Asia. This “diversion” of Rossby wave leads to suppressed development of synoptic-scale disturbances and a more stable mid-latitude airmass, ultimately stabilizing the MBF and thus persistent and extreme Meiyu-Baiu rainfall. This mechanism clearly operated in the extreme Meiyu-Baiu season in 2020. Subseasonal hindcasts of the event further confirm that their skills are directly proportional to their capability in predicting the NAM transition to a negative phase. This finding underscores the need to improve the representation of the extratropical atmospheric variability in forecast models to better predict and prepare for extreme rainfall and hydrological hazards typical of Meiyu-Baiu seasons.",
+        "authors": [
+          "Yana Li",
+          "Yi Deng",
+          "Hui Su",
+          "Wen Zhou",
+          "Cen Wang",
+          "Xiaoming Hu",
+          "Song Yang",
+          "Enze Zhang",
+          "Huisi Mo"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "地热与其他可再生能源"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "extreme rainfall",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "地热与其他可再生能源",
+            "term": "wave energy",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01570-x",
+        "title": "Recent change in northward migration of the East Asian summer front and increased compound wet–hot conditions",
+        "url": "https://doi.org/10.1038/s41612-026-01570-x",
+        "doi": "10.1038/s41612-026-01570-x",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "The East Asian summer front (EASF) plays a key role in regional precipitation and heat stress, yet its long-term positional changes remain poorly understood. Using a front-tracking algorithm applied to ERA5 reanalysis (1979–2025), we identify northward migration of the EASF during both the active frontal season and late summer, with a more robust 1.92° shift in late summer. These shifts are associated with enhanced moisture transport, regional weakening of the upper-level jet, and localized sea surface temperature warming that has intensified and spatially broadened in recent decades. This poleward displacement is associated with increased frontal precipitation over Korea and enhanced heat stress across East Asia, with a greater likelihood of their co-occurrence, particularly during late summer. Our findings highlight frontal displacement as a pathway linking large-scale atmospheric and oceanic changes to regional climate risk and offer insight to inform climate projections and adaptation strategies over East Asia.",
+        "authors": [
+          "Suyeon Moon",
+          "OkYeon Kim",
+          "Hyungjun Kim"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate risk",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01353-4",
+        "title": "How different are tropical cyclone precipitation and convective properties during the evolution of fast-growing and slow-growing episodes",
+        "url": "https://doi.org/10.1038/s41612-026-01353-4",
+        "doi": "10.1038/s41612-026-01353-4",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Analyzing a 16-yr Tropical Rainfall Measuring Mission (TRMM) satellite microwave imager (TMI) data for global tropical cyclones (TCs), this study examines the differences of various precipitation and convective properties in the TC’s inner core, specifically precipitation and convective intensity, symmetry, and frequency of various precipitation and convection types, during fast-growing (FG) versus slow-growing (SG) episodes. Instead of defining FG/SG as a 24-h period and treat each 24-h period as a separate case as in most previous statistical FG/SG studies, this work adopts an episode-based definition by consolidating all the continuous and overlapping 24-h FG/SG cases in each TC into FG/SG episodes to examine the evolution of each episode and compare the corresponding episode-relative stages between FG/SG episodes. The results show that FG episodes have significantly heavier rain rate, stronger convective intensities, more symmetric distribution of rain rate and convective intensity in the inner core for almost all corresponding episode-relative stages, compared with SG episodes. At the before-episode stage, FG episodes feature 11% heavier rain rate, 1% stronger convective intensity, 19% more stratiform rainfall frequency, 15% more shallow convection, 50% more deep convection, 21% more symmetric distribution of convective intensity, and 5% more asymmetric distribution of stratiform rainfall. These results can be used to improve FG predictions.",
+        "authors": [
+          "Xinxi Wang",
+          "Haiyan Jiang",
+          "Wei Huang"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "tropical cyclone",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01577-4",
+        "title": "Projected weakening of Northern Hemisphere summertime high-latitude waveguide and teleconnection variability",
+        "url": "https://doi.org/10.1038/s41612-026-01577-4",
+        "doi": "10.1038/s41612-026-01577-4",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Summertime high-latitude teleconnections shape persistent circulation anomalies and surface climate extremes across the Northern Hemisphere, yet their future evolution under anthropogenic warming remains poorly constrained. Using 31 CMIP6 models under SSP5-8.5, we examine projected changes in the high-latitude waveguide, teleconnection variability, and the resulting surface air temperature (SAT) response. The CMIP6 ensemble projects an ~20.3% weakening of the 250 hPa meridional potential vorticity (PV) gradient over 50°–80°N during 2050–2099 relative to 1965–2014. This weakening is driven primarily by the projected warming pattern itself: enhanced upper-tropospheric warming at low-to-mid latitudes together with vertically extensive Arctic warming reduces the meridional contrast in upper-tropospheric static stability. This weakened waveguide in turn supports less large-scale atmospheric variability. The interannual variability of the leading EOF1–3 teleconnection modes, represented by 250 hPa meridional winds, decreases by ~3.6%, with larger PV gradient reductions across models corresponding to larger declines in variability. This dynamical weakening does not, however, translate into weaker SAT variability. Teleconnection-related SAT variance increases because SAT anomalies become more sensitive to local circulation anomalies, although the physical processes underlying this enhanced sensitivity are not yet fully understood. These results show that the weakening of the high-latitude waveguide in a warmer world is accompanied by complex and diverse responses across multiple fields.",
+        "authors": [
+          "Jin-Yong Kim",
+          "Changhyun Yoo",
+          "Qinghua Ding",
+          "Kyong‐Hwan Seo"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "climate extremes",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate extremes",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01571-w",
+        "title": "Compound marine heatwaves and atmospheric boundary layer jets drive enhanced coastal precipitation",
+        "url": "https://doi.org/10.1038/s41612-026-01571-w",
+        "doi": "10.1038/s41612-026-01571-w",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Heavy coastal precipitation is traditionally attributed to atmospheric dynamics, but the influence of co-occurring oceanic thermal extremes remains largely unexplored. Using satellite observations and reanalysis data from 1998 to 2023 over the South China Sea (SCS), we investigate the synergistic impacts of marine heatwaves (MHWs) and atmospheric boundary layer jets (BLJs). We reveal a compound effect: when MHWs and BLJs co-occur, regional coastal precipitation increases by 51.9% relative to climatology, more than doubling the 21.0% increase during pure BLJ events. Moist static energy (MSE) diagnostics demonstrate that MHWs act as a thermodynamic catalyst, enhancing surface evaporation by 20%-30% and boosting low-level atmospheric latent energy. The concurrent BLJ functions as a dynamic conveyor, rapidly transporting this excess moisture landward to fuel heavy coastal rainfall. These results imply that assessing coastal precipitation from atmospheric dynamics alone may largely underestimate the rainfall response when marine heatwaves are present, a coupling set to strengthen as the ocean warms.",
+        "authors": [
+          "Xinyi Cao",
+          "Lixin Qu",
+          "Yu Du",
+          "Xinyi Wang",
+          "Lei Zhou",
+          "Jiabao Guo",
+          "Hu Zhendong",
+          "Lei Peng"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 21,
+        "labels": [
+          "极端天气",
+          "遥感"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "heatwaves",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "遥感",
+            "term": "satellite observations",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01574-7",
+        "title": "Seasonal cycles dominate the multiscale co-variability of dimethyl sulfide and precipitation",
+        "url": "https://doi.org/10.1038/s41612-026-01574-7",
+        "doi": "10.1038/s41612-026-01574-7",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Dimethyl sulfide (DMS) is a major natural source of marine cloud condensation nuclei (CCN), yet whether its variability leaves a detectable imprint on precipitation remains unclear. Using a new dataset of two decades of daily global DMS fields reconstructed from satellite observations, we found DMS–precipitation co-variability across extensive but regionally patchy ocean sectors. The dominance of the annual cycle indicates that much of the observed DMS–precipitation co-variability is embedded within large-scale climatic forcing common to both fields. While the sub-seasonal signal carries negligible power at these scales, interannual coherence is regionally confined. Removing the seasonal cycle makes this explicit: once field significance is enforced, annual coherence survives in key parts of the ocean. Those are the regions where DMS and precipitation seem to co-vary beyond their common seasonality. By identifying where and when coherence actually emerges, this study provides a quantifiable scale-resolved candidate diagnostic for evaluating marine aerosol–cloud interactions in Earth System Models, which we argue is the way forward to elucidate the physics of the problem.",
+        "authors": [
+          "Gabriela Juárez",
+          "Livia J. Leganés",
+          "Sohaib Fakar",
+          "Andrés Navarro",
+          "Raúl Martín Martín",
+          "Francisco Javier Tapiador"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "空气污染",
+          "遥感"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "遥感",
+            "term": "satellite observations",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01582-7",
+        "title": "A snow-jet bridging mechanism driving the Afro-Asian summer monsoon precipitation dipole",
+        "url": "https://doi.org/10.1038/s41612-026-01582-7",
+        "doi": "10.1038/s41612-026-01582-7",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "The Afro-Asian summer monsoon precipitation sustains billions of people across the two continents, and its variability strongly affects water supply, irrigation, and drought-flood risks. While this variability has been linked to air-sea interactions, its connection with land-surface signals remains unclear. Using large-ensemble snow perturbation experiments and information flow causal analysis, we show that reduced Tibetan Plateau snow cover (TPS) contributes to a dipole pattern in Afro-Asian summer monsoon precipitation: positive anomalies over tropical Africa and negative anomalies over South Asia. This relationship is modulated by an accelerated tropical easterly jet (TEJ). Reduced TPS enhances thermal heating, exciting an upper-level anticyclonic anomaly. The easterly flow along its southern flank intensifies the TEJ, enhancing moisture transport toward tropical Africa and reinforcing the low-level anticyclonic anomaly over South Asia, resulting in a dipole precipitation pattern. Since 2006, TPS extent has stayed below 9% (a transition after which the TPS-TEJ coupling substantially weakens), raising uncertainty in future projections of Afro-Asian monsoon under continued warming and TPS loss.",
+        "authors": [
+          "Chao Zhang",
+          "Anmin Duan"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "drought",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "drought",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01586-3",
+        "title": "Monsoon-driven dry-wet seasonal contrast reveals mitigation opportunity for methane emissions in South Asia",
+        "url": "https://doi.org/10.1038/s41612-026-01586-3",
+        "doi": "10.1038/s41612-026-01586-3",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "South Asia is a global methane (CH 4 ) hotspot with strong monsoon-driven seasonality, yet wet-season emissions remain poorly constrained due to persistent cloudiness. Here we quantify dry- and wet-season methane emissions separately over South Asia during 2019–2024 using TROPOMI-constrained analytical inversions. By leveraging satellite observations from downwind regions, we are able to effectively constrain wet-season emissions despite sparse coverage. Anthropogenic sources dominate the regional total, accounting for 77.2% (28.8 Tg a −1 ; interannual range: 25.3–30.9 Tg a⁻¹), with major contributions from livestock (35.0% (32.9%–36.0%)), rice cultivation (21.8% (20.4%–23.1%)), and waste management (13.8% (12.4%–14.5%)). Six-year mean wet-season emissions (49.9(44.6–53.4) Tg a -1 ) are nearly twice dry season emissions (28.2(23.8–33.6) Tg a −1 ), driven by wetlands (5.5×), rice (2.6×), waste management (1.2×), and fossil fuels (1.2×); seasonality in waste and fossil fuels emissions is however missing from current inventories. Furthermore, latest national reports underestimate India’s methane emissions partly by neglecting seasonal variability. Despite much larger wet-season emissions, dry-season livestock and waste, unexpectedly, dominate interannual variability, likely indicating sensitivity to climate anomalies and potential implications for climate-resilient mitigation. South Asia contributed substantially to global methane surge in 2021, but not 2020. Our findings underpin previously-overlooked mitigation priorities that vary sharply by season.",
+        "authors": [
+          "Juan Li",
+          "Zichong Chen",
+          "Yuzhong Zhang",
+          "Itziar Irakulis‐Loitxate",
+          "Lucas A. Estrada",
+          "Mengze Li",
+          "Xueying Yu",
+          "Mengyao Liu",
+          "Ge Han",
+          "Drew C. Pendergrass",
+          "Drew T. Shindell"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "遥感",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "遥感",
+            "term": "satellite observations",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "methane emissions",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01584-5",
+        "title": "Why the least nocturnal convection initiation yields the most upscale convective growth over South China",
+        "url": "https://doi.org/10.1038/s41612-026-01584-5",
+        "doi": "10.1038/s41612-026-01584-5",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Upscale convective growth (UCG) is the key process forming mesoscale convective systems that dominate warm-season heavy rainfall. A recent decade of South China events shows coastal UCG is misaligned with convection initiation (CI): it peaks at night, when CI is weakest. Nocturnal UCG reflects higher organizational efficiency, not more frequent triggering, despite daytime peak instability and CI. Both contrasts arise from the same boundary-layer wind cycle. By day, opposing sea-breeze and offshore oceanic departure winds yield a weak, narrow coastal convergence band, and northward storm motion carries systems away from it. At night, onshore oceanic departure winds converge with the land breeze, forming a stronger, broader lifting corridor, while the same southerly enhancement reorients the low-level wind maximum, making storm motion zonal and band-aligned. Enhanced coastal lifting and along-band propagation favor nocturnal UCG. Climate-sensitive land-sea thermal contrast and phase-locked oceanic wind anomalies could reshape coastal heavy-rainfall hazards beyond South China.",
+        "authors": [
+          "Lijun Li",
+          "Zhaoming Liang",
+          "Hongyu Liu",
+          "Sijia Zhang",
+          "Yang Li",
+          "Xun Zhou",
+          "Ruixue Qin"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "heavy rainfall",
+            "field_name": "abstract",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01587-2",
+        "title": "Refined SOA hygroscopicity reduces climate-relevant uncertainties in aerosol liquid water and CCN predictions",
+        "url": "https://doi.org/10.1038/s41612-026-01587-2",
+        "doi": "10.1038/s41612-026-01587-2",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Large uncertainties in atmospheric organic aerosol (OA) hygroscopicity substantially limit the accurate evaluation of aerosol physicochemical evolution, aqueous-phase processing, and aerosol-cloud climatic effects. Traditional retrieval methods generally adopt simplified homogeneous mixing assumptions or oxidation-dependent parameterizations, which largely neglect ambient mixing-state heterogeneity and may cause systematic biases in secondary organic aerosol hygroscopicity ( κ SOA ) estimation. Herein, based on wintertime field observations in Beijing, we develop a mixing state-resolved approach to retrieve size-resolved κ SOA by accounting for the partitioning of aerosol chemical components between hydrophobic and hygroscopic modes. Approximately 93% of the retrieved κ SOA values exceed 0.20, with a campaign average of 0.47 ± 0.20, whereas conventional schemes severely underestimate ambient κ SOA by approximately 50%. Such biases are particularly pronounced for larger particles (>80 nm) with complex mixing transitions. Chemical and mechanistic validations confirm that elevated κ SOA is dominated by highly hygroscopic low-molecular-weight organic acids formed via aqueous acid-catalyzed reactions. Benefiting from the refined κ SOA constraint, our approach substantially improves aerosol liquid water closure ( R 2 = 0.96), reduces low-humidity water-uptake underestimation, and enhances cloud condensation nuclei number concentration prediction accuracy by 3–10%. This study highlights that explicitly resolving aerosol mixing state is critical for narrowing OA hygroscopicity uncertainties and reliably simulating aerosol environmental and climatic effects.",
+        "authors": [
+          "Jieyao Liu",
+          "Zhe Wang",
+          "Nini Fan",
+          "Honghao Xu",
+          "Anran Zhang",
+          "Lu Chen",
+          "Weiqi Xu",
+          "Fang Zhang"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "空气污染"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01589-0",
+        "title": "Responses of surface radiative balance to wildfires differ across ecosystems",
+        "url": "https://doi.org/10.1038/s41612-026-01589-0",
+        "doi": "10.1038/s41612-026-01589-0",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Wildfires alter land surface albedo and temperature, modulating the radiative budget and climate. Previous studies have predominantly reported enhanced shortwave absorption induced by post-fire surface darkening over forests. Here, using two-decade (2001–2020) satellite observations of wildfires, we show that post-fire summer surface albedo and radiative balance shifts vary significantly across ecosystems. Broadleaf forests and grasslands exhibit a brightening effect, because the exposure of bright soils and rapid vegetation regrowth outweigh the deposition of dark carbonaceous residues. The post-fire surface brightening then amplifies the warming-driven radiative cooling. Conversely, in needleleaf forests, shrublands, and savannas, post-fire surface darkening increases shortwave absorption, yet warming-driven longwave radiative losses remain dominant, leading to net radiative cooling. Surface radiative fluxes exhibit high sensitivity to fire size in mid-to-high latitude regions driven by distinct fire-ecosystem feedbacks. Therefore, the ecosystem heterogeneity must be considered when assessing the effects of wildfires on the surface radiative budget and climate.",
+        "authors": [
+          "Yunbo Lu",
+          "Xiao Lu",
+          "Xiang Weng",
+          "Zhangcai Qin",
+          "Xiuzhi Chen",
+          "Shaojia Fan"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 21,
+        "labels": [
+          "极端天气",
+          "遥感"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "wildfires",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "遥感",
+            "term": "satellite observations",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01593-4",
+        "title": "Emergent-constrained future aridity and drought changes under low-to-moderate emission scenarios with explicit external forcings",
+        "url": "https://doi.org/10.1038/s41612-026-01593-4",
+        "doi": "10.1038/s41612-026-01593-4",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Drought is projected to intensify under greenhouse gas (GHG)-induced warming, yet uncertainties persist. To avoid spurious correlations from internal variability in conventional emergent constraint (EC) approaches, we construct a physically robust EC framework separating external forcings to calibrate future aridity and drought projections under low-to-moderate emission scenarios. Utilizing self-calibrated Palmer Drought Severity Index with Penman-Monteith potential evapotranspiration (scPDSIpm) from phase 5 and 6 of Coupled Model Intercomparison Project (CMIP5 and CMIP6) models, we extract historical forced signals driven by GHG only and combined with volcanic/anthropogenic aerosols (VA/AA). Raw projections underestimate future (from 1950-2024 to 2025-2099) aridity and drought changes. GHG-forced constraints reduce global-mean scPDSIpm by 0.39 (CMIP5) and 0.55 (CMIP6), increase drought frequency by 18% and 19%, and extend drought duration by 1.2 and 1.6 months, with uncertainty reductions of 20-62% and 25-55%, respectively. GHG + VA/AA-forced constraints yield weaker calibrations with scPDSIpm decreases by 0.16 and 0.35, drought frequency increases by 9% and 12%, and limited uncertainty reductions (12-16% and 11-25%), because historical aerosol emissions differ from future scenarios. Regionally, constraints amplify drying over southern Europe, central/southern Africa, and Canada, while reducing overestimated drying over northern Europe, the contiguous United States, northern Australia, the Tibetan Plateau, and central Asia.",
+        "authors": [
+          "Ke Jin",
+          "天保 赵",
+          "Aiguo Dai"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 33,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气",
+          "空气污染",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "drought",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "drought",
+            "field_name": "title",
+            "points": 9
+          },
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41612-026-01612-4",
+        "title": "An event-aligned AI–chemistry framework for diagnosing hydroxyl-radical variability during moving tropical cyclones",
+        "url": "https://doi.org/10.1038/s41612-026-01612-4",
+        "doi": "10.1038/s41612-026-01612-4",
+        "journal": "npj Climate and Atmospheric Science",
+        "issn": "2397-3722",
+        "date": "2026-12-30",
+        "abstract": "Moving atmospheric disturbances generate chemical responses that are spatially asynchronous, nonlinear and difficult to distinguish from seasonal, diurnal and event-specific variability. Conventional composites based on a single reference time can mix distinct physical phases, whereas machine-learning splits at the sample level can leak information between repeated observations from the same event. Here, we develop an event-aligned AI–chemistry framework that combines alignment by grid-cell closest approach, storm-grouped validation, cross-fitted nonlinear attribution and prescribed gas-phase chemical perturbations. We apply the framework to model-derived OH during 98 typhoons that affected the South China Sea from 2018 to 2025. Ninety-seven events met the spatial eligibility criterion for analysis with the compact multitask U-Net. The model reproduced EAC4 OH anomalies for storms excluded from training, achieving a cross-validated correlation of 0.893 and R² of 0.788. Because both predictors and the target were derived from EAC4, this agreement measures generalization within the reanalysis rather than observational skill. Event-resolved composites showed the strongest low-level OH suppression near local closest approach over the central South China Sea. Cross-fitted attribution and DSMACC-v2 perturbations consistently associated this response with cloud-driven reductions in solar radiation and photolysis, partly offset by water-vapour supply, NOₓ chemistry and horizontal transport. Total-column and low-level responses differed, indicating vertical redistribution and scale-dependent controls. The workflow distinguishes predictive sensitivity, prescribed chemical response and external consistency. By redefining the event anchor, influence footprint, chemical target and process model, the framework can be adapted to other moving atmospheric disturbances.",
+        "authors": [
+          "Jiahao Mei",
+          "Shijia Zhang",
+          "Lei Li"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "tropical cyclones",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1038/s41467-026-79242-w",
+        "title": "LitMOF: An LLM Multi-Agent for Literature-Validated Metal-Organic Frameworks Database Correction and Expansion",
+        "url": "https://doi.org/10.1038/s41467-026-79242-w",
+        "doi": "10.1038/s41467-026-79242-w",
+        "journal": "Nature Communications",
+        "issn": "2041-1723",
+        "date": "2026-12-30",
+        "abstract": "Metal–organic framework databases have grown rapidly through experimental deposition and large-scale literature extraction, yet recent analyses indicate that nearly half of their entries contain substantial structural errors. These errors propagate through high-throughput screening and machine-learning workflows, limiting the reliability of data-driven materials discovery. Repairing them is difficult because the necessary evidence is scattered across crystallographic files, synthesis descriptions, and the primary literature. Here we present LitMOF, a multi-agent framework driven by large language models that reads the original publication for each structure and cross-validates it against the deposited entry to repair errors. Applying LitMOF to the metal–organic framework subset of the Cambridge Structural Database, we assembled LitMOF-DB, a curated set of 189,567 computation-ready structures that includes 9,277 repaired entries, or 69.1% of the not-computation-ready structures in the latest CoRE MOF database. The system also recovered 8,771 synthesized but undeposited frameworks missing from existing resources. Using direct air capture screening as a case study, we show that structural errors distort predicted adsorption energies and CO 2 /H 2 O selectivity, which misranks materials, produces false positives, and omits high-performing candidates. This work offers a route toward self-correcting scientific databases and toward database curation driven by large language models.",
+        "authors": [
+          "Honghui Kim",
+          "Dohoon Kim",
+          "Jihan Kim"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "CO2减排与碳排放",
+          "CDR碳移除与负排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "CDR碳移除与负排放",
+            "term": "direct air capture",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.gloenvcha.2026.103285",
+        "title": "Potential employment demand changes of the carbon border adjustment mechanism by gender and skill level",
+        "url": "https://doi.org/10.1016/j.gloenvcha.2026.103285",
+        "doi": "10.1016/j.gloenvcha.2026.103285",
+        "journal": "Global Environmental Change",
+        "issn": "0959-3780",
+        "date": "2026-12-30",
+        "abstract": "The European Union's Carbon Border Adjustment Mechanism (CBAM) has raised considerable international concern regarding its potential disproportionate impacts on non-EU countries. In this research, we use a multi-regional input-output (MRIO) approach to evaluate short-term employment demand changes across 164 countries resulting from the implementation of the CBAM. We find that although the global net employment demand changes are modest, substantial disparities emerge across regions, countries, skill levels, and genders. EU member states primarily gain employment demand in medium- and high-skilled jobs in energy sectors, with larger increases under the extended CBAM that covers all sectors within the EU Emissions Trading System (EU ETS). Conversely, employment demand losses are concentrated in low- and medium-skilled jobs in developing countries. In addition, while absolute decline in employment demand is larger for men, the relative impacts on women are higher in East Asia and Latin America. These findings suggest that the CBAM may reshape global employment demand in ways that reinforce existing international and labor-market inequalities, highlighting the need to incorporate equity considerations into the design of border carbon policies.",
+        "authors": [
+          "Jin Yan",
+          "Matthijs Dijkstra",
+          "Danyang Zhang",
+          "Qi Cui",
+          "Yuli Shan",
+          "Klaus Hubacek"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "减排政策与能源战略"
+        ],
+        "matches": [
+          {
+            "label": "减排政策与能源战略",
+            "term": "emissions trading",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1029/2026gl125130",
+        "title": "Uniting Physical Climate and Carbon Cycle Feedbacks as Earth System Resistance",
+        "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026GL125130?af=R",
+        "doi": "10.1029/2026gl125130",
+        "journal": "Geophysical Research Letters",
+        "issn": "1944-8007",
+        "date": "2026-12-30",
+        "abstract": "Abstract Forcing–feedback frameworks are central for the study of Earth system dynamics through model intercomparison and could aid the study of global warming and cooling dynamics. Prior literature includes diagnostic frameworks spanning across all domains that buffer global warming, but rarely in a time-explicit manner. We propose Earth system resistance to CO2 ${\\text{CO}}_{2}$ emissions as an overall metric that combines effective feedback parameters covering heat and carbon redistribution efficiency, and effective climate feedback. Applying this framework to idealized CO2 ${\\text{CO}}_{2}$-forced emission-driven simulations of global warming and cooling gives us a spread in Earth system model (nmodel ${\\mathit{n}}_{\\text{model}}$ = 11) resistance to warming that is nearly constant in time and dominated by climate feedback and carbon redistribution uncertainty. We find no consistent difference between resistance to warming and to cooling. The balance of climate and carbon contributions leads to near-constant resistance to warming across forcing pathways of varying intensity and length.",
+        "authors": [
+          "Felix Jäger, Andrew H. MacDougall, Gergana Gyuleva, Da Nian, Chris Smith, Jonathan F. Donges"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "CO2减排与碳排放",
+          "生物地球化学"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生物地球化学",
+            "term": "carbon cycle",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129692",
+        "title": "Bottom-up assessment of the electrification potential of low- to medium-temperature industrial heat in the United States",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129692",
+        "doi": "10.1016/j.apenergy.2026.129692",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2026-12-30",
+        "abstract": "Decarbonizing industrial heat is critical to mitigating climate change, and low- to medium-temperature (LMT) process heat represents the segment of U.S. manufacturing where short-term abatement potential is greatest. This study presents a novel, bottom-up approach to assess the technical and environmental potential of electrifying LMT industrial heat in the U.S. chemicals, pulp and paper, and food and beverage manufacturing sectors. Using first-principles engineering models and unit-level GHGRP data for 934 of the largest manufacturing facilities in the U.S., this study finds that 788 facilities have heat that can be electrified with commercially available technologies, representing 30.4% of their fuel input. Four electrification scenarios are evaluated: drop-in electrification (replacing fossil fuel-fired equipment with electrode boilers and resistance dryers and ovens), drop-in electrification with added energy efficiency measures, advanced electrification (with ambient-source heat pumps), and advanced electrification with energy efficiency and waste heat recovery. Electrifying the in-scope heat would lower 52% of the natural gas demand for combustion at the 934 facilities (63% at the 788 facilities with in-scope heat), while increasing industrial electricity demand by 141–273 TWh/year (14–28% of current industrial demand; 18–34 GW of continuous load). Assuming immediate full deployment, cumulative GHG emissions reductions from 2025 to 2050 range from 898 to 1256 MMT CO2e under a 95%-decarbonized grid, and from 579 to 1210 MMT CO2e under slower-decarbonization grid pathways. Advanced electrification yields the greatest reduction due to the coefficients of performance of heat pumps (1.3–2.2). It is also the most robust to grid assumptions: with long-run marginal emission rates and slower grid decarbonization, heat-pump scenarios retain 60–78% of their base case benefits, whereas electrode-boiler scenarios retain as little as 7%.",
+        "authors": [
+          "Antoine Merlo",
+          "Aidan O'Neil",
+          "Eleanor Thomas",
+          "Nathan Mariano",
+          "Olivia Quinn",
+          "Eric R. Masanet"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 12,
+        "labels": [
+          "电力系统",
+          "气候变化与极端天气",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "electricity demand",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "ghg emissions",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129668",
+        "title": "Assessing the impact of desalination technology choice on economic performance and environmental flows of offshore electrolysis facilities",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129668",
+        "doi": "10.1016/j.apenergy.2026.129668",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2026-12-30",
+        "abstract": "Offshore green hydrogen production represents a promising pathway towards a large-scale clean hydrogen supply. Yet the role of desalination in shaping system performance remains poorly understood, with existing studies largely overlooking the coupled energetic, economic, and environmental implications of technology choices in this domain. This study presents an optimization framework for an offshore hydrogen production platform, co-dispatching wind power and electrolysis under time-varying electricity market prices. Three different desalination technologies are compared, namely multi-effect distillation (MED), hybrid nanofiltration-MED, and reverse osmosis (RO), isolating the effect of technology selection on system outcomes. Results show that while desalination-related capital and operational costs contribute less than 0.4% (about 0.7 M€/y) to the hydrogen production costs, thermal integration with MED increases annual profit by about 1% (1.6 M€/y) relative to RO under reference assumptions (hydrogen price of 6 €/kg and RO specific energy consumption of 3.5 kWh/m 3 ). This advantage depends on both parameters: RO becomes more profitable below a break-even hydrogen price of about 5 €/kg, which rises to about 8 €/kg as the RO specific energy consumption approaches its theoretical minimum. Finally, time-resolved brine and thermal discharge profiles demonstrate that annually aggregated discharge limits systematically underestimate peak environmental loading. These findings highlight the urgent need for regulatory frameworks governing offshore desalination discharge of brine, heat, and chemicals and establish environmental performance as a first-order criterion in desalination technology selection for future offshore hydrogen deployments.",
+        "authors": [
+          "Riccardo Travaglini",
+          "Dimitrios Xevgenos",
+          "Kenneth Bruninx"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 39,
+        "labels": [
+          "电力系统",
+          "风电与光伏",
+          "可再生能源制氢",
+          "电解水制氢",
+          "氢氨醇等新燃料"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "electricity market",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "风电与光伏",
+            "term": "wind power",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "可再生能源制氢",
+            "term": "green hydrogen",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "电解水制氢",
+            "term": "electrolysis + hydrogen production",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "氢氨醇等新燃料",
+            "term": "green hydrogen",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.apenergy.2026.129652",
+        "title": "Flexibility of electric vehicles in electricity wholesale markets and distribution grids",
+        "url": "https://doi.org/10.1016/j.apenergy.2026.129652",
+        "doi": "10.1016/j.apenergy.2026.129652",
+        "journal": "Applied Energy",
+        "issn": "0306-2619",
+        "date": "2026-12-30",
+        "abstract": "The ongoing transition of energy systems implies a rise in distributed, potentially flexible generators, batteries, and consumers. Previous studies have found that distributed flexibility can substantially benefit wholesale electricity markets, but have neglected that these benefits may be subject to distribution grid constraints. Here, we propose a virtual storage approach to aggregate individual consumers’ net load and flexibility at the distribution grid level, subject to the corresponding grid constraints. We apply our approach to flexible electric vehicle charging scenarios in German distribution grids for the years 2030 and 2045. Our results suggest that distributed flexibility can exacerbate distribution grid congestion when exclusively following wholesale market prices. However, local coordination of distributed flexibility appears to be able to resolve distribution grid constraints at small additional wholesale market costs—much smaller than the initial wholesale market benefits of distributed flexibility or the otherwise required expansion of transformer capacity. We conclude that local coordination mechanisms are key to unlocking the wholesale market benefits of distributed flexibility while mitigating distribution grid overloads.",
+        "authors": [
+          "Arne Lilienkamp",
+          "Nils Namockel",
+          "Oliver Ruhnau"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "distribution grid",
+            "field_name": "abstract",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.renene.2026.126933",
+        "title": "Thermal-hydraulic modelling, parametric analysis and bi-objective optimization of large-scale deep-cold-seawater-cooled deep-sea floating photovoltaic arrays under high-temperature ambient conditions",
+        "url": "https://doi.org/10.1016/j.renene.2026.126933",
+        "doi": "10.1016/j.renene.2026.126933",
+        "journal": "Renewable Energy",
+        "issn": "0960-1481",
+        "date": "2026-12",
+        "abstract": "",
+        "authors": [
+          "Shaowei Qing",
+          "Zecong Li",
+          "Minyi Zeng",
+          "Zejun Liu",
+          "Wanyi Jiang",
+          "Ziyan Chen",
+          "Taoguang Lin",
+          "Rui Dai",
+          "Wenbai Yang",
+          "Peiyan Chen",
+          "Hua Xiao",
+          "Aiguo Chen",
+          "Zengxi Qiao"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tsg.2026.3769208",
+        "title": "Adaptive Hierarchical Neural Representations for High-Resolution Waveform and Synchro-Waveform Modeling and Analytics in Power Systems",
+        "url": "https://doi.org/10.1109/tsg.2026.3769208",
+        "doi": "10.1109/tsg.2026.3769208",
+        "journal": "IEEE Transactions on Smart Grid",
+        "issn": "1949-3053",
+        "date": "2026",
+        "abstract": "",
+        "authors": [
+          "Narges Ehsani",
+          "Vishwanath Saragadam",
+          "Hamed Mohsenian-Rad"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.32,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 4.5,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 43,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 2.43,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 58,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 27,
+      "seconds": 0.6,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 29,
+      "seconds": 5.11,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.33,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 3.65,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.33,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.88,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.33,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 2.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 1.12,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 3.86,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 4.35,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 100,
+      "seconds": 1.01,
+      "note": "匿名查询仅首批 100 条，源端匹配 817 条"
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 3.38,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 3.67,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 90,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 3.41,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.25,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 3.06,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 75,
+      "seconds": 0.66,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 2.94,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 3.59,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 62,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.24,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 9,
+      "seconds": 3.98,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 85,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.57,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 10,
+      "seconds": 3.68,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 4.08,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 13,
+      "seconds": 0.5,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 21,
+      "seconds": 3.8,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.24,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 3.56,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 44,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.27,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 3.19,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 13,
+      "seconds": 0.32,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 26,
+      "seconds": 2.76,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 15,
+      "seconds": 0.26,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 4,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 2.33,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 34,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.16,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 6,
+      "seconds": 2.27,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 95,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.32,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 1.75,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 2.28,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 63,
+      "seconds": 0.54,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 1.98,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 0.44,
+      "note": "ieeexplore.ieee.org -> HTTP 418 Unknown Code"
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 1.94,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 0.33,
+      "note": "ieeexplore.ieee.org -> HTTP 418 Unknown Code"
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.17,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 6,
+      "seconds": 2.17,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": false,
+      "items": 0,
+      "seconds": 0.31,
+      "note": "ieeexplore.ieee.org -> HTTP 418 Unknown Code"
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 2.34,
+      "note": ""
+    }
+  ],
+  "generated": "2027-01-01 11:54"
+}
