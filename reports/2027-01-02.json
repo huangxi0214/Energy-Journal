@@ -1,0 +1,1083 @@
+{
+  "date": "2027-01-02",
+  "days": 3,
+  "updated": "2027-01-02T11:37:20",
+  "fetched": 203,
+  "matched": 48,
+  "new_total": 10,
+  "entries": [
+    {
+      "item": {
+        "uid": "doi:10.1016/j.gloenvcha.2026.103289",
+        "title": "Climate change anxiety in urban Ghana: knowledge, attitudes, and practices associated with flood-induced anxiety",
+        "url": "https://doi.org/10.1016/j.gloenvcha.2026.103289",
+        "doi": "10.1016/j.gloenvcha.2026.103289",
+        "journal": "Global Environmental Change",
+        "issn": "0959-3780",
+        "date": "2027-02",
+        "abstract": "",
+        "authors": [
+          "Abdul-Salam Ibrahim",
+          "Irenius Konkor",
+          "Saluhu Mohammed",
+          "Fauster Agbenyo",
+          "Abraham Marshall Nunbogu",
+          "Vincent Kuuire",
+          "Meshack Achore",
+          "Thembela Kepe"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 27,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "flood",
+            "field_name": "title",
+            "points": 18
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "climate change",
+            "field_name": "title",
+            "points": 9
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1126/sciadv.aeg5467",
+        "title": "Osmium isotope evidence for enhanced oxidative weathering of sedimentary rocks in the early Paleogene hothouse world",
+        "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg5467?af=R",
+        "doi": "10.1126/sciadv.aeg5467",
+        "journal": "Science Advances",
+        "issn": "2375-2548",
+        "date": "2027-01-01",
+        "abstract": "The latest Paleocene to early Eocene, the warmest interval of the Cenozoic, was punctuated by transient (∼10 5 -year) warming events called hyperthermals. Under such warmth, silicate weathering acts as a negative feedback, drawing down atmospheric carbon dioxide (CO 2 ), whereas oxidative weathering of organic-rich sediments releases CO 2 ; however, their relative roles during the Paleogene hothouse remain unclear. We reconstructed osmium (Os) isotope ratios [ 187 Os/ 188 Os (Os i )] of paleo-seawater to assess continental weathering sources and fluxes during 57.7 to 52.2 million years ago. On ∼10 6 -year scales, marine Os i rose during 55.0 to 53.5 million years ago, contrasting with conventional silicate-weathering proxies ( 87 Sr/ 86 Sr and δ 7 Li). This suggests that the Os i rise reflects enhanced oxidative weathering of organic-rich radiogenic-Os–bearing sedimentary rocks, possibly driven by their increased exposure. During hyperthermals, small recurrent radiogenic shifts in seawater Os i imply 2 to 23% increases in continental radiogenic Os input. These results suggest modestly enhanced oxidative weathering under warm, hydrologically intensified conditions. Together, our results indicate that exposed lithology regulates CO 2 -releasing oxidative weathering, which may sustain long-term warmth and hyperthermal warming.",
+        "authors": [
+          "Yusuke Kuwahara",
+          "Kakeru Ikegami",
+          "Kazutaka Yasukawa",
+          "Moei Yano",
+          "Erika Tanaka",
+          "Kazuhide Mimura",
+          "Junichiro Ohta",
+          "Akira Ishikawa",
+          "Kentaro Nakamura",
+          "Yasuhiro Kato"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "CO2减排与碳排放"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "co2",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1126/sciadv.aeg6802",
+        "title": "Genome-wide association study reveals influence of cell-specific gene networks on soybean root system architecture",
+        "url": "https://www.science.org/doi/abs/10.1126/sciadv.aeg6802?af=R",
+        "doi": "10.1126/sciadv.aeg6802",
+        "journal": "Science Advances",
+        "issn": "2375-2548",
+        "date": "2027-01-01",
+        "abstract": "Root system architecture (RSA), the arrangement of roots in soil, is a critical determinant of plant productivity, resource use efficiency, and resilience to environmental stress. Despite its agronomic importance, RSA remains an untapped breeding target because of technical barriers in root phenotyping. We present RADICYL (Root Architecture 3D Imaging Cylinder), a scalable, noninvasive, gel-based platform enabling high-throughput quantification of 15 RSA traits in intact root systems. Applying RADICYL to 371 soybean accessions, we combined 3D (three-dimensional) imaging with genome-wide association studies, single-nucleus RNA sequencing, and gene coexpression network analysis. We identified variation in RCE1 and NPR3 associated with RSA traits. Functional tests in Arabidopsis mutants supported their roles as regulators of root width and lateral root development. Our findings position the endodermis and metaphloem as key regulatory cell types and demonstrate how multiomics frameworks can accelerate the discovery of functional genes underlying complex traits. This study offers genetic targets to optimize root systems for nutrient acquisition and drought resilience.",
+        "authors": [
+          "Charlotte N. Miller",
+          "Ying Sun",
+          "Ashish B. Rajurkar",
+          "Ryan C. Lynch",
+          "Anthony Alyward",
+          "Ling Zhang",
+          "Marieken Shaner",
+          "Nadia S. Copeland",
+          "Sean Jarrell-Hurtado",
+          "Heng Ye",
+          "Henry T. Nguyen",
+          "Wolfgang Busch",
+          "Todd P. Michael"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 9,
+        "labels": [
+          "极端天气",
+          "气候变化与极端天气"
+        ],
+        "matches": [
+          {
+            "label": "极端天气",
+            "term": "drought",
+            "field_name": "abstract",
+            "points": 6
+          },
+          {
+            "label": "气候变化与极端天气",
+            "term": "drought",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1126/sciadv.aei6270",
+        "title": "Shape-shifting amorphous spherules drive human pathological calcification",
+        "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei6270?af=R",
+        "doi": "10.1126/sciadv.aei6270",
+        "journal": "Science Advances",
+        "issn": "2375-2548",
+        "date": "2027-01-01",
+        "abstract": "Pathological calcification reflects a breach of the biogeochemical balance governing saturated intra- and extracellular fluids and involves both classical and nonclassical crystallization. Using transdisciplinary GeoBioMed approaches, we propose a model for conserved and tissue-specific mechanisms driving pathological calcification in human breast, heart, and kidney tissues. Integrated microscopy and spectroscopy evidence suggests that calcification in all three systems is initiated by nucleation and growth of nanometer-scale spherules predominantly composed of metastable amorphous calcium phosphate (ACP). These concentrically layered spherules coalesce and accrete via diagenetic phase transitions to form calcification nodules stabilized to variable extents with biomolecular inhibitors and collagen encapsulation. In the heart, nonclassical ACP transformation toward hydroxyapatite (HAP) is contained before HAP crystallization. In the breast, while similar mechanisms control nonclassical ACP transformation toward HAP, some classical calcium oxalate dihydrate (COD) crystallization proceeds. In the kidney, stabilization and containment mechanisms, overcome by supersaturation and fluid flux, are ineffective in constraining both classical and nonclassical ACP transformation toward COD and calcium oxalate monohydrate (COM) crystallization. Our forensic reconstructions thus identify multiple paragenesis-defined targets as a roadmap for future testing and experimentation to improve the diagnosis, prevention, and treatment of pathological calcification, a condition that continues to annually claim millions of lives worldwide.",
+        "authors": [
+          "Mayandi Sivaguru",
+          "Kyle W. Fouke",
+          "Ashok Z. Samuel",
+          "Mark E. Sherman",
+          "John C. Lieske",
+          "Kalyanam Shivkumar",
+          "Rohit Bhargava",
+          "Bruce W. Fouke"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "生物地球化学"
+        ],
+        "matches": [
+          {
+            "label": "生物地球化学",
+            "term": "biogeochemical",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1126/sciadv.aek2635",
+        "title": "Antarctic fast-ice disintegration triggers extreme biogenic sulfur emissions",
+        "url": "https://www.science.org/doi/abs/10.1126/sciadv.aek2635?af=R",
+        "doi": "10.1126/sciadv.aek2635",
+        "journal": "Science Advances",
+        "issn": "2375-2548",
+        "date": "2027-01-01",
+        "abstract": "Marine biogenic dimethyl sulfide (DMS) is a key regulator of the high-latitude climate system through its role in aerosol-cloud interactions. However, the immediate impact of abrupt cryospheric instability on large-scale sulfur emissions remains poorly constrained. Here, we report unprecedented atmospheric DMS mixing ratios exceeding 2 ppbv, the highest ever recorded in the Antarctic Peninsula, during the rapid disintegration of the Larsen B fast ice in the austral summer of 2021–2022. Our multidisciplinary analysis reveals that the disintegration of fast ice likely altered upper-ocean environmental conditions, favoring a massive bloom of DMS-producing haptophytes and ultimately triggering extreme DMS emissions. These findings demonstrate that episodic cryospheric disruption can temporarily intensify biogenic sulfur emissions, revealing a previously underappreciated biogeochemical linkage between Antarctic ice stability and biogenic sulfur cycle. As warming continues to destabilize Antarctic fast ice, changes in fast-ice dynamics may become an increasingly important driver of episodic biogenic sulfur emissions at high latitudes, although the long-term response remains uncertain.",
+        "authors": [
+          "Eunho Jang, Ki-Tae Park, Young Jun Yoon"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "空气污染",
+          "生物地球化学"
+        ],
+        "matches": [
+          {
+            "label": "空气污染",
+            "term": "aerosol",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "生物地球化学",
+            "term": "biogeochemical",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1126/sciadv.aei3591",
+        "title": "Self-purification amplification of Earth’s surface water through ordered upcycling of biological resources",
+        "url": "https://www.science.org/doi/abs/10.1126/sciadv.aei3591?af=R",
+        "doi": "10.1126/sciadv.aei3591",
+        "journal": "Science Advances",
+        "issn": "2375-2548",
+        "date": "2027-01-01",
+        "abstract": "Earth’s surface water (ESW) is easily subject to long-term pollution due to its weak self-purification capacity. The core bottleneck lies in the stability of pollutants and oxygen in ESW coupled with the disordered aqueous mass transfer, which largely impedes the rapid progression of biochemical reactions. Here, a novel convenient strategy for amplifying ESW self-purification capacity is proposed, leveraging the industrialized recycling of earth’s biological resources. The successful construction of the ESW self-purification amplification (SPA) system is attributed to a dual-reaction-center (DRC) catalyst, derived from ordered upcycling for kilogram-scale pigeon droppings. In this ESW-SPA system, the removal rate of the target pollutant reached 100% in just 15 min without external energy. For the actual river water purification, the reaction rate has even increased by three times under the mediation of natural organic matter (NOM). The key discovery is that the synergistic process of pollutants, oxygen and NOM on the DRC surface induces a marked reduction in the energy barriers for pollutant cleavage, thereby overcoming the inertness effect. Meanwhile, the derived water H-bonding network distortion breaks through the aqueous mass transfer barriers. Life cycle assessment (LCA) confirms this strategy at industrial-scale reduces purification costs and environmental impacts by 90.7% and 80%, respectively. This work leverages the DRC mechanism to successfully overcome the two major bottlenecks that limit ESW self-purification capacity, offering potential to improve global water quality through low-energy-consumption recycling technologies for Earth resources.",
+        "authors": [
+          "Yuhang Liu",
+          "Pengyu Chen",
+          "Yingtao Sun",
+          "Xin Luo",
+          "Wenxuan Deng",
+          "Dongxuan Yang",
+          "Wenrui Cao",
+          "Yaning Zhang",
+          "Qian Fang",
+          "Muen Han",
+          "Jinjun Li",
+          "Xuhui Mao",
+          "Feng Wu",
+          "Chun Hu",
+          "Lai Lyu"
+        ],
+        "source": "rss"
+      },
+      "scored": {
+        "score": 3,
+        "labels": [
+          "生命周期与技术经济评价"
+        ],
+        "matches": [
+          {
+            "label": "生命周期与技术经济评价",
+            "term": "life cycle assessment",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3770242",
+        "title": "Recovering Secure AC Operating Points for Operational Simulation in Large-Scale Power Systems",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3770242",
+        "doi": "10.1109/tpwrs.2026.3770242",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2027",
+        "abstract": "",
+        "authors": [
+          "Min Yang",
+          "Jiaxin Wang",
+          "Xiao Cai",
+          "Runpu Tang",
+          "Ning Zhang",
+          "Chongqing Kang"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1109/tpwrs.2026.3770234",
+        "title": "Characterizing the Eigenvalues of Discrete-Time State Space Model for IBR-Dominated Power Systems",
+        "url": "https://doi.org/10.1109/tpwrs.2026.3770234",
+        "doi": "10.1109/tpwrs.2026.3770234",
+        "journal": "IEEE Transactions on Power Systems",
+        "issn": "0885-8950",
+        "date": "2027",
+        "abstract": "",
+        "authors": [
+          "Xiao Lv",
+          "Hua Ye",
+          "Shilin Gao",
+          "Qianying Mou",
+          "Lei Gao",
+          "Yutian Liu"
+        ],
+        "source": "crossref"
+      },
+      "scored": {
+        "score": 18,
+        "labels": [
+          "电力系统"
+        ],
+        "matches": [
+          {
+            "label": "电力系统",
+            "term": "power systems",
+            "field_name": "title",
+            "points": 18
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150341",
+        "title": "An ISO-based energy efficiency assessment applied to five EU mining sites: From energy diagnosis to site-specific optimization measures",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150341",
+        "doi": "10.1016/j.jclepro.2026.150341",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2026-12-31",
+        "abstract": "This study presents an ISO 50001-based eight-stage methodology for energy efficiency assessment in mining, applied to five active European mining sites with diverse geological, operational, and energy-use profiles. The framework integrates site characterization, building evaluation, thermographic inspection, specific energy consumption (SEC) analysis, renewable energy screening, deviation analysis, and multi-criteria decision-making into a replicable process. Results show that operational typology, particularly transport configuration and degree of electrification, is the primary determinant of energy performance, outweighing production scale. SEC and Energy Efficiency Index (EEI) values range from 0.32 to 1.45, with fuel-dependent sites underperforming electrified, conveyor-based operations. Building performance, measured by the Operational Building Compliance Index (OBCI), is decoupled from process efficiency. Thermographic screening detected motor anomalies at 1.4–6.2% across sites. Photovoltaic deployment is economically viable at two sites (IRR 35% and 11%). MCDM-based action plans confirm that improvement priorities are site-specific, with monitoring and digitalization a cross-cutting need.",
+        "authors": [
+          "Dimitrios Pantelakis",
+          "Carlos Grima-Olmedo",
+          "Laura M. Valle-Falcones",
+          "David Bolonio",
+          "Sophie Turlur-Chabanon",
+          "Boris Billy",
+          "Isabel Amez"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "风电与光伏"
+        ],
+        "matches": [
+          {
+            "label": "风电与光伏",
+            "term": "photovoltaic",
+            "field_name": "abstract",
+            "points": 6
+          }
+        ]
+      }
+    },
+    {
+      "item": {
+        "uid": "doi:10.1016/j.jclepro.2026.150337",
+        "title": "Life cycle environmental impacts of patient journeys through a surgical care pathway: cervical laminectomy and fusion from referral to recovery",
+        "url": "https://doi.org/10.1016/j.jclepro.2026.150337",
+        "doi": "10.1016/j.jclepro.2026.150337",
+        "journal": "Journal of Cleaner Production",
+        "issn": "0959-6526",
+        "date": "2026-12-31",
+        "abstract": "Healthcare systems generate environmental pressures that increasingly undermine the ecological foundations of human health. Surgical care is a resource-intensive component of healthcare delivery, yet most life cycle assessments (LCAs) remain focused on the operating room, with limited consideration of the full patient care pathway. We applied process-based LCA to quantify environmental impacts of a cervical laminectomy and fusion (CLF) care pathway at a neurosurgical center in Halifax, Canada. The system boundary spanned referral through post-operative follow-up, with impacts assessed across midpoint and endpoint impact categories. Inter-patient variability was evaluated using a two-year cohort (n = 66). An average CLF care pathway resulted in greenhouse gas (GHG) emissions with a combined global warming potential of 465 kgCO 2 e, with most (88%) attributable to activities unrelated to the operating room. Patient travel was the dominant hotspot (50%), followed by building energy (20%) and patient meals (20%). Across the patient cohort (n = 66), emissions varied more than tenfold, ranging from 143 to 1734 kgCO 2 e. Replacing selected outpatient consultations with telehealth yielded the largest estimated emissions reduction among the individual mitigation scenarios tested for the mean pathway, although estimated savings varied across patient sub-groups. These findings indicate that climate and other environmental impacts of surgical interventions may be shaped more by how patients traverse the health system than by resources used to support services in the operating room itself. Extending LCA boundaries across the care pathway and accounting for inter-patient variability can reveal emissions hotspots and high-impact patient sub-groups that remain obscured in conventional operating room- and typical patient-focused LCAs, helping inform more targeted mitigation strategies.",
+        "authors": [
+          "Jonathan Drew",
+          "Nathan W. Ayer",
+          "Georgia Murray",
+          "Daniel G. C. Rainham",
+          "Peter H. Tyedmers",
+          "Sean D. Christie"
+        ],
+        "source": "openalex"
+      },
+      "scored": {
+        "score": 6,
+        "labels": [
+          "CO2减排与碳排放",
+          "温室气体"
+        ],
+        "matches": [
+          {
+            "label": "CO2减排与碳排放",
+            "term": "emissions reduction",
+            "field_name": "abstract",
+            "points": 3
+          },
+          {
+            "label": "温室气体",
+            "term": "greenhouse gas",
+            "field_name": "abstract",
+            "points": 3
+          }
+        ]
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "journal": "Nature",
+      "source": "rss",
+      "ok": true,
+      "items": 75,
+      "seconds": 1.17,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Nature",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 12.75,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "rss",
+      "ok": true,
+      "items": 43,
+      "seconds": 0.22,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 3.51,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "rss",
+      "ok": true,
+      "items": 58,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "openalex",
+      "ok": true,
+      "items": 1,
+      "seconds": 0.31,
+      "note": ""
+    },
+    {
+      "journal": "Proceedings of the National Academy of Sciences",
+      "source": "crossref",
+      "ok": true,
+      "items": 1,
+      "seconds": 9.77,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.9,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Nature Climate Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 10.79,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.28,
+      "note": ""
+    },
+    {
+      "journal": "Nature Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 7.91,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.15,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.28,
+      "note": ""
+    },
+    {
+      "journal": "Nature Geoscience",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 6.67,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Nature Sustainability",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 10.87,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.82,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Nature Cities",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 9.74,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Nature Communications",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 11.56,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.01,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Nature Reviews Earth & Environment",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 12.66,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "rss",
+      "ok": true,
+      "items": 62,
+      "seconds": 0.13,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Science Advances",
+      "source": "crossref",
+      "ok": true,
+      "items": 62,
+      "seconds": 14.6,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.37,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "One Earth",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 14.34,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 77,
+      "seconds": 0.2,
+      "note": ""
+    },
+    {
+      "journal": "Energy & Environmental Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 15.7,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Science & Technology",
+      "source": "crossref",
+      "ok": true,
+      "items": 6,
+      "seconds": 14.64,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "rss",
+      "ok": true,
+      "items": 65,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Renewable and Sustainable Energy Reviews",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 14.22,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 87,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Renewable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 13.3,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Annual Review of Environment and Resources",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 11.38,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 7,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "Applied Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 13.82,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "rss",
+      "ok": true,
+      "items": 9,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.07,
+      "note": ""
+    },
+    {
+      "journal": "Earth's Future",
+      "source": "crossref",
+      "ok": true,
+      "items": 3,
+      "seconds": 14.44,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "rss",
+      "ok": true,
+      "items": 47,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "Global Environmental Change",
+      "source": "crossref",
+      "ok": true,
+      "items": 4,
+      "seconds": 16.38,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "rss",
+      "ok": true,
+      "items": 100,
+      "seconds": 0.05,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "openalex",
+      "ok": true,
+      "items": 13,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "Journal of Cleaner Production",
+      "source": "crossref",
+      "ok": true,
+      "items": 13,
+      "seconds": 17.86,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 10,
+      "seconds": 0.23,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 2,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "Environmental Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 19.09,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "rss",
+      "ok": true,
+      "items": 37,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "openalex",
+      "ok": true,
+      "items": 3,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "Geophysical Research Letters",
+      "source": "crossref",
+      "ok": true,
+      "items": 5,
+      "seconds": 20.44,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "rss",
+      "ok": true,
+      "items": 95,
+      "seconds": 0.04,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.19,
+      "note": ""
+    },
+    {
+      "journal": "Energy Economics",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 19.81,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.86,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.1,
+      "note": ""
+    },
+    {
+      "journal": "npj Clean Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 18.12,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "rss",
+      "ok": true,
+      "items": 8,
+      "seconds": 0.02,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.11,
+      "note": ""
+    },
+    {
+      "journal": "npj Climate and Atmospheric Science",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 16.86,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.14,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.06,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Power Systems",
+      "source": "crossref",
+      "ok": true,
+      "items": 5,
+      "seconds": 15.29,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.18,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.08,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Smart Grid",
+      "source": "crossref",
+      "ok": true,
+      "items": 8,
+      "seconds": 13.34,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "rss",
+      "ok": true,
+      "items": 50,
+      "seconds": 0.03,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "openalex",
+      "ok": true,
+      "items": 0,
+      "seconds": 0.09,
+      "note": ""
+    },
+    {
+      "journal": "IEEE Transactions on Sustainable Energy",
+      "source": "crossref",
+      "ok": true,
+      "items": 0,
+      "seconds": 12.86,
+      "note": ""
+    }
+  ],
+  "generated": "2027-01-02 11:37"
+}
